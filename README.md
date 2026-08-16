@@ -1,11 +1,11 @@
 # sayfable-books
 
-**31 public-domain novel with machine-made structural markup** — scenes, speakers, cast,
+**31 public-domain novels with machine-made structural markup** — scenes, speakers, cast,
 narrators — in the open `.sayfable` format.
 
 Speaker attribution measured against human annotation
 ([PDNC](https://github.com/Priya22/project-dialogism-novel-corpus), LREC 2022):
-**95.8% agreement on 7,013 quotations** across seven books. See [Benchmark](#benchmark).
+**95.8% agreement on 7,013 quotations** across seven books. See [Benchmark](https://github.com/kubataba/sayfable-books#benchmark).
 
 ```
 Books  31   ·   52,850 paragraphs   ·   5,698 scenes   ·   1,667 characters
@@ -196,16 +196,16 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Time Machine | H. G. Wells | 1895 | 35 | 17 | 308 | 83 | 59 | 85 | 0.12 MB | US+EU, Spain from 2027 |
 | Heart of Darkness | Joseph Conrad | 1899 | 219 | 6 | 198 | 46 | 61 | 161 | 0.12 MB | US+EU+UK |
 
-**Two books are not yet free in Spain**: *Crime and Punishment* (Garnett translation) and
-*The War of the Worlds* — both from 2027. The `rights` block is in every package and in
+**Four books are not yet free in Spain**: *Crime and Punishment* (Garnett translation),
+*The Time Machine* and *The War of the Worlds* from 2027, *The Late Tenant* from 2028. The `rights` block is in every package and in
 `catalog.json`, so a distributor can decide **before** downloading. Public domain is determined
 by US law; outside the US the `rights` fields apply, and the decision is the distributor's.
 
 ### Known limits
 
 - **The cast list is capped per book.** Books marked before 16.08.2026 hit a ceiling of 60
-  names; the ceiling is now 90. Eight books sit exactly at 60 and one at 90 — for those, the
-  cast is truncated, not complete.
+  names; the ceiling is now 90. Counting the narrator, eight books sit exactly at 61 and one at
+  91 — for those, the cast is truncated, not complete.
 - **Unnamed speakers are under-covered.** Where a book identifies a speaker only by description
   ("the artilleryman", "the tattered soldier"), the pipeline keeps the narrator but drops the
   rest. *The War of the Worlds* is the clearest case: 41 paragraphs of attributed speech against
