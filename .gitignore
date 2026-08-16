@@ -1,0 +1,10 @@
+# Books are release assets, not repository files.
+#
+# Not because "that is what releases are for", but by arithmetic: every future version would add
+# ~10 MB to the history for good, while permanence is already provided by Zenodo (DOI) and speed
+# by the GitHub release. What lives here is the specification, the catalogue and the tools.
+*.sayfable
+
+# PDNC data is fetched by `bench/bench_pdnc.py --fetch`, never redistributed: it is someone
+# else's corpus and its repository states no licence.
+bench/pdnc/

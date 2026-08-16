@@ -1,0 +1,58 @@
+cff-version: 1.2.0
+message: "If you use this corpus, please cite it as below."
+title: "SayFable Books: 31 annotated novels in the .sayfable format"
+type: dataset
+authors:
+  - family-names: "Emkuzhev"
+    given-names: "Eduard"
+    orcid: "https://orcid.org/0009-0003-0961-4308"
+version: books-v1
+doi: 10.5281/zenodo.21963126
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21963126
+    description: "Concept DOI — always resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.21963127
+    description: "Version DOI — this release (books-v1)"
+date-released: 2026-08-16
+url: "https://github.com/kubataba/sayfable-books"
+repository-code: "https://github.com/kubataba/sayfable-books"
+license:
+  - CC-BY-4.0
+  - Apache-2.0
+license-url: "https://github.com/kubataba/sayfable-books#licences--three-layers"
+abstract: >-
+  A corpus of 31 public-domain English novels with full-book structural
+  annotation in the .sayfable v1 format: scenes with passports and mood tags,
+  paragraph- and quotation-level speaker attribution with character offsets,
+  a character registry with relations, per-chapter narrators and plot weights,
+  and a book-level narrative card. The annotation points into the text rather
+  than paraphrasing it: character cards and chapter references are paragraph
+  addresses, not prose. Every layer carries per-unit provenance — which pass
+  produced it, which model, parse status, prompt fingerprint and cost. Speaker
+  attribution agrees with human annotation (PDNC, LREC 2022) on 95.8% of the
+  7,013 quotations located in these editions, out of 8,650 annotated.
+keywords:
+  - literary annotation
+  - quotation attribution
+  - speaker attribution
+  - narrative structure
+  - scene segmentation
+  - character networks
+  - corpus
+  - public domain fiction
+  - digital humanities
+references:
+  - type: article
+    title: "The Project Dialogism Novel Corpus: A Dataset for Quotation Attribution in Literary Texts"
+    authors:
+      - family-names: "Vishnubhotla"
+        given-names: "Krishnapriya"
+      - family-names: "Hammond"
+        given-names: "Adam"
+      - family-names: "Hirst"
+        given-names: "Graeme"
+    year: 2022
+    collection-title: "Proceedings of the Thirteenth Language Resources and Evaluation Conference (LREC)"
+    notes: "Human annotation the speaker-attribution benchmark is measured against; not redistributed here."

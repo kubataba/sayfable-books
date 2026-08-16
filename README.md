@@ -1,0 +1,319 @@
+# sayfable-books
+
+**31 public-domain novel with machine-made structural markup** — scenes, speakers, cast,
+narrators — in the open `.sayfable` format.
+
+Speaker attribution measured against human annotation
+([PDNC](https://github.com/Priya22/project-dialogism-novel-corpus), LREC 2022):
+**95.8% agreement on 7,013 quotations** across seven books. See [Benchmark](#benchmark).
+
+```
+Books  31   ·   52,850 paragraphs   ·   5,698 scenes   ·   1,667 characters
+             14,513 speech spans    ·   10.6 MB for the whole corpus
+```
+
+Books are **release assets**, not repository files. Start from the catalogue — it lists every
+book with its size, `sha256` and two download addresses:
+
+```bash
+curl -L https://github.com/kubataba/sayfable-books/releases/latest/download/catalog.json -o catalog.json
+curl -LO https://github.com/kubataba/sayfable-books/releases/download/books-v1/Dracula.sayfable
+```
+
+The same file is archived on Zenodo and can be fetched from there instead:
+
+```bash
+curl -L "https://zenodo.org/records/21963127/files/Dracula.sayfable?download=1" -o Dracula.sayfable
+```
+
+**Both addresses are equal, not primary and backup.** Zenodo keeps the file permanently and under
+a DOI; the GitHub release serves it quickly. Switching between them is safe because `sha256` in
+the catalogue verifies the *file*, not the source.
+
+`releases/latest/download/catalog.json` is a **stable address**: it does not change when
+`books-v2` is published, so a downloader written today keeps working. The catalogue itself names
+the release it describes (`release_tag`) and carries both DOIs.
+
+---
+
+## What this is — and what it is not
+
+`.sayfable` is **not** a bag of statistical features and not a "semantic analysis". It is the
+structure of a book, read out and written down:
+
+- **scenes** — label, boundaries in paragraphs, a passport (who, where, when, what it leads to,
+  causal weight) and mood from a closed vocabulary;
+- **speakers** — who says each paragraph and each quote inside a paragraph, with character
+  offsets;
+- **cast** — people with aliases, gender, age band and importance; relations between them with
+  polarity and the point where they change; character cards;
+- **narrator** of every chapter, and a profile of the book's narrator;
+- **chapter weight** for the plot, key paragraphs, and a **book card** — plot type, arc,
+  protagonist, fortune curve.
+
+**There are no retellings — only references.** A character card does not describe an appearance
+in words; it points at the paragraphs where the book describes it. The package therefore never
+competes with the book and never replaces it.
+
+Every layer carries **provenance**: which pass produced it, which model, how many units and with
+what parse status, the prompt fingerprint, first and last call time, cost, and whether the answer
+hit the output ceiling. That is what lets you judge the markup instead of trusting it.
+
+---
+
+## Format specification (`.sayfable` v1)
+
+A ZIP container:
+
+```
+manifest.json          book, rights, source provenance, fingerprints, table of contents
+text/chNN.json         paragraphs of one chapter, with character offsets
+markup/chNN.json       episodes, speakers, quotes, chapter narrator, chapter weight
+characters.json        cast, aliases, relations, cards, book card
+provenance.json        how each layer was produced
+```
+
+### `manifest.json`
+
+| field | meaning |
+|---|---|
+| `format` | always `"sayfable"` |
+| `format_version` | `1`. **A reader MUST refuse an unknown version** rather than parse what it can |
+| `book` | `slug`, `title`, `author`, `language`, `year_first_published` |
+| `rights` | `author_death`, `translator_death`, `us_public_domain`, `eu_public_domain_from`, `spain_public_domain_from`, `jurisdiction` — the year from which the book is free in that jurisdiction |
+| `source` | where the text came from: `gutenberg_id`, `url`, `sha256`, `downloaded_at` |
+| `fingerprints.content_sha256` | **addressing fingerprint** — sha256 over lines `"<chapter>.<paragraph>\t<text>"` with whitespace collapsed. Markup is valid only for text with this fingerprint |
+| `counts` | chapters, paragraphs, episodes, characters, speech spans |
+| `chapters[]` | `chapter`, `title`, `paragraphs`, `chars`, `book_start` — the table of contents, so a reader finds the file it needs without unpacking the rest |
+
+### `text/chNN.json`
+
+```json
+{"chapter": 1, "title": "II The Machine", "chars": 25302,
+ "paragraphs": [{"i": 0, "start": 0, "end": 438, "book_start": 25304, "text": "…"}]}
+```
+
+- `i` — paragraph number inside the chapter. The pair `chapter.paragraph` is the address the
+  whole markup uses.
+- `start`/`end` — **offsets in characters** from the start of the chapter; `book_start` from the
+  start of the book (paragraphs are joined by `\n\n`). An offset survives an edit to a
+  neighbouring paragraph; the book fingerprint does not.
+- Text is normalised: single line breaks are collapsed to spaces, paragraphs split on blank
+  lines. A chapter with no blank lines at all is split into groups of five sentences.
+
+### `markup/chNN.json`
+
+```json
+{"chapter": 1,
+ "episodes": [{"key": "1.0-7", "start": 0, "end": 7,
+               "label": "Starkfield street, night", "reason": "start",
+               "tags": ["romantic", "suspense"],
+               "passport": {"who": ["Ethan Frome"], "where": "Starkfield street",
+                            "when": "same evening", "leads_to": "sets up jealousy",
+                            "causal_weight": 0.5},
+               "skeleton": ["1.0", "1.1", "1.4"]}],
+ "speakers": {"15": "Zeena Frome", "18": "Ethan Frome"},
+ "speech": [{"paragraph": 2, "sentence": "\u201c…\u201d he thought.",
+             "spans": [{"speaker": "Ethan Frome", "text": "…", "start": 300, "end": 341}]}],
+ "narrator": null, "weight": {"label": "Introduces Ethan", "weight": 0.3}, "reference": null}
+```
+
+- **`episodes`** — scenes as the model sees them. `key` is `chapter.start-end`, boundaries are
+  inclusive paragraph numbers. `tags` come from a closed vocabulary (`comic`, `conflict`,
+  `reflective`, `romantic`, `suspense`, `tragic`).
+- **`speakers`** — the speaker of a paragraph: key is the paragraph number as a string, value is
+  a canonical name from `characters.json`.
+- **`speech`** — quotes inside a paragraph, with offsets inside that paragraph.
+- **`narrator`** — the chapter's narrator; **`weight`** — how much the chapter carries the plot;
+  **`reference`** — what a reader must know to follow this chapter.
+
+**Meaningful emptiness.** `narrator: null` means *omniscient narrator* — an answer, not a gap.
+An empty `tags: []` means *asked, none of the six fit* — not *not asked*. A reader must not
+collapse the two.
+
+**The narrator is an entity.** Where the narrator speaks, the speaker is `"Narrator"`, and that
+name is declared in `characters.json` like any other.
+
+### `characters.json`
+
+- **`entities[]`** — `canonical`, `members` (all spellings), `same_as` (alias of another person),
+  `gender`, `ageBand`, `importance` (`major`/`supporting`/`minor`), `type`
+  (`person`/`place`/`org`).
+- **`cards`** — per person: appearance, habits, history, arc, occupation — each as **references
+  to paragraphs**, not prose.
+- **`relations[]`** — `a`, `b`, `kind`, `polarity`, `polarity_start`, `changed`, `paragraphs`.
+- **`narrator`** — the book narrator's profile; **`book`** — the book card: plot type, arc,
+  protagonist, fortune curve, anchor paragraphs.
+
+### `provenance.json`
+
+```json
+{"produced_by": {"tool": "sayfable-corpus", "pipeline_passes": ["A", "B", "…"]},
+ "layers": [{"field": "paragraph_speakers", "address": "paragraph", "pass": "B",
+             "model": "deepseek-chat", "units": {"total": 10, "by_status": {"ok": 10}},
+             "prompt_sha256": ["12b05538dfb6"], "cost_usd": 0.0109,
+             "per_unit": {"ch0": {"status": "ok", "at": "…", "truncated": false}}}]}
+```
+
+Provenance is generated from the same table that assembles the markup, so it cannot drift from
+the content. Raw model answers are **not** shipped: they contain whole chapters of the book.
+
+---
+
+## Books
+
+| Book | Author | Year | PG | Ch | Paragraphs | Scenes | Cast | Speech | Size | Jurisdiction |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Jane Eyre | Charlotte Bronte | 1847 | 1260 | 46 | 4076 | 309 | 61 | 726 | 0.68 MB | US+EU+UK |
+| Crime and Punishment | Fyodor Dostoevsky (trans. Constance Garnett) | 1866 | 2554 | 48 | 3924 | 256 | 55 | 1098 | 0.69 MB | US+EU, Spain from 2027 |
+| Great Expectations | Charles Dickens | 1861 | 1400 | 59 | 3834 | 370 | 53 | 1199 | 0.68 MB | US+EU+UK |
+| Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 339 | 58 | 1998 | 0.66 MB | US+EU+UK |
+| Tess of the d'Urbervilles | Thomas Hardy | 1891 | 110 | 60 | 3260 | 366 | 55 | 750 | 0.58 MB | US+EU+UK |
+| Moby Dick; Or, The Whale | Herman Melville | 1851 | 2701 | 137 | 2523 | 445 | 61 | 342 | 0.79 MB | US+EU+UK |
+| Emma | Jane Austen | 1815 | 158 | 55 | 2320 | 237 | 54 | 450 | 0.54 MB | US+EU+UK |
+| Pride and Prejudice | Jane Austen | 1813 | 1342 | 61 | 2222 | 365 | 61 | 384 | 0.47 MB | US+EU+UK |
+| Adventures of Huckleberry Finn | Mark Twain | 1884 | 76 | 44 | 2186 | 248 | 59 | 189 | 0.37 MB | US+EU+UK |
+| Dracula | Bram Stoker | 1897 | 345 | 27 | 2093 | 269 | 58 | 254 | 0.46 MB | US+EU+UK |
+| A Portrait of the Artist as a Young Man | James Joyce | 1916 | 4217 | 12 | 2085 | 115 | 54 | 686 | 0.28 MB | US+EU+UK |
+| The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2073 | 163 | 56 | 575 | 0.40 MB | US+EU+UK |
+| Wuthering Heights | Emily Bronte | 1847 | 768 | 34 | 1942 | 199 | 41 | 881 | 0.45 MB | US+EU+UK |
+| The Late Tenant | Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel | 1906 | 35691 | 22 | 1674 | 137 | 60 | 490 | 0.26 MB | US+EU, Spain from 2028 |
+| The Great Gatsby | F. Scott Fitzgerald | 1925 | 64317 | 10 | 1635 | 91 | 51 | 444 | 0.20 MB | US+EU+UK |
+| The Picture of Dorian Gray | Oscar Wilde | 1890 | 174 | 21 | 1503 | 103 | 91 | 531 | 0.28 MB | US+EU+UK |
+| Treasure Island | Robert Louis Stevenson | 1883 | 120 | 35 | 1388 | 207 | 60 | 549 | 0.28 MB | US+EU+UK |
+| The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 46 | 1375 | 236 | 61 | 330 | 0.27 MB | US+EU+UK |
+| The Red Badge of Courage | Stephen Crane | 1895 | 73 | 24 | 969 | 121 | 36 | 193 | 0.18 MB | US+EU+UK |
+| The War of the Worlds | H. G. Wells | 1898 | 36 | 28 | 889 | 208 | 61 | 41 | 0.21 MB | US+EU, Spain from 2027 |
+| The Scarlet Letter | Nathaniel Hawthorne | 1850 | 25344 | 26 | 827 | 115 | 59 | 301 | 0.29 MB | US+EU+UK |
+| Silas Marner | George Eliot | 1861 | 550 | 22 | 813 | 91 | 46 | 356 | 0.25 MB | US+EU+UK |
+| The Turn of the Screw | Henry James | 1898 | 209 | 25 | 788 | 69 | 20 | 80 | 0.16 MB | US+EU+UK |
+| Mrs. Dalloway | Virginia Woolf | 1925 | 71865 | 9 | 780 | 78 | 61 | 266 | 0.21 MB | US+EU+UK |
+| The Sign of the Four | Arthur Conan Doyle | 1890 | 2097 | 13 | 774 | 66 | 61 | 326 | 0.16 MB | US+EU+UK |
+| Frankenstein | Mary Shelley | 1818 | 84 | 28 | 764 | 175 | 60 | 87 | 0.25 MB | US+EU+UK |
+| Ethan Frome | Edith Wharton | 1911 | 4517 | 10 | 739 | 66 | 39 | 261 | 0.13 MB | US+EU+UK |
+| A Christmas Carol | Charles Dickens | 1843 | 46 | 9 | 715 | 54 | 30 | 294 | 0.12 MB | US+EU+UK |
+| The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson | 1886 | 43 | 10 | 339 | 71 | 25 | 186 | 0.10 MB | US+EU+UK |
+| The Time Machine | H. G. Wells | 1895 | 35 | 17 | 308 | 83 | 59 | 85 | 0.12 MB | US+EU, Spain from 2027 |
+| Heart of Darkness | Joseph Conrad | 1899 | 219 | 6 | 198 | 46 | 61 | 161 | 0.12 MB | US+EU+UK |
+
+**Two books are not yet free in Spain**: *Crime and Punishment* (Garnett translation) and
+*The War of the Worlds* — both from 2027. The `rights` block is in every package and in
+`catalog.json`, so a distributor can decide **before** downloading. Public domain is determined
+by US law; outside the US the `rights` fields apply, and the decision is the distributor's.
+
+### Known limits
+
+- **The cast list is capped per book.** Books marked before 16.08.2026 hit a ceiling of 60
+  names; the ceiling is now 90. Eight books sit exactly at 60 and one at 90 — for those, the
+  cast is truncated, not complete.
+- **Unnamed speakers are under-covered.** Where a book identifies a speaker only by description
+  ("the artilleryman", "the tattered soldier"), the pipeline keeps the narrator but drops the
+  rest. *The War of the Worlds* is the clearest case: 41 paragraphs of attributed speech against
+  273 paragraphs containing quotes.
+- **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
+  which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## Benchmark
+
+Speaker attribution against [PDNC](https://github.com/Priya22/project-dialogism-novel-corpus)
+(Vishnubhotla, Hammond & Hirst, LREC 2022) — human-annotated quotations in full-length novels.
+Seven of their novels are in this corpus.
+
+| Book | Quotations | Found | **Agreement** |
+|---|---:|---:|---:|
+| The Awakening | 548 | 78.6% | **97.7%** |
+| Emma | 1550 | 84.6% | **97.5%** |
+| Pride and Prejudice | 1249 | 89.4% | **97.4%** |
+| The Sign of the Four | 592 | 81.6% | **97.3%** |
+| The Picture of Dorian Gray | 1117 | 74.7% | **96.9%** |
+| The Age of Innocence | 1271 | 83.9% | **96.5%** |
+| Oliver Twist | 2323 | 76.2% | **91.6%** |
+| **total** | **8650** | **81.1%** | **95.8%** |
+
+### Three caveats, without which the number is dishonest
+
+1. **"Found" is 81%, not 100%.** Editions differ; 19% of PDNC quotations do not appear verbatim
+   in our text. That is a limit of the measurement, not an error — but we say it, rather than
+   leaving it to a reviewer.
+2. **We have not checked whether those 19% are random.** If the missing ones are systematically
+   the hard cases (short, split by a narrative tag), the number is optimistic. Unmeasured.
+3. **The sample leans easy.** Three of seven books are Austen and Wharton — drawing rooms with
+   an explicit "said he". The hardest book, *Oliver Twist*, scored lowest at 91.6%.
+
+**How the number moved from 91.2% to 95.8%** — by fixing the comparison, not the markup: PDNC's
+`quoteText` concatenates fragments split by a narrative tag (searching by the longest fragment
+raised coverage from 43.7% to 76.2%); diacritics ("Léonce" vs "Leonce") cost 74 false
+mismatches; the two sides pick different main names for the same person, so alias **sets** must
+be compared, not their representatives. One typo in the human annotation ("May Wellend") caused
+115 further false mismatches.
+
+Reproduce:
+
+```bash
+python3 bench/bench_pdnc.py --fetch      # downloads PDNC data from its authors
+python3 bench/bench_pdnc.py --all
+```
+
+PDNC data is **not** redistributed here — its repository states no licence. `bench/results.json`
+holds our numbers so a foreign run has something to compare against.
+
+---
+
+## Verify a package
+
+```bash
+python3 tools/check_package.py Dracula.sayfable
+```
+
+It **refuses**, it does not warn: offsets must match the text, episodes must reference existing
+paragraphs, every speaker must exist in the cast, every chapter in the manifest must have both
+its text and its markup, provenance must not be empty, and the addressing fingerprint must match
+the text. Until an independent check exists, a format is not a format — it is one application's
+save file.
+
+---
+
+## Versioning
+
+The release tag versions the **format**, not a book: `books-v1` for `format_version: 1`. Fixing
+the markup of one book produces `books-v2` **with all books re-issued**. The whole corpus is
+10.6 MB, and a single consistent set is worth more than per-book version lines nobody can align.
+
+`catalog.json` ships beside the assets and is generated from the packages themselves — never
+written by hand. It carries `sha256` and `bytes` for every asset, so a downloader can verify and
+show the size before fetching.
+
+---
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21963126.svg)](https://doi.org/10.5281/zenodo.21963126)
+
+The corpus is archived on Zenodo. If you use it, please cite:
+
+> Emkuzhev, E. (2026). *SayFable Books: 31 annotated novels in the .sayfable format*
+> (version books-v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21963126
+
+The DOI above always resolves to the latest version. To cite this specific release, use the
+version DOI [10.5281/zenodo.21963127](https://doi.org/10.5281/zenodo.21963127).
+
+Attribution is a condition of the CC BY 4.0 licence on the markup layer, not a request.
+
+The benchmark compares against the Project Dialogism Novel Corpus (Vishnubhotla, Hammond &
+Hirst, LREC 2022), which is **not** redistributed here — `bench/bench_pdnc.py --fetch`
+downloads it from the authors.
+
+---
+
+## Licences — three layers
+
+| what | licence | why |
+|---|---|---|
+| book text (`text/`) | **public domain** | nobody's. The `rights` block gives the years per jurisdiction |
+| markup (`markup/`, `characters.json`, `provenance.json`, `manifest.json`) | **CC BY 4.0** | our work. Attribution is a condition, not a request |
+| code (`bench/`, `tools/`) | **Apache 2.0** | CC is not meant for software: no patent grant, no warranty disclaimer |
+
+Source texts come from [Project Gutenberg](https://www.gutenberg.org); each package records its
+`gutenberg_id`, URL and the sha256 of the file that was downloaded.

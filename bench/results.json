@@ -1,0 +1,66 @@
+{
+ "benchmark": "PDNC speaker attribution",
+ "corpus": {
+  "name": "Project Dialogism Novel Corpus",
+  "citation": "Vishnubhotla, Hammond & Hirst, LREC 2022",
+  "url": "https://github.com/Priya22/project-dialogism-novel-corpus"
+ },
+ "measured_at": "2026-08-15",
+ "release": "books-v1",
+ "totals": {
+  "quotations": 8650,
+  "found": 7013,
+  "found_share": 0.811,
+  "agreed": 6716,
+  "agreement": 0.958
+ },
+ "books": [
+  {
+   "book": "The_Awakening",
+   "quotations": 548,
+   "found_share": 0.786,
+   "agreement": 0.977
+  },
+  {
+   "book": "Emma",
+   "quotations": 1550,
+   "found_share": 0.846,
+   "agreement": 0.975
+  },
+  {
+   "book": "Pride_and_Prejudice",
+   "quotations": 1249,
+   "found_share": 0.894,
+   "agreement": 0.974
+  },
+  {
+   "book": "The_Sign_of_the_Four",
+   "quotations": 592,
+   "found_share": 0.816,
+   "agreement": 0.973
+  },
+  {
+   "book": "The_Picture_of_Dorian_Gray",
+   "quotations": 1117,
+   "found_share": 0.747,
+   "agreement": 0.969
+  },
+  {
+   "book": "The_Age_of_Innocence",
+   "quotations": 1271,
+   "found_share": 0.839,
+   "agreement": 0.965
+  },
+  {
+   "book": "Oliver_Twist",
+   "quotations": 2323,
+   "found_share": 0.762,
+   "agreement": 0.916
+  }
+ ],
+ "caveats": [
+  "19% of PDNC quotations were not found verbatim in our editions — a limit of the measurement",
+  "whether those 19% are random has not been measured",
+  "three of seven books are Austen/Wharton: dialogue with explicit attribution tags"
+ ]
+}
