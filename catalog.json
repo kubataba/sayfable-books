@@ -7,10 +7,10 @@
   "concept": "10.5281/zenodo.21963126",
   "version": "10.5281/zenodo.21963127"
  },
- "generated_at": "2026-08-16T13:30:32",
+ "generated_at": "2026-08-16T13:44:06",
  "totals": {
   "books": 31,
-  "bytes": 10628244,
+  "bytes": 10628243,
   "paragraphs": 52850,
   "episodes": 5698,
   "characters": 1667,
@@ -28,8 +28,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/A_Christmas_Carol.sayfable?download=1"
    ],
-   "bytes": 115348,
-   "sha256": "a3ec9a16034ef4ffd1db22387a809b83755442a579eed5a34a8adca455804d07",
+   "bytes": 115347,
+   "sha256": "c90b512e79aca192f01f07ee5093c962278509474d5ae987cd57aea5b2794bab",
    "counts": {
     "chapters": 9,
     "paragraphs": 715,
@@ -65,8 +65,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/A_Portrait_of_the_Artist.sayfable?download=1"
    ],
-   "bytes": 283523,
-   "sha256": "e7b3ee89db8f4f9226f33bdd6fb11323457a31489c61ece935251278502e310b",
+   "bytes": 283522,
+   "sha256": "2c9c655bffaac7da4e86808a1c9034bee3b3baddd1e37c3f5b7721a57c0c0cf8",
    "counts": {
     "chapters": 12,
     "paragraphs": 2085,
@@ -102,8 +102,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Adventures_of_Huckleberry_Finn.sayfable?download=1"
    ],
-   "bytes": 369329,
-   "sha256": "32d6db441b57758efb159db9cfa8f05516dc78a585f1e7fb9f308eaf6bb29da2",
+   "bytes": 369328,
+   "sha256": "e57b64f6dd5bd878edba6b85ef51f85239cd8d00a8df612666f8b29b0d889689",
    "counts": {
     "chapters": 44,
     "paragraphs": 2186,
@@ -140,7 +140,7 @@
     "https://zenodo.org/records/21963127/files/Crime_and_Punishment.sayfable?download=1"
    ],
    "bytes": 690822,
-   "sha256": "8bce1ec35b862f1a5a4c326efe2aede70b53bc63392575ae881e959a7dc70516",
+   "sha256": "6aef153078f155253da4227eec0d820ad08a60383f4aae9918c8ead08421ceda",
    "counts": {
     "chapters": 48,
     "paragraphs": 3924,
@@ -177,7 +177,7 @@
     "https://zenodo.org/records/21963127/files/Dr_Jekyll_and_Mr_Hyde.sayfable?download=1"
    ],
    "bytes": 95671,
-   "sha256": "a02349fd2ccde7b2087c68d6df683f61c8322e190525305201086817d01599ee",
+   "sha256": "25861299baa0486890932ad11e373d33bc3381e9c3bda62687f5b706f209712e",
    "counts": {
     "chapters": 10,
     "paragraphs": 339,
@@ -213,8 +213,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Dracula.sayfable?download=1"
    ],
-   "bytes": 462646,
-   "sha256": "c4d5725d49f1938d505cd6c92b6b30aa49b2f1de613c4809e601f48a552bc9bf",
+   "bytes": 462645,
+   "sha256": "b95ee2f21aa9c77f6c42b8c911abb6cd5c8c86d285c7b238389a0c1c94778e27",
    "counts": {
     "chapters": 27,
     "paragraphs": 2093,
@@ -251,7 +251,7 @@
     "https://zenodo.org/records/21963127/files/Emma.sayfable?download=1"
    ],
    "bytes": 543371,
-   "sha256": "86173797de88373ad55d9441fedd227ca5bab1d6199f617c967316ef89801121",
+   "sha256": "0a17e4db4ee6d9c0d5e1e6cfb798f0c5be0a28620477aaa92da57904f455acec",
    "counts": {
     "chapters": 55,
     "paragraphs": 2320,
@@ -287,8 +287,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Ethan_Frome.sayfable?download=1"
    ],
-   "bytes": 134287,
-   "sha256": "59ea8fd1e5fc58041119f4ae1f76244d66793a13abe5dd0f5931d1447b5cf82f",
+   "bytes": 134286,
+   "sha256": "4ad86a59767b6780affc0f2c9b2ae3e8547b34d3898328512cbfaeeb998d354c",
    "counts": {
     "chapters": 10,
     "paragraphs": 739,
@@ -324,8 +324,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Frankenstein.sayfable?download=1"
    ],
-   "bytes": 247506,
-   "sha256": "dbf98385000ae38df83db6f1c50b4af0878c91e5fb9ed89f255cd27b581155a0",
+   "bytes": 247505,
+   "sha256": "4974082867ea5d5340e8c29d6b238757857bb8b8acd4f84aa71e64b658422a40",
    "counts": {
     "chapters": 28,
     "paragraphs": 764,
@@ -361,8 +361,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Great_Expectations.sayfable?download=1"
    ],
-   "bytes": 677761,
-   "sha256": "adc81533f8c0ca82268721e7c9194a53ea78a5ebea6262b042a666bf0be31659",
+   "bytes": 677764,
+   "sha256": "57446d4186fddc5a236431cc4e94b314ccbda610cebdd8b310ca62d7fde3fe5c",
    "counts": {
     "chapters": 59,
     "paragraphs": 3834,
@@ -398,8 +398,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Heart_of_Darkness.sayfable?download=1"
    ],
-   "bytes": 119098,
-   "sha256": "0a0b0b853308e918f72d5e521c10aaac6019aeea0a51e0da2374864b1065d9f1",
+   "bytes": 119097,
+   "sha256": "3dfa832bec408c929717b3e3d4c9210111b530c8b1104985932d55f35f279100",
    "counts": {
     "chapters": 6,
     "paragraphs": 198,
@@ -435,8 +435,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Jane_Eyre.sayfable?download=1"
    ],
-   "bytes": 677376,
-   "sha256": "960eba9d08ab74b8bc4c26afce8d53c0d5a4ac0477fdb3e43ba07c6a8b774a71",
+   "bytes": 677377,
+   "sha256": "8e81055dd2a75bae827f4798e6aaa2e00f1251b5d9dd70265f5b0e50b2cdcfb8",
    "counts": {
     "chapters": 46,
     "paragraphs": 4076,
@@ -473,7 +473,7 @@
     "https://zenodo.org/records/21963127/files/Moby_Dick.sayfable?download=1"
    ],
    "bytes": 793443,
-   "sha256": "d78dc9a90a2c89921969d27d242207b05880c60b174c3c97748662857d512fa5",
+   "sha256": "e00b2825e915136c323398027e86dbe91149b975160a6243423379243f96371b",
    "counts": {
     "chapters": 137,
     "paragraphs": 2523,
@@ -509,8 +509,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Mrs_Dalloway.sayfable?download=1"
    ],
-   "bytes": 208129,
-   "sha256": "44a45c30fe2675321694f59f84b4def377987f357b10e371495528fdbe9b09af",
+   "bytes": 208130,
+   "sha256": "abdca06888c09023e2ea3f169944263dde155768f648231541d8fe45ddb382cf",
    "counts": {
     "chapters": 9,
     "paragraphs": 780,
@@ -547,7 +547,7 @@
     "https://zenodo.org/records/21963127/files/Oliver_Twist.sayfable?download=1"
    ],
    "bytes": 661222,
-   "sha256": "27b519ea46c78177e524ea9aa0bd5b658de02fd7fa6a0e62cf63eebb2968ce1e",
+   "sha256": "2d4e6b9a202acc45020e7207d3676746b965ca669605730ed58b791044b3157a",
    "counts": {
     "chapters": 53,
     "paragraphs": 3834,
@@ -584,7 +584,7 @@
     "https://zenodo.org/records/21963127/files/Pride_and_Prejudice.sayfable?download=1"
    ],
    "bytes": 468895,
-   "sha256": "8a967ebd7cc9e48dfe1d54689453c5670500fcfe8f6b93845fcb6f3411934c6f",
+   "sha256": "66f0e2edb58e63a77e82b30cb9ad17a580c837ca3974e199fd8f261d299d281a",
    "counts": {
     "chapters": 61,
     "paragraphs": 2222,
@@ -621,7 +621,7 @@
     "https://zenodo.org/records/21963127/files/Silas_Marner.sayfable?download=1"
    ],
    "bytes": 247264,
-   "sha256": "9d76c35c2b39c6d84ef87b6a84c3e852d7d52e914c4ad036070b7b1d8b033fd0",
+   "sha256": "962d5495a62c83310cbdc12a2195ee594a2457e5838b6dee77475ace0572b19c",
    "counts": {
     "chapters": 22,
     "paragraphs": 813,
@@ -658,7 +658,7 @@
     "https://zenodo.org/records/21963127/files/Tess_of_the_dUrbervilles.sayfable?download=1"
    ],
    "bytes": 583471,
-   "sha256": "f22b4b4d4c17665601e8c96866e73ee9afcb8a640fde12bf061def6e67a7554f",
+   "sha256": "9e66e97617b6ba9666dc48498c10f07846fd2b02b15209c9160968a2f7a01a34",
    "counts": {
     "chapters": 60,
     "paragraphs": 3260,
@@ -695,7 +695,7 @@
     "https://zenodo.org/records/21963127/files/The_Age_of_Innocence.sayfable?download=1"
    ],
    "bytes": 403156,
-   "sha256": "d6954a14c5ae3562122388b29edb39e2c2abae8d13e649c71cbaf78d7e2d892d",
+   "sha256": "029909487ea7a5dec4bfc1e9c36937f4f7cec0a8f6c949e2714aa9dfc098f971",
    "counts": {
     "chapters": 34,
     "paragraphs": 2073,
@@ -732,7 +732,7 @@
     "https://zenodo.org/records/21963127/files/The_Awakening.sayfable?download=1"
    ],
    "bytes": 273890,
-   "sha256": "6a560fb8ae9e4d14817471b8aec9af7f160d7c51ad55c5d5537e46e93f748315",
+   "sha256": "368e8b8d9bbe8ff4a9e4a4a99b04692b20b8b97abd92c0874e33ca4bbbf6639f",
    "counts": {
     "chapters": 46,
     "paragraphs": 1375,
@@ -769,7 +769,7 @@
     "https://zenodo.org/records/21963127/files/The_Great_Gatsby.sayfable?download=1"
    ],
    "bytes": 195130,
-   "sha256": "0d67783ae31b43246abe02e1d7a4a43800bdc820611d32d75e356ae471803118",
+   "sha256": "5d34b0c94e651e12cb1252fb19bf4a1c6cf3d000825c2d0c3d8d4c141e7f05ce",
    "counts": {
     "chapters": 10,
     "paragraphs": 1635,
@@ -806,7 +806,7 @@
     "https://zenodo.org/records/21963127/files/The_Late_Tenant.sayfable?download=1"
    ],
    "bytes": 263948,
-   "sha256": "98156a586c34fb02e23532f1e42eb9a7a9b96cf3d1f7c5566351e978fba94e71",
+   "sha256": "f4a4abddbd6c63ad699b335ae53d5443e346889e61a8745612875a5b1d67d18e",
    "counts": {
     "chapters": 22,
     "paragraphs": 1674,
@@ -846,7 +846,7 @@
     "https://zenodo.org/records/21963127/files/The_Picture_of_Dorian_Gray.sayfable?download=1"
    ],
    "bytes": 276869,
-   "sha256": "5ce5d1471c28b93ab298e685ad74b314f3f222d257d32b2b4b0c9221199ca9dd",
+   "sha256": "fe5ffe1aae61fe6cbe22e2ce1f409dc8e7c9939364d2509382697db7741167ff",
    "counts": {
     "chapters": 21,
     "paragraphs": 1503,
@@ -883,7 +883,7 @@
     "https://zenodo.org/records/21963127/files/The_Red_Badge_of_Courage.sayfable?download=1"
    ],
    "bytes": 180882,
-   "sha256": "2e2ba7aff23609fa3f97d8b53ba8dc6f85a7f2963c0330854ad6659ce8b7b1ee",
+   "sha256": "da983488d7e84c04cb5954c7ab36e10279bf3b2939f5400d3577bb64d881f407",
    "counts": {
     "chapters": 24,
     "paragraphs": 969,
@@ -919,8 +919,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/The_Scarlet_Letter.sayfable?download=1"
    ],
-   "bytes": 287780,
-   "sha256": "47f62817596ccd23421e5f68c9d8de6806a6eb075ba5f7c6246fda54bc014c1f",
+   "bytes": 287779,
+   "sha256": "af5e4519cee899e804d6071ce643534111a8185036caf4a5392551dbb6c31102",
    "counts": {
     "chapters": 26,
     "paragraphs": 827,
@@ -956,8 +956,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/The_Sign_of_the_Four.sayfable?download=1"
    ],
-   "bytes": 158259,
-   "sha256": "edc4a65f446a964e90f3ef69a81d874aa2a50005d4b4b86bab0b58992fa87925",
+   "bytes": 158260,
+   "sha256": "9f4990d9798efe1053922a16d1fa30110c8d277c5c5fe8c8a89a42968749094d",
    "counts": {
     "chapters": 13,
     "paragraphs": 774,
@@ -994,7 +994,7 @@
     "https://zenodo.org/records/21963127/files/The_Time_Machine.sayfable?download=1"
    ],
    "bytes": 115268,
-   "sha256": "1c308071bf70078adfd6261049f4290d887ce0923cb0bc6adf999064cdb0801c",
+   "sha256": "09cbb10c5afb979b87faa2ec9b27043e806f025391fea975b11fff08d17b6bed",
    "counts": {
     "chapters": 17,
     "paragraphs": 308,
@@ -1031,7 +1031,7 @@
     "https://zenodo.org/records/21963127/files/The_Turn_of_the_Screw.sayfable?download=1"
    ],
    "bytes": 157590,
-   "sha256": "0a4642160c03c32a7a141081c8486ed645e9acb2306908c4a84c17fa1ccc2e5a",
+   "sha256": "72aaaa7ca2c5a76aa8c4f7fd678f36ab836ea73334adcf48f463df086a7e5062",
    "counts": {
     "chapters": 25,
     "paragraphs": 788,
@@ -1068,7 +1068,7 @@
     "https://zenodo.org/records/21963127/files/The_War_of_the_Worlds.sayfable?download=1"
    ],
    "bytes": 206369,
-   "sha256": "c3cbeab3e570e397bf4ec03ba8f57e1a358eb07d7bfba45bb83852f71425a5e9",
+   "sha256": "50589b251147173058ae5b66136c862d68002a9200d100eca8ce022e8b52ec67",
    "counts": {
     "chapters": 28,
     "paragraphs": 889,
@@ -1105,7 +1105,7 @@
     "https://zenodo.org/records/21963127/files/Treasure_Island.sayfable?download=1"
    ],
    "bytes": 277773,
-   "sha256": "e706b827270f2af19206a0d11fddec8ce186903f08a0fc7744c4a340b74e037f",
+   "sha256": "7c8c837cd4eb635358863835609462a7b9748485a148478a87def9dbcbf56c5f",
    "counts": {
     "chapters": 35,
     "paragraphs": 1388,
@@ -1141,8 +1141,8 @@
    "mirrors": [
     "https://zenodo.org/records/21963127/files/Wuthering_Heights.sayfable?download=1"
    ],
-   "bytes": 452168,
-   "sha256": "ff5975a0248a4890685b70bd9f451d3d6b539efbdbbd4bd618ed957cf8ec7d81",
+   "bytes": 452169,
+   "sha256": "a81215692ac58bb472b53f6d07dc78cce68637adfb0c268c93f26529348fde8d",
    "counts": {
     "chapters": 34,
     "paragraphs": 1942,
