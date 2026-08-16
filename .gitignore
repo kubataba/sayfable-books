@@ -8,3 +8,4 @@
 # PDNC data is fetched by `bench/bench_pdnc.py --fetch`, never redistributed: it is someone
 # else's corpus and its repository states no licence.
 bench/pdnc/
+.DS_Store
