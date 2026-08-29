@@ -6,16 +6,16 @@ authors:
   - family-names: "Emkuzhev"
     given-names: "Eduard"
     orcid: "https://orcid.org/0009-0003-0961-4308"
-version: books-v1
+version: books-v2
 doi: 10.5281/zenodo.21963126
 identifiers:
   - type: doi
     value: 10.5281/zenodo.21963126
     description: "Concept DOI — always resolves to the latest version"
   - type: doi
-    value: 10.5281/zenodo.21963127
-    description: "Version DOI — this release (books-v1)"
-date-released: 2026-08-16
+    value: 10.5281/zenodo.22160196
+    description: "Version DOI — this release (books-v2)"
+date-released: 2026-08-29
 url: "https://github.com/kubataba/sayfable-books"
 repository-code: "https://github.com/kubataba/sayfable-books"
 license:
@@ -31,7 +31,7 @@ abstract: >-
   than paraphrasing it: character cards and chapter references are paragraph
   addresses, not prose. Every layer carries per-unit provenance — which pass
   produced it, which model, parse status, prompt fingerprint and cost. Speaker
-  attribution agrees with human annotation (PDNC, LREC 2022) on 95.8% of the
+  attribution agrees with human annotation (PDNC, LREC 2022) on 96.2% of the
   7,013 quotations located in these editions, out of 8,650 annotated.
 keywords:
   - literary annotation

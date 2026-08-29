@@ -5,14 +5,14 @@
   "citation": "Vishnubhotla, Hammond & Hirst, LREC 2022",
   "url": "https://github.com/Priya22/project-dialogism-novel-corpus"
  },
- "measured_at": "2026-08-15",
- "release": "books-v1",
+ "measured_at": "2026-08-29",
+ "release": "books-v2",
  "totals": {
   "quotations": 8650,
   "found": 7013,
   "found_share": 0.811,
-  "agreed": 6716,
-  "agreement": 0.958
+  "agreed": 6743,
+  "agreement": 0.962
  },
  "books": [
   {
@@ -40,27 +40,28 @@
    "agreement": 0.973
   },
   {
+   "book": "The_Age_of_Innocence",
+   "quotations": 1271,
+   "found_share": 0.839,
+   "agreement": 0.969
+  },
+  {
    "book": "The_Picture_of_Dorian_Gray",
    "quotations": 1117,
    "found_share": 0.747,
    "agreement": 0.969
   },
   {
-   "book": "The_Age_of_Innocence",
-   "quotations": 1271,
-   "found_share": 0.839,
-   "agreement": 0.965
-  },
-  {
    "book": "Oliver_Twist",
    "quotations": 2323,
    "found_share": 0.762,
-   "agreement": 0.916
+   "agreement": 0.929
   }
  ],
  "caveats": [
   "19% of PDNC quotations were not found verbatim in our editions — a limit of the measurement",
   "whether those 19% are random has not been measured",
-  "three of seven books are Austen/Wharton: dialogue with explicit attribution tags"
+  "three of seven books are Austen/Wharton: dialogue with explicit attribution tags",
+  "two of the seven (Oliver Twist, The Age of Innocence) were revised by hand for books-v2; the other five are byte-identical to books-v1 and their agreement is unchanged"
  ]
 }

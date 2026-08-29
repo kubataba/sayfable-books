@@ -5,10 +5,10 @@ narrators — in the open `.sayfable` format.
 
 Speaker attribution measured against human annotation
 ([PDNC](https://github.com/Priya22/project-dialogism-novel-corpus), LREC 2022):
-**95.8% agreement on 7,013 quotations** across seven books. See [Benchmark](https://github.com/kubataba/sayfable-books#benchmark).
+**96.2% agreement on 7,013 quotations** across seven books. See [Benchmark](https://github.com/kubataba/sayfable-books#benchmark).
 
 ```
-Books  31   ·   52,850 paragraphs   ·   5,698 scenes   ·   1,667 characters
+Books  31   ·   52,850 paragraphs   ·   5,698 scenes   ·   1,757 characters
              14,513 speech spans    ·   10.6 MB for the whole corpus
 ```
 
@@ -17,21 +17,21 @@ book with its size, `sha256` and two download addresses:
 
 ```bash
 curl -L https://github.com/kubataba/sayfable-books/releases/latest/download/catalog.json -o catalog.json
-curl -LO https://github.com/kubataba/sayfable-books/releases/download/books-v1/Dracula.sayfable
+curl -LO https://github.com/kubataba/sayfable-books/releases/download/books-v2/Dracula.sayfable
 ```
 
 The same file is archived on Zenodo and can be fetched from there instead:
 
 ```bash
-curl -L "https://zenodo.org/records/21963127/files/Dracula.sayfable?download=1" -o Dracula.sayfable
+curl -L "https://zenodo.org/records/22160196/files/Dracula.sayfable?download=1" -o Dracula.sayfable
 ```
 
 **Both addresses are equal, not primary and backup.** Zenodo keeps the file permanently and under
 a DOI; the GitHub release serves it quickly. Switching between them is safe because `sha256` in
 the catalogue verifies the *file*, not the source.
 
-`releases/latest/download/catalog.json` is a **stable address**: it does not change when
-`books-v2` is published, so a downloader written today keeps working. The catalogue itself names
+`releases/latest/download/catalog.json` is a **stable address**: it did not change when
+`books-v2` was published, so a downloader written for `books-v1` keeps working. The catalogue itself names
 the release it describes (`release_tag`) and carries both DOIs.
 
 ---
@@ -204,14 +204,65 @@ by US law; outside the US the `rights` fields apply, and the decision is the dis
 ### Known limits
 
 - **The cast list is capped per book.** Books marked before 16.08.2026 hit a ceiling of 60
-  names; the ceiling is now 90. Counting the narrator, eight books sit exactly at 61 and one at
+  names; the ceiling is now 90. Counting the narrator, six books sit exactly at 61 and one at
   91 — for those, the cast is truncated, not complete.
-- **Unnamed speakers are under-covered.** Where a book identifies a speaker only by description
-  ("the artilleryman", "the tattered soldier"), the pipeline keeps the narrator but drops the
-  rest. *The War of the Worlds* is the clearest case: 41 paragraphs of attributed speech against
-  273 paragraphs containing quotes.
+- **Unnamed speakers were under-covered; `books-v2` fixes this at paragraph level only.** Where
+  a book identifies a speaker only by description ("the artilleryman", "the tattered soldier"),
+  the pipeline kept the narrator and dropped the rest. The v2 revision added those characters by
+  hand — *The War of the Worlds* went from 203 attributed paragraphs to 297, and its cast from
+  61 names to 72. The **quotation-level** layer was not re-run: that same book still carries only
+  41 speech spans. Paragraph-level attribution and quotation-level spans are separate layers, and
+  only the first was revised.
+- **Crowd speech is deliberately left unattributed.** Where the text names no speaker ("said
+  one", "cried some one"), or the line is a newspaper headline or an epigraph, no speaker is
+  recorded. This is a property of the novels, not a gap: it accounts for most of the 4.9% of
+  dialogue lines that carry no speaker.
 - **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
   which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## What changed in `books-v2`
+
+Paragraph-level speaker attribution was revised by hand across **16 of the 31 novels**: 823
+attributions added and 90 previously unregistered speaking characters introduced. Corpus-wide,
+the share of dialogue lines carrying a speaker rose from **92.4% to 95.1%**.
+
+The distribution is uneven, and that is itself the finding. Four novels account for two thirds
+of the additions, and in each the cause was the same: **a character who speaks at length but was
+absent from the cast list**, leaving one whole side of a dialogue unattributed.
+
+| Novel | Attribution | Added | What was missing |
+|---|---|---:|---|
+| *Frankenstein* | 54% → **97%** | 134 | the Creature — the speaker of chapters 11–16 |
+| *The War of the Worlds* | 39% → **80%** | 94 | the artilleryman and the curate; the cast listed ten astronomers from the opening chapters and neither of the narrator's two principal interlocutors |
+| *Moby-Dick* | 78% → **91%** | 132 | Fleece, Archy, Cabaco and six others; the "Extracts" front matter marked as narration |
+| *A Portrait of the Artist* | 81% → **88%** | 73 | the rector, the dean, the director and three schoolfellows |
+| *A Christmas Carol* | 86% → **91%** | 23 | the portly gentleman, Fan, the turkey boy, two husbands |
+| *The Red Badge of Courage* | 74% → **80%** | 11 | the tattered soldier, in chapter 9 |
+| *Crime and Punishment* | 87% → **92%** | 130 | Alyona Ivanovna, the pawnbroker whose murder is the plot; the police officers; the tavern scene of the student and the officer |
+| *Oliver Twist* | 93% → **95%** | 52 | Kags, the gentleman in the white waistcoat, the turnkey, the bookstall keeper |
+| eight more | +1…+3 points | 174 | Huckleberry Finn, Great Expectations, Jane Eyre, Tess, Dracula, The Great Gatsby, The Scarlet Letter, The Age of Innocence |
+| fifteen novels | unchanged | 0 | attribution was already 95–100% complete |
+
+**Method.** Candidate gaps were located mechanically — a paragraph containing quoted speech but
+carrying no speaker — then a language model was asked who speaks each one, given the surrounding
+passage and the book's cast list. Every candidate was then read by a human editor in context and
+accepted or rejected. Between a quarter and a half of the model's candidates were rejected at
+that stage, most often because the paragraph was narration with a quotation embedded in it, or
+because the speaker named was the nearest registered character rather than the right one. Nothing
+was applied automatically.
+
+Each revision is recorded inside the package it changed, in `provenance.json`:
+
+```json
+"corrections": [
+  {"at": "2026-08-28", "prompt": "333", "paragraph_speakers_added": 75,
+   "characters_added": 5, "method": "hybrid: modernbert-qa + deepseek-chat + human review"}
+]
+```
+
+The format is unchanged (`format_version: 1`), as is the quotation-level layer (14,513 spans).
 
 ---
 
@@ -221,18 +272,22 @@ Speaker attribution against [PDNC](https://github.com/Priya22/project-dialogism-
 (Vishnubhotla, Hammond & Hirst, LREC 2022) — human-annotated quotations in full-length novels.
 Seven of their novels are in this corpus.
 
-| Book | Quotations | Found | **Agreement** |
-|---|---:|---:|---:|
-| The Awakening | 548 | 78.6% | **97.7%** |
-| Emma | 1550 | 84.6% | **97.5%** |
-| Pride and Prejudice | 1249 | 89.4% | **97.4%** |
-| The Sign of the Four | 592 | 81.6% | **97.3%** |
-| The Picture of Dorian Gray | 1117 | 74.7% | **96.9%** |
-| The Age of Innocence | 1271 | 83.9% | **96.5%** |
-| Oliver Twist | 2323 | 76.2% | **91.6%** |
-| **total** | **8650** | **81.1%** | **95.8%** |
+| Book | Quotations | Found | Agreement `books-v1` | **Agreement `books-v2`** |
+|---|---:|---:|---:|---:|
+| The Awakening | 548 | 78.6% | 97.7% | **97.7%** |
+| Emma | 1550 | 84.6% | 97.5% | **97.5%** |
+| Pride and Prejudice | 1249 | 89.4% | 97.4% | **97.4%** |
+| The Sign of the Four | 592 | 81.6% | 97.3% | **97.3%** |
+| The Picture of Dorian Gray | 1117 | 74.7% | 96.9% | **96.9%** |
+| The Age of Innocence | 1271 | 83.9% | 96.5% | **96.9%** |
+| Oliver Twist | 2323 | 76.2% | 91.6% | **92.9%** |
+| **total** | **8650** | **81.1%** | 95.8% | **96.2%** |
 
-### Three caveats, without which the number is dishonest
+Two of the seven were revised in `books-v2` (*Oliver Twist*, *The Age of Innocence*); the other
+five are byte-identical to `books-v1`, and their agreement is unchanged, as it should be. "Found"
+does not move at all — it depends on the edition text, not on the annotation.
+
+### Four caveats, without which the number is dishonest
 
 1. **"Found" is 81%, not 100%.** Editions differ; 19% of PDNC quotations do not appear verbatim
    in our text. That is a limit of the measurement, not an error — but we say it, rather than
@@ -240,9 +295,13 @@ Seven of their novels are in this corpus.
 2. **We have not checked whether those 19% are random.** If the missing ones are systematically
    the hard cases (short, split by a narrative tag), the number is optimistic. Unmeasured.
 3. **The sample leans easy.** Three of seven books are Austen and Wharton — drawing rooms with
-   an explicit "said he". The hardest book, *Oliver Twist*, scored lowest at 91.6%.
+   an explicit "said he". The hardest book, *Oliver Twist*, still scores lowest at 92.9%.
+4. **The v2 revision was made by one editor.** The `books-v1` numbers came from a single
+   annotation model with no cross-model comparison; the v2 gain came from one person reading
+   candidate paragraphs and accepting or rejecting them. Neither limitation is removed by the
+   other.
 
-**How the number moved from 91.2% to 95.8%** — by fixing the comparison, not the markup: PDNC's
+**How the `books-v1` number moved from 91.2% to 95.8%** — by fixing the comparison, not the markup: PDNC's
 `quoteText` concatenates fragments split by a narrative tag (searching by the longest fragment
 raised coverage from 43.7% to 76.2%); diacritics ("Léonce" vs "Leonce") cost 74 false
 mismatches; the two sides pick different main names for the same person, so alias **sets** must
@@ -277,9 +336,21 @@ save file.
 
 ## Versioning
 
-The release tag versions the **format**, not a book: `books-v1` for `format_version: 1`. Fixing
-the markup of one book produces `books-v2` **with all books re-issued**. The whole corpus is
-10.6 MB, and a single consistent set is worth more than per-book version lines nobody can align.
+The release tag versions the **corpus**, not the format and not a single book. `books-v2` ships
+`format_version: 1` — the same format as `books-v1`; nothing in the file layout changed between
+them. Fixing the markup of one book produces a new tag **with all books re-issued**: the whole
+corpus is 10.6 MB, and a single consistent set is worth more than per-book version lines nobody
+can align.
+
+Inside a package, `provenance.json` carries `enrichment_version` — how many times *that book*
+has been revised — and a `corrections` list with the date, method and counts of each revision.
+So there are three independent numbers, and they mean different things:
+
+| | what it versions | value in this release |
+|---|---|---|
+| `format_version` | the file layout | `1` (unchanged since `books-v1`) |
+| release tag | the corpus as a set | `books-v2` |
+| `enrichment_version` | one book's markup | `2`–`5`, per book |
 
 `catalog.json` ships beside the assets and is generated from the packages themselves — never
 written by hand. It carries `sha256` and `bytes` for every asset, so a downloader can verify and
@@ -294,10 +365,12 @@ show the size before fetching.
 The corpus is archived on Zenodo. If you use it, please cite:
 
 > Emkuzhev, E. (2026). *SayFable Books: 31 annotated novels in the .sayfable format*
-> (version books-v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21963126
+> (version books-v2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21963126
 
 The DOI above always resolves to the latest version. To cite this specific release, use the
-version DOI [10.5281/zenodo.21963127](https://doi.org/10.5281/zenodo.21963127).
+version DOI [10.5281/zenodo.22160196](https://doi.org/10.5281/zenodo.22160196).
+The `books-v1` release remains citable at
+[10.5281/zenodo.21963127](https://doi.org/10.5281/zenodo.21963127).
 
 Attribution is a condition of the CC BY 4.0 licence on the markup layer, not a request.
 
