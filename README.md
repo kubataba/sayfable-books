@@ -266,6 +266,26 @@ The format is unchanged (`format_version: 1`), as is the quotation-level layer (
 
 ---
 
+## What changed in `books-v3`
+
+A catalogue release: **the packages are unchanged** and are still served from `books-v2` (their
+`url` and `sha256` in `catalog.json` point there). `books-v3` adds what a reader needs to choose a
+book before downloading it:
+
+- **covers** — 31 square JPEGs, 600 × 600 (smaller where the source is), about 60 KB each, one
+  release asset per book plus `covers.zip`. Each is cut from a public-domain illustration, binding
+  or title page; `cover.credit`, `cover.artist`, `cover.year`, `cover.license` and
+  `cover.source_page` say which;
+- **`genre`** (six shelves, listed in the top-level `genres`), **`summary`** (two or three
+  sentences, written for this catalogue, no endings given away), **`author_info`** (name, years of
+  birth and death) and, where there is one, **`translator`** (name, years, year of the translation).
+
+`tools/build_shelf.py` builds the covers and the catalogue from `tools/shelf.json` and refuses to
+write anything if one cover fails its licence check: the file must be Public domain or CC0 on
+Wikimedia Commons, and its artist must have died at least 71 years ago (an anonymous work: published
+at least 71 years ago). *The Great Gatsby* therefore does not use its famous 1925 jacket — its artist
+died in 1981, so the jacket is public domain in the US but not in the EU.
+
 ## Benchmark
 
 Speaker attribution against [PDNC](https://github.com/Priya22/project-dialogism-novel-corpus)
@@ -349,11 +369,12 @@ So there are three independent numbers, and they mean different things:
 | | what it versions | value in this release |
 |---|---|---|
 | `format_version` | the file layout | `1` (unchanged since `books-v1`) |
-| release tag | the corpus as a set | `books-v2` |
+| release tag | the corpus as a set | `books-v2` (packages), `books-v3` (catalogue and covers) |
 | `enrichment_version` | one book's markup | `2`–`5`, per book |
 
-`catalog.json` ships beside the assets and is generated from the packages themselves — never
-written by hand. It carries `sha256` and `bytes` for every asset, so a downloader can verify and
+`catalog.json` ships beside the assets and is generated from the packages themselves and, since
+`books-v3`, from `tools/shelf.json` for genre, summary, years and cover — never written by hand. A
+release that changes only the catalogue (as `books-v3` does) leaves the packages where they were. It carries `sha256` and `bytes` for every asset, so a downloader can verify and
 show the size before fetching.
 
 ---
@@ -386,6 +407,8 @@ downloads it from the authors.
 |---|---|---|
 | book text (`text/`) | **public domain** | nobody's. The `rights` block gives the years per jurisdiction |
 | markup (`markup/`, `characters.json`, `provenance.json`, `manifest.json`) | **CC BY 4.0** | our work. Attribution is a condition, not a request |
+| covers (`covers/`) | **public domain** (one CC0) | cut from public-domain works; `cover.license` and `cover.source_page` per book |
+| summaries, genres (`tools/shelf.json`, `catalog.json`) | **CC BY 4.0** | our work, like the markup |
 | code (`bench/`, `tools/`) | **Apache 2.0** | CC is not meant for software: no patent grant, no warranty disclaimer |
 
 Source texts come from [Project Gutenberg](https://www.gutenberg.org); each package records its

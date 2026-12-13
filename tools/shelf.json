@@ -1,0 +1,579 @@
+{
+  "format": "sayfable-shelf",
+  "note": "Source of the shelf fields that build_shelf.py adds to catalog.json: genre, summary, author and translator years, cover. Summaries are original text written for this catalogue.",
+  "genres": [
+    {
+      "id": "love",
+      "title": "Love & Family"
+    },
+    {
+      "id": "classics",
+      "title": "Great Classics"
+    },
+    {
+      "id": "adventure",
+      "title": "Adventure"
+    },
+    {
+      "id": "scifi",
+      "title": "Science Fiction"
+    },
+    {
+      "id": "gothic",
+      "title": "Gothic & Horror"
+    },
+    {
+      "id": "mystery",
+      "title": "Mystery"
+    }
+  ],
+  "books": {
+    "Pride_and_Prejudice": {
+      "genre": "love",
+      "author": {
+        "name": "Jane Austen",
+        "born": 1775,
+        "died": 1817
+      },
+      "summary": "Elizabeth Bennet, the sharpest of five sisters with no fortune, meets the proud Mr Darcy at a country ball and dislikes him on sight. A comedy of first impressions, family embarrassments and the business of marriage in Regency England.",
+      "cover": {
+        "commons": "Thompson-Darcy.jpg",
+        "artist": "Hugh Thomson",
+        "artist_died": 1920,
+        "year": 1894,
+        "credit": "Illustration by Hugh Thomson, 1894"
+      }
+    },
+    "Emma": {
+      "genre": "love",
+      "author": {
+        "name": "Jane Austen",
+        "born": 1775,
+        "died": 1817
+      },
+      "summary": "Handsome, clever and rich, Emma Woodhouse is sure she knows who should marry whom in her village — and is wrong almost every time. Austen's sunniest comedy, about a heroine learning to see past her own matchmaking.",
+      "cover": {
+        "commons": "Emma_CE_Brock_1909_Vol_I_chapter_I.jpg",
+        "artist": "C. E. Brock",
+        "artist_died": 1938,
+        "year": 1909,
+        "credit": "Illustration by C. E. Brock, 1909"
+      }
+    },
+    "Jane_Eyre": {
+      "genre": "love",
+      "author": {
+        "name": "Charlotte Brontë",
+        "born": 1816,
+        "died": 1855
+      },
+      "summary": "An orphan who survives a cruel childhood becomes governess at Thornfield Hall, falls for its moody master, Mr Rochester, and hears strange laughter at night. Told by Jane herself: a novel of independence, passion and conscience.",
+      "cover": {
+        "commons": "P107b.jpg",
+        "artist": "F. H. Townsend",
+        "artist_died": 1920,
+        "year": 1897,
+        "credit": "Illustration by F. H. Townsend, 1897"
+      }
+    },
+    "Wuthering_Heights": {
+      "genre": "love",
+      "author": {
+        "name": "Emily Brontë",
+        "born": 1818,
+        "died": 1848
+      },
+      "summary": "On the Yorkshire moors the foundling Heathcliff and Catherine Earnshaw grow up inseparable, until one choice tears them apart and his love turns into revenge on two families. Told through a housekeeper's memories to a curious tenant.",
+      "cover": {
+        "commons": "High_Sunderland_Hall_1818.jpg",
+        "artist": null,
+        "published": 1818,
+        "year": 1818,
+        "credit": "High Sunderland Hall, Yorkshire, 1818"
+      }
+    },
+    "Tess_of_the_dUrbervilles": {
+      "genre": "love",
+      "author": {
+        "name": "Thomas Hardy",
+        "born": 1840,
+        "died": 1928
+      },
+      "summary": "Tess Durbeyfield, a poor carter's daughter, is sent to claim kinship with a rich family bearing her ancestors' name, and the meeting shapes the rest of her life. Hardy's tragedy of \"a pure woman\" against the morals of Victorian Wessex.",
+      "cover": {
+        "commons": "Tess1891.jpg",
+        "artist": "Hubert von Herkomer, engraved by Joseph Syddall",
+        "artist_died": 1942,
+        "year": 1891,
+        "credit": "Illustration by Hubert von Herkomer for The Graphic, 1891"
+      }
+    },
+    "Silas_Marner": {
+      "genre": "love",
+      "author": {
+        "name": "George Eliot",
+        "born": 1819,
+        "died": 1880
+      },
+      "summary": "A weaver driven from his town by a false accusation lives alone, hoarding gold — until the gold disappears and a golden-haired child toddles to his hearth on a winter night. A short, warm novel about loss and second chances.",
+      "cover": {
+        "commons": "Silas_marner_0201.jpg",
+        "artist": "Hugh Thomson",
+        "artist_died": 1920,
+        "year": 1907,
+        "credit": "Illustration by Hugh Thomson, 1907"
+      }
+    },
+    "The_Age_of_Innocence": {
+      "genre": "love",
+      "author": {
+        "name": "Edith Wharton",
+        "born": 1862,
+        "died": 1937
+      },
+      "summary": "In 1870s New York society, Newland Archer is engaged to the perfect May Welland when her unconventional cousin, Countess Ellen Olenska, returns from Europe. Duty against desire, in a world where everything is said without words. Pulitzer Prize, 1921.",
+      "cover": {
+        "commons": "Age.Of.Innocence.1920.Cover.jpg",
+        "artist": null,
+        "published": 1920,
+        "year": 1920,
+        "credit": "Binding of the first edition, 1920"
+      }
+    },
+    "Ethan_Frome": {
+      "genre": "love",
+      "author": {
+        "name": "Edith Wharton",
+        "born": 1862,
+        "died": 1937
+      },
+      "summary": "On a bleak farm in snowbound Massachusetts, Ethan Frome is tied to an ailing, bitter wife, and her young cousin Mattie brings the first warmth into his life in years. A short, stark winter tragedy.",
+      "cover": {
+        "commons": "Ethan_Frome_Kitchen.png",
+        "artist": "Walter Gay",
+        "artist_died": 1937,
+        "year": 1922,
+        "credit": "Frontispiece by Walter Gay, 1922"
+      }
+    },
+    "The_Awakening": {
+      "genre": "love",
+      "author": {
+        "name": "Kate Chopin",
+        "born": 1850,
+        "died": 1904
+      },
+      "summary": "Holidaying on the Gulf coast of Louisiana, Edna Pontellier, wife and mother, begins to want a life of her own — to swim, to paint, to love on her own terms. A scandal in its day, now a classic. With selected short stories.",
+      "cover": {
+        "commons": "The_Awakening_Chopin.jpg",
+        "artist": null,
+        "published": 1899,
+        "year": 1899,
+        "credit": "Title page of the first edition, 1899",
+        "crop": {
+          "cy": 0.33
+        }
+      }
+    },
+    "Mrs_Dalloway": {
+      "genre": "love",
+      "author": {
+        "name": "Virginia Woolf",
+        "born": 1882,
+        "died": 1941
+      },
+      "summary": "One June day in London, 1923: Clarissa Dalloway buys flowers for her evening party while, across the city, a shell-shocked veteran, Septimus Smith, struggles to hold on. Woolf follows their thoughts hour by hour as Big Ben strikes.",
+      "cover": {
+        "commons": "Mrs_Dalloway_1925.jpg",
+        "artist": "Hogarth Press",
+        "artist_died": 1941,
+        "year": 1925,
+        "credit": "Title page of the first edition, Hogarth Press, 1925",
+        "crop": {
+          "cy": 0.29,
+          "size": 0.85
+        }
+      }
+    },
+    "A_Portrait_of_the_Artist": {
+      "genre": "love",
+      "author": {
+        "name": "James Joyce",
+        "born": 1882,
+        "died": 1941
+      },
+      "summary": "Stephen Dedalus grows up in Catholic Dublin — school, family quarrels over politics, guilt and faith — and slowly decides to leave it all to become an artist. Joyce's novel of a young mind finding its own language.",
+      "cover": {
+        "commons": "A_Portrait_of_the_Artist_as_a_Young_Man.jpg",
+        "artist": null,
+        "published": 1917,
+        "year": 1917,
+        "credit": "Cover of the first British edition, The Egoist, 1917",
+        "crop": {
+          "cy": 0.36
+        }
+      }
+    },
+    "The_Great_Gatsby": {
+      "genre": "love",
+      "author": {
+        "name": "F. Scott Fitzgerald",
+        "born": 1896,
+        "died": 1940
+      },
+      "summary": "Summer 1922 on Long Island: Nick Carraway rents a cottage beside the mansion of Jay Gatsby, whose lavish parties hide a single wish — to win back Daisy Buchanan. The Jazz Age at its brightest and emptiest.",
+      "cover": {
+        "commons": "F_Scott_Fitzgerald_1921.jpg",
+        "artist": null,
+        "published": 1921,
+        "year": 1921,
+        "credit": "F. Scott Fitzgerald, publicity photograph, 1921"
+      },
+      "cover_candidates": [
+        {
+          "commons": "Plaza_Hotel_New_York_City_Circa_1910.jpg",
+          "artist": null,
+          "published": 1910,
+          "year": 1910,
+          "credit": "The Plaza Hotel, New York, c. 1910 (Detroit Publishing Co.)"
+        }
+      ]
+    },
+    "The_Scarlet_Letter": {
+      "genre": "love",
+      "author": {
+        "name": "Nathaniel Hawthorne",
+        "born": 1804,
+        "died": 1864
+      },
+      "summary": "In Puritan Boston, Hester Prynne must wear a scarlet A for adultery and refuses to name the father of her child. While the town judges her, two men are consumed by the secret — one by guilt, the other by revenge.",
+      "cover": {
+        "commons": "Hester_and_Arthur_Dimmesdale,_Hugh_Thomson_-_Scarlet_Letter_illustration.jpg",
+        "artist": "Hugh Thomson",
+        "artist_died": 1920,
+        "year": 1915,
+        "credit": "Illustration by Hugh Thomson, 1915"
+      }
+    },
+    "A_Christmas_Carol": {
+      "genre": "classics",
+      "author": {
+        "name": "Charles Dickens",
+        "born": 1812,
+        "died": 1870
+      },
+      "summary": "On Christmas Eve the miser Ebenezer Scrooge is visited by the ghost of his partner Marley, then by the Spirits of Christmas Past, Present and Yet to Come. Dickens's ghost story in five short staves, made for reading aloud.",
+      "cover": {
+        "commons": "Marley's_Ghost-John_Leech,_1843.jpg",
+        "artist": "John Leech",
+        "artist_died": 1864,
+        "year": 1843,
+        "credit": "\"Marley's Ghost\" by John Leech, 1843"
+      }
+    },
+    "Great_Expectations": {
+      "genre": "classics",
+      "author": {
+        "name": "Charles Dickens",
+        "born": 1812,
+        "died": 1870
+      },
+      "summary": "Pip, a village orphan bound for the forge, meets an escaped convict on the marshes and the strange Miss Havisham — then learns that an unknown benefactor will make him a gentleman in London. Dickens on ambition, snobbery and gratitude.",
+      "cover": {
+        "commons": "Old_Orlick_means_murder_-_Great_Expectations_(1885),_illustrated_by_F._W._Pailthorpe,_page_17_-_BL.jpg",
+        "artist": "F. W. Pailthorpe",
+        "artist_died": 1935,
+        "year": 1885,
+        "credit": "Illustration by F. W. Pailthorpe, 1885 (British Library)"
+      }
+    },
+    "Oliver_Twist": {
+      "genre": "classics",
+      "author": {
+        "name": "Charles Dickens",
+        "born": 1812,
+        "died": 1870
+      },
+      "summary": "Born in a workhouse, Oliver asks for more and is cast into the world; in London he falls in with Fagin's gang of child pickpockets, the Artful Dodger and the brutal Bill Sikes. Dickens's attack on the Poor Laws, full of unforgettable villains.",
+      "cover": {
+        "commons": "George_Cruikshank_Oliver_Twist.gif",
+        "artist": "George Cruikshank",
+        "artist_died": 1878,
+        "year": 1837,
+        "credit": "Illustration by George Cruikshank, 1837"
+      }
+    },
+    "Crime_and_Punishment": {
+      "genre": "classics",
+      "author": {
+        "name": "Fyodor Dostoevsky",
+        "born": 1821,
+        "died": 1881
+      },
+      "translator": {
+        "name": "Constance Garnett",
+        "born": 1861,
+        "died": 1946,
+        "year": 1914
+      },
+      "summary": "In the summer heat of St Petersburg, Raskolnikov, a penniless former student, convinces himself that an extraordinary man has the right to kill — and then must live with what he has done, under the eye of a patient investigator.",
+      "cover": {
+        "commons": "Karazin1.jpg",
+        "artist": "Nikolay Karazin",
+        "artist_died": 1908,
+        "year": 1893,
+        "credit": "Illustration by Nikolay Karazin, 1893"
+      }
+    },
+    "Moby_Dick": {
+      "genre": "classics",
+      "author": {
+        "name": "Herman Melville",
+        "born": 1819,
+        "died": 1891
+      },
+      "summary": "\"Call me Ishmael.\" A young sailor signs on to the whaler Pequod and finds that Captain Ahab, who lost a leg to a white whale, means to hunt it across the oceans at any cost. Adventure, whaling lore and obsession.",
+      "cover": {
+        "commons": "Moby_Dick_p510_illustration.jpg",
+        "artist": "Augustus Burnham Shute",
+        "artist_died": 1906,
+        "year": 1892,
+        "credit": "Illustration by A. Burnham Shute, 1892"
+      }
+    },
+    "Adventures_of_Huckleberry_Finn": {
+      "genre": "classics",
+      "author": {
+        "name": "Mark Twain",
+        "born": 1835,
+        "died": 1910
+      },
+      "summary": "Escaping his drunken father, Huck Finn rafts down the Mississippi with Jim, a man fleeing slavery. Told in Huck's own voice, a river adventure that became the great American novel of conscience and freedom.",
+      "cover": {
+        "commons": "Adventures_of_Huckleberry_Finn_1885-Frontispiece_01.png",
+        "artist": "E. W. Kemble",
+        "artist_died": 1933,
+        "year": 1884,
+        "credit": "Frontispiece by E. W. Kemble, 1884"
+      }
+    },
+    "The_Picture_of_Dorian_Gray": {
+      "genre": "classics",
+      "author": {
+        "name": "Oscar Wilde",
+        "born": 1854,
+        "died": 1900
+      },
+      "summary": "A beautiful young man wishes that his portrait would age instead of him, and the wish comes true. As Dorian pursues every pleasure London offers, only the hidden canvas shows what he becomes. Wilde's only novel.",
+      "cover": {
+        "commons": "Lippincott_doriangray.jpg",
+        "artist": null,
+        "published": 1890,
+        "year": 1890,
+        "credit": "Lippincott's Monthly Magazine, July 1890 — the novel's first appearance",
+        "crop": {
+          "cy": 0.3
+        }
+      }
+    },
+    "The_Red_Badge_of_Courage": {
+      "genre": "classics",
+      "author": {
+        "name": "Stephen Crane",
+        "born": 1871,
+        "died": 1900
+      },
+      "summary": "Henry Fleming, a young Union volunteer in the American Civil War, dreams of glory — and runs from his first battle. Crane follows a soldier's fear and shame from the inside.",
+      "cover": {
+        "commons": "Red_Badge_of_Courage_(1895)_title_page.jpg",
+        "artist": null,
+        "published": 1895,
+        "year": 1895,
+        "credit": "Title page of the first edition, 1895",
+        "crop": {
+          "cy": 0.32
+        }
+      }
+    },
+    "Heart_of_Darkness": {
+      "genre": "classics",
+      "author": {
+        "name": "Joseph Conrad",
+        "born": 1857,
+        "died": 1924
+      },
+      "summary": "On a yacht on the Thames, Marlow tells of his journey up the Congo for a trading company, in search of Kurtz, an ivory agent rumoured to rule like a god. Conrad's short novel of colonial greed, drawn from his own voyage.",
+      "cover": {
+        "commons": "VingtAnnees_286.jpg",
+        "artist": "Alexandre Delcommune",
+        "artist_died": 1922,
+        "year": 1889,
+        "credit": "The steamer Roi des Belges on the upper Congo, 1889 — the boat Conrad sailed"
+      }
+    },
+    "Treasure_Island": {
+      "genre": "adventure",
+      "author": {
+        "name": "Robert Louis Stevenson",
+        "born": 1850,
+        "died": 1894
+      },
+      "summary": "Young Jim Hawkins finds a pirate's map in an old sea chest and sails for buried treasure, with a crew that includes the charming one-legged cook Long John Silver. The adventure behind every pirate story since.",
+      "cover": {
+        "commons": "N._C._Wyeth_-_Treasure_Island_-_The_Hostage.jpg",
+        "artist": "N. C. Wyeth",
+        "artist_died": 1945,
+        "year": 1911,
+        "credit": "Illustration by N. C. Wyeth, 1911"
+      }
+    },
+    "The_Time_Machine": {
+      "genre": "scifi",
+      "author": {
+        "name": "H. G. Wells",
+        "born": 1866,
+        "died": 1946
+      },
+      "summary": "A Victorian inventor tells his dinner guests how he travelled to the year 802,701, where the gentle Eloi live above ground and the Morlocks below — and how his machine was taken. The novel that gave us time travel.",
+      "cover": {
+        "commons": "White_Sphinx.png",
+        "artist": null,
+        "published": 1895,
+        "year": 1895,
+        "credit": "The White Sphinx, title page of the first edition, Heinemann, 1895"
+      }
+    },
+    "The_War_of_the_Worlds": {
+      "genre": "scifi",
+      "author": {
+        "name": "H. G. Wells",
+        "born": 1866,
+        "died": 1946
+      },
+      "summary": "Cylinders fall from Mars onto the commons of Surrey, and the creatures inside, with heat-rays and fighting machines, march on London. One man's account of the invasion and the flight.",
+      "cover": {
+        "commons": "War_of_the_worlds_Henrique_Alvim_Correa.jpg",
+        "artist": "Henrique Alvim Corrêa",
+        "artist_died": 1910,
+        "year": 1906,
+        "credit": "Illustration by Henrique Alvim Corrêa, 1906"
+      }
+    },
+    "Frankenstein": {
+      "genre": "scifi",
+      "author": {
+        "name": "Mary Shelley",
+        "born": 1797,
+        "died": 1851
+      },
+      "summary": "Victor Frankenstein, a young scientist, gives life to a creature made from the dead, and flees from it in horror. Abandoned, the creature learns to speak, to read and to hate. Told in letters and confessions.",
+      "cover": {
+        "commons": "Frontispiece_to_Frankenstein_1831.jpg",
+        "artist": "Theodor von Holst",
+        "artist_died": 1844,
+        "year": 1831,
+        "credit": "Frontispiece by Theodor von Holst, 1831"
+      }
+    },
+    "Dracula": {
+      "genre": "gothic",
+      "author": {
+        "name": "Bram Stoker",
+        "born": 1847,
+        "died": 1912
+      },
+      "summary": "A young solicitor travels to Transylvania to sell a London house to Count Dracula and becomes his prisoner. In diaries, letters and newspaper cuttings: the vampire's arrival in England and the small band who hunt him.",
+      "cover": {
+        "commons": "Dracula1st.jpeg",
+        "artist": null,
+        "published": 1897,
+        "year": 1897,
+        "credit": "Cover of the first edition, 1897"
+      }
+    },
+    "Dr_Jekyll_and_Mr_Hyde": {
+      "genre": "gothic",
+      "author": {
+        "name": "Robert Louis Stevenson",
+        "born": 1850,
+        "died": 1894
+      },
+      "summary": "The London lawyer Utterson is troubled by his friend Dr Jekyll's will, which leaves everything to the repellent Mr Hyde. A short tale of mystery about the good and the evil in one man.",
+      "cover": {
+        "commons": "Jekyll.and.Hyde.Ch2.Drawing1.jpg",
+        "artist": "Charles Raymond Macauley",
+        "artist_died": 1934,
+        "year": 1904,
+        "credit": "Illustration by Charles Raymond Macauley, 1904",
+        "crop": {
+          "cy": 0.45
+        }
+      },
+      "cover_candidates": [
+        {
+          "commons": "Jekyll.and.Hyde.Ch4.Drawing1.jpg",
+          "artist": "Charles Raymond Macauley",
+          "artist_died": 1934,
+          "year": 1904,
+          "credit": "Illustration by Charles Raymond Macauley, 1904",
+          "crop": {
+            "cy": 0.45
+          }
+        }
+      ]
+    },
+    "The_Turn_of_the_Screw": {
+      "genre": "gothic",
+      "author": {
+        "name": "Henry James",
+        "born": 1843,
+        "died": 1916
+      },
+      "summary": "A young governess takes charge of two children at a lonely country house and begins to see figures — a man on the tower, a woman across the lake — who seem to want the children. A ghost story that never says what is real.",
+      "cover": {
+        "commons": "The-Turn-of-the-Screw-Collier's-3.jpg",
+        "artist": "Eric Pape",
+        "artist_died": 1938,
+        "year": 1898,
+        "credit": "Illustration by Eric Pape for Collier's Weekly, 1898"
+      }
+    },
+    "The_Sign_of_the_Four": {
+      "genre": "mystery",
+      "author": {
+        "name": "Arthur Conan Doyle",
+        "born": 1859,
+        "died": 1930
+      },
+      "summary": "Every year Mary Morstan receives a pearl from an unknown sender; now a letter asks her to a meeting. Sherlock Holmes and Dr Watson follow a missing officer, a secret pact and a treasure from India.",
+      "cover": {
+        "commons": "Arthur_Conan_Doyle_-_The_Sign_of_Four,_cover_1892.jpg",
+        "artist": null,
+        "published": 1892,
+        "year": 1892,
+        "credit": "Cover of the 1892 edition"
+      }
+    },
+    "The_Late_Tenant": {
+      "genre": "mystery",
+      "author": {
+        "name": "Louis Tracy (as Gordon Holmes)",
+        "born": 1863,
+        "died": 1928
+      },
+      "summary": "Davie Harcourt, a young writer fresh from a Wyoming ranch, rents a quiet London flat and learns that its last tenant died there, a death the coroner thought was murder. A whiff of violets and a mysterious young woman draw him into the case.",
+      "cover": {
+        "url": "https://archive.org/download/latetenant00tracrich/page/n0_w1000.jpg",
+        "source_page": "https://archive.org/details/latetenant00tracrich",
+        "license": "Public domain",
+        "artist": null,
+        "published": 1906,
+        "year": 1906,
+        "credit": "Cover of the 1906 edition (Internet Archive)",
+        "crop": {
+          "cy": 0.4
+        }
+      }
+    }
+  }
+}
