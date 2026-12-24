@@ -1438,6 +1438,243 @@
     "scifi",
     "quest"
    ]
+  },
+  "Andersens_Fairy_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "Hans Christian Andersen",
+    "born": 1805,
+    "died": 1875
+   },
+   "summary": "Eighteen tales by the Danish master: an emperor in invisible clothes, a princess who feels three peas through twenty mattresses, the Snow Queen, and a little girl with matches on New Year's Eve.",
+   "cover": {
+    "ready": "Andersens_Fairy_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Edmund_Dulac_-_The_Mermaid_-_The_Prince.jpg",
+    "artist": "Edmund Dulac",
+    "artist_died": 1953,
+    "year": 1911,
+    "credit": "Illustration by Edmund Dulac, 1911"
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "Cossack_Fairy_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "R. Nisbet Bain",
+    "born": 1854,
+    "died": 1909
+   },
+   "summary": "Ukrainian folk tales chosen and translated by R. Nisbet Bain: the Tsar of the Forest, the Straw Ox, the Iron Wolf, a daughter of the sun and Ivan Golik among the serpents.",
+   "cover": {
+    "ready": "Cossack_Fairy_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Cossack_Mamay_1728.jpg",
+    "year": 1728,
+    "credit": "Cossack Mamay, folk painting, 1728"
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "Czechoslovak_Fairy_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "Parker Fillmore",
+    "born": 1878,
+    "died": 1944
+   },
+   "summary": "Czech, Slovak and Moravian tales retold in English: Longshanks, Girth and Keen and their strange gifts, Prince Bayaya and his magic horse, and Katcha, who is too much for the Devil himself.",
+   "cover": {
+    "ready": "Czechoslovak_Fairy_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:A_Tale_Without_End2.jpg",
+    "artist": "Artuš Scheiner",
+    "artist_died": 1938,
+    "credit": "Illustration by Artuš Scheiner, before 1921"
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "Georgian_Folk_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "Marjory Wardrop",
+    "born": 1869,
+    "died": 1909
+   },
+   "summary": "The first attempt to put the folk tales of Georgia into English, with Mingrelian ones beside them: clever youngest sons, talking beasts, many-headed devis, and a chapter of proverbs.",
+   "cover": {
+    "ready": "Georgian_Folk_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pirosmani_-_Three_deer.jpg",
+    "artist": "Niko Pirosmani",
+    "artist_died": 1918,
+    "credit": "Three Deer, painting by Niko Pirosmani"
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "Grimms_Household_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "Jacob and Wilhelm Grimm"
+   },
+   "summary": "All 210 tales and legends the brothers Grimm gathered: Hansel and Grethel, Rapunzel, Little Snow-white, Rumpelstiltskin, and scores that few readers have met.",
+   "cover": {
+    "ready": "Grimms_Household_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Crane_The_Frog_Prince.jpg",
+    "artist": "Walter Crane",
+    "artist_died": 1915,
+    "year": 1874,
+    "credit": "Illustration by Walter Crane, 1874"
+   },
+   "translator": {
+    "name": "Margaret Hunt",
+    "born": 1831,
+    "died": 1912,
+    "year": 1884
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "The_Arabian_Nights": {
+   "genre": "adventure",
+   "author": {
+    "name": "Andrew Lang",
+    "born": 1844,
+    "died": 1912
+   },
+   "summary": "To live one more morning, Scheherazade tells the Sultan a story and stops before its end. Sindbad's voyages, Aladdin's lamp and the enchanted horse, in Andrew Lang's version for young readers.",
+   "cover": {
+    "ready": "The_Arabian_Nights.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Stories_from_the_Arabian_nights_-_illustration_at_page_037.png",
+    "artist": "Edmund Dulac",
+    "artist_died": 1953,
+    "year": 1907,
+    "credit": "Illustration by Edmund Dulac, 1907"
+   },
+   "shelves": [
+    "fairy",
+    "adventure",
+    "collection"
+   ]
+  },
+  "The_Slaves_of_the_Padishah": {
+   "genre": "adventure",
+   "author": {
+    "name": "Mór Jókai",
+    "born": 1825,
+    "died": 1904
+   },
+   "summary": "Transylvania in the seventeenth century, between the Sultan and the Emperor. Princes, pashas and rebels bargain for a small country, and a young bey loves a girl from the other side.",
+   "cover": {
+    "ready": "The_Slaves_of_the_Padishah.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Amedeo_Preziosi_Interieur_Ciragan-Palast_Istanbul.jpg",
+    "artist": "Amedeo Preziosi",
+    "artist_died": 1882,
+    "year": 1872,
+    "credit": "Interior of the Çırağan Palace by Amedeo Preziosi, 1872"
+   },
+   "translator": {
+    "name": "R. Nisbet Bain",
+    "born": 1854,
+    "died": 1909,
+    "year": 1902
+   },
+   "shelves": [
+    "adventure",
+    "tragedy"
+   ]
+  },
+  "The_Sorrows_of_Young_Werther": {
+   "genre": "love",
+   "author": {
+    "name": "Johann Wolfgang von Goethe",
+    "born": 1749,
+    "died": 1832
+   },
+   "summary": "A young man writes to his friend about a spring in the country and about Charlotte, who is promised to another. The novel in letters that made Goethe famous at twenty-five.",
+   "cover": {
+    "ready": "The_Sorrows_of_Young_Werther.jpg",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Fotoreproductie_van_een_sc%C3%A8ne_met_Lotte_uit_Goethe%27s_Het_lijden_van_de_jonge_Werther,_RP-F-2001-7-1448-2.jpg",
+    "credit": "Scene with Lotte, photographic reproduction, c. 1880–1885, Rijksmuseum"
+   },
+   "translator": {
+    "name": "R. D. Boylan",
+    "died": 1888
+   },
+   "shelves": [
+    "love",
+    "tragedy"
+   ]
+  },
+  "Roumanian_Fairy_Tales": {
+   "genre": "classics",
+   "author": {
+    "name": "Mite Kremnitz",
+    "born": 1852,
+    "died": 1916
+   },
+   "summary": "Eighteen tales from Roumania, collected by Mite Kremnitz: Stan Bolovan outwits a dragon, Ileane is cleverer than the princes, and an emperor's son finds the land of youth without age and life without death.",
+   "cover": {
+    "ready": "Roumanian_Fairy_Tales.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Apcar_Baltazar_-_Fat_Frumos_in_lupta_cu_smeul.jpg",
+    "artist": "Apcar Baltazar",
+    "artist_died": 1909,
+    "credit": "Făt-Frumos fighting the dragon, by Apcar Baltazar"
+   },
+   "translator": {
+    "name": "J. M. Percival",
+    "year": 1885
+   },
+   "shelves": [
+    "fairy",
+    "collection"
+   ]
+  },
+  "The_Home_and_the_World": {
+   "genre": "love",
+   "author": {
+    "name": "Rabindranath Tagore",
+    "born": 1861,
+    "died": 1941
+   },
+   "summary": "Bengal, in the years of the Swadeshi movement. Nikhil asks his wife Bimala to step out of the women's rooms, and she meets his friend Sandip, who speaks for the nation. Each of the three tells the story.",
+   "cover": {
+    "ready": "The_Home_and_the_World.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bharat_Mata_by_Abanindranath_Tagore.jpg",
+    "artist": "Abanindranath Tagore",
+    "artist_died": 1951,
+    "year": 1905,
+    "credit": "Bharat Mata, painting by Abanindranath Tagore, 1905"
+   },
+   "translator": {
+    "name": "Surendranath Tagore",
+    "born": 1872,
+    "died": 1940,
+    "year": 1919
+   },
+   "shelves": [
+    "love",
+    "tragedy"
+   ]
   }
  },
  "shelves": [

@@ -1,19 +1,19 @@
 # sayfable-books
 
-**65 public-domain books, marked up for reading aloud** in the
+**75 public-domain books, marked up for reading aloud** in the
 [SayFable](https://testflight.apple.com/join/XGvKd4Xs) app for iPhone: scenes, speakers, cast, narrators, places
 and moods. *A Christmas Carol* comes in English and in 30 translations.
 
 ```
-Books  65   ·   107,324 paragraphs   ·   12,748 scenes   ·   6,011 characters
-             107,947 speech spans   ·   45.4 MB for the whole set
+Books  75   ·   120,838 paragraphs   ·   16,209 scenes   ·   9,754 characters
+             124,470 speech spans   ·   52.0 MB for the whole set
 ```
 
 **Two lines of releases, and they are not the same thing:**
 
-| | `books-v4` (current) | `books-v1` – `books-v3` |
+| | `books-v5` (current) | `books-v1` – `books-v3` |
 |---|---|---|
-| books | 65 | 31 |
+| books | 75 | 31 |
 | format | `.sayfable` v2: `manifest.json` and the cover are open, text and markup are **sealed for the app** | `.sayfable` v1: open, described below |
 | for | readers of the SayFable app | anyone: research, other readers, reuse under CC BY 4.0 |
 
@@ -184,23 +184,30 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Adventures of Tom Sawyer | Mark Twain | 1876 | 74 | 37 | 1865 | 217 | 81 | 1374 | 0.57 MB | US+EU+UK |
 | The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2071 | 178 | 100 | 1724 | 0.64 MB | US+EU+UK |
 | Alice's Adventures in Wonderland | Lewis Carroll | 1865 | 11 | 12 | 789 | 77 | 57 | 1114 | 0.30 MB | US+EU+UK |
+| Andersen's Fairy Tales | Hans Christian Andersen | 1835 | 1597 | 18 | 956 | 165 | 257 | 1023 | 0.45 MB | US+EU+UK |
+| The Arabian Nights Entertainments | Andrew Lang | 1898 | 128 | 34 | 1837 | 403 | 399 | 1634 | 0.70 MB | US+EU+UK |
 | The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 51 | 1356 | 187 | 119 | 900 | 0.47 MB | US+EU+UK |
 | The Blue Castle | L. M. Montgomery | 1926 | 67979 | 45 | 1523 | 190 | 65 | 1415 | 0.62 MB | US+EU+UK |
 | Carmen | Prosper Mérimée | 1845 | 2465 | 4 | 391 | 58 | 54 | 785 | 0.22 MB | US+EU+UK |
 | A Christmas Carol | Charles Dickens | 1843 | 46 | 6 | 711 | 48 | 68 | 660 | 4.36 MB | US+EU+UK |
+| Cossack Fairy Tales and Folk Tales | R. Nisbet Bain | 1894 | 29672 | 28 | 442 | 256 | 355 | 1541 | 0.48 MB | US+EU+UK |
 | Crime and Punishment | Fyodor Dostoevsky (trans. Constance Garnett) | 1866 | 2554 | 42 | 3915 | 229 | 145 | 4016 | 1.18 MB | US+EU+UK, Spain from 2027 |
+| Czechoslovak Fairy Tales | Parker Fillmore | 1919 | 32217 | 16 | 1305 | 220 | 194 | 844 | 0.40 MB | US+EU+UK |
 | Dracula | Bram Stoker | 1897 | 345 | 27 | 2093 | 282 | 101 | 1863 | 0.82 MB | US+EU+UK |
 | Emily Brontë | A. Mary F. Robinson | 1883 | 25789 | 20 | 643 | 186 | 79 | 600 | 0.43 MB | US+EU+UK |
 | Emma | Jane Austen | 1815 | 158 | 55 | 2318 | 262 | 52 | 2265 | 0.96 MB | US+EU+UK |
 | Ethan Frome | Edith Wharton | 1911 | 4517 | 10 | 737 | 71 | 29 | 555 | 0.24 MB | US+EU+UK |
 | Flatland: A Romance of Many Dimensions | Edwin A. Abbott | 1884 | 201 | 23 | 422 | 115 | 40 | 428 | 0.31 MB | US+EU+UK |
 | Frankenstein | Mary Shelley | 1818 | 84 | 28 | 764 | 190 | 84 | 1061 | 0.57 MB | US+EU+UK |
+| Georgian Folk Tales | Marjory Wardrop | 1894 | 44536 | 40 | 681 | 316 | 445 | 801 | 0.46 MB | US+EU+UK |
 | Great Expectations | Charles Dickens | 1861 | 1400 | 59 | 3834 | 326 | 127 | 3964 | 1.07 MB | US+EU+UK |
 | The Great Gatsby | F. Scott Fitzgerald | 1925 | 64317 | 9 | 1635 | 111 | 84 | 1410 | 0.36 MB | US+EU+UK |
 | The Green Mummy | Fergus Hume | 1908 | 2868 | 27 | 2469 | 163 | 39 | 2918 | 0.66 MB | US+EU+UK |
 | Gulliver’s Travels | Jonathan Swift | 1726 | 829 | 41 | 642 | 252 | 145 | 439 | 0.69 MB | US+EU+UK |
 | Heart of Darkness | Joseph Conrad | 1899 | 219 | 3 | 201 | 63 | 50 | 1395 | 0.29 MB | US+EU+UK |
+| The Home and the World | Rabindranath Tagore | 1916 | 7166 | 23 | 1435 | 156 | 59 | 1243 | 0.48 MB | US+EU+UK |
 | A Honeymoon in Space | George Griffith | 1901 | 19476 | 22 | 1128 | 147 | 58 | 1004 | 0.41 MB | US+EU+UK |
+| Household Tales by Brothers Grimm | Jacob and Wilhelm Grimm | 1812 | 5314 | 210 | 2185 | 1311 | 1521 | 6030 | 2.05 MB | US+EU+UK |
 | The Interesting Narrative of the Life of Olaudah Equiano | Olaudah Equiano | 1789 | 15399 | 13 | 324 | 146 | 139 | 145 | 0.45 MB | US+EU+UK |
 | Jane Eyre | Charlotte Bronte | 1847 | 1260 | 39 | 4074 | 317 | 114 | 3824 | 1.16 MB | US+EU+UK |
 | King Arthur and the Knights of the Round Table | Thomas Malory, Rupert S. Holland | 1919 | 36462 | 15 | 1685 | 359 | 358 | 2050 | 0.71 MB | US+EU+UK, Spain from 2033 |
@@ -228,12 +235,15 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | Pride and Prejudice | Jane Austen | 1813 | 1342 | 61 | 2053 | 300 | 50 | 2045 | 0.86 MB | US+EU+UK |
 | The Red Badge of Courage | Stephen Crane | 1895 | 73 | 24 | 969 | 106 | 70 | 500 | 0.30 MB | US+EU+UK |
 | Romeo and Juliet | William Shakespeare | 1597 | 1513 | 26 | 1084 | 98 | 42 | 2021 | 0.37 MB | US+EU+UK |
+| Roumanian Fairy Tales | Mite Kremnitz | 1882 | 20552 | 19 | 1408 | 269 | 273 | 1006 | 0.51 MB | US+EU+UK |
 | The Scarlet Letter | Nathaniel Hawthorne | 1850 | 25344 | 25 | 754 | 137 | 57 | 682 | 0.46 MB | US+EU+UK |
 | The Secret Garden | Frances Hodgson Burnett | 1911 | 113 | 27 | 2132 | 174 | 49 | 2220 | 0.61 MB | US+EU+UK |
 | Sense and Sensibility | Jane Austen | 1811 | 161 | 50 | 1809 | 250 | 47 | 1571 | 0.81 MB | US+EU+UK |
 | The Shunned House | H. P. Lovecraft | 1937 | 31469 | 5 | 74 | 33 | 28 | 1 | 0.16 MB | US+EU+UK |
 | The Sign of the Four | Arthur Conan Doyle | 1890 | 2097 | 12 | 773 | 111 | 48 | 1273 | 0.36 MB | US+EU+UK |
 | Silas Marner | George Eliot | 1861 | 550 | 22 | 819 | 128 | 57 | 893 | 0.46 MB | US+EU+UK |
+| The Slaves of the Padishah | Mór Jókai | 1853 | 39048 | 33 | 2828 | 254 | 185 | 1762 | 0.81 MB | US+EU+UK |
+| The Sorrows of Young Werther | Johann Wolfgang von Goethe | 1774 | 2527 | 4 | 437 | 111 | 55 | 639 | 0.30 MB | US+EU+UK |
 | The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson | 1886 | 43 | 10 | 339 | 70 | 29 | 442 | 0.21 MB | US+EU+UK |
 | Tess of the d'Urbervilles | Thomas Hardy | 1891 | 110 | 60 | 3237 | 301 | 123 | 2367 | 0.92 MB | US+EU+UK |
 | Thuvia, Maid of Mars | Edgar Rice Burroughs | 1920 | 72 | 14 | 1296 | 103 | 51 | 678 | 0.32 MB | US+EU+UK, Spain from 2031 |
@@ -251,7 +261,7 @@ by US law; outside the US the `rights` fields apply, and the decision is the dis
 
 ### Known limits
 
-These were written for `books-v2`; the markup of `books-v4` was made anew.
+These were written for `books-v2`; the markup since `books-v4` was made anew.
 
 - **The cast list is capped per book.** Books marked before 16.08.2026 hit a ceiling of 60
   names; the ceiling is now 90. Counting the narrator, six books sit exactly at 61 and one at
@@ -269,6 +279,16 @@ These were written for `books-v2`; the markup of `books-v4` was made anew.
   dialogue lines that carry no speaker.
 - **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
   which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## What changed in `books-v5`
+
+- **10 new books**: folk and fairy tales of seven traditions (*Household Tales by Brothers Grimm*, all 210 of them;
+  *Andersen's Fairy Tales*; Cossack, Czechoslovak, Georgian and Roumanian tales; *The Arabian Nights Entertainments*),
+  Goethe's *The Sorrows of Young Werther*, Mór Jókai's *The Slaves of the Padishah* and Rabindranath Tagore's
+  *The Home and the World*.
+- The 65 books of `books-v4` are the same files, byte for byte.
 
 ---
 
