@@ -1,21 +1,21 @@
 {
   "format": "sayfable-catalog",
   "catalog_version": 1,
-  "release_tag": "books-v3",
+  "release_tag": "books-v4",
   "catalog_url": "https://github.com/kubataba/sayfable-books/releases/latest/download/catalog.json",
   "doi": {
     "concept": "10.5281/zenodo.21963126",
     "version": "10.5281/zenodo.22160196"
   },
-  "generated_at": "2026-12-13T02:15:56",
+  "generated_at": "2026-12-24T10:16:50",
   "totals": {
-    "books": 31,
-    "bytes": 10634335,
-    "paragraphs": 52850,
-    "episodes": 5698,
-    "characters": 1757,
-    "speech_spans": 14513,
-    "cover_bytes": 1861592
+    "books": 65,
+    "bytes": 45378590,
+    "paragraphs": 107324,
+    "episodes": 12748,
+    "characters": 6011,
+    "speech_spans": 107947,
+    "cover_bytes": 4218738
   },
   "books": [
     {
@@ -25,26 +25,24 @@
       "year_first_published": 1843,
       "language": "en",
       "asset": "A_Christmas_Carol.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/A_Christmas_Carol.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/A_Christmas_Carol.sayfable?download=1"
-      ],
-      "bytes": 115616,
-      "sha256": "d742f19709a64bcca4ae02a53894dc7fb7257d38c6552c3303137dbed88d4632",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Christmas_Carol.sayfable",
+      "mirrors": [],
+      "bytes": 4362904,
+      "sha256": "c768720789c2e232feb3037a3f9e5d78e6d646bf2b395129bf8b36643a481e9e",
       "counts": {
-        "chapters": 9,
-        "paragraphs": 715,
-        "episodes": 54,
-        "characters": 36,
-        "speech_spans": 294
+        "chapters": 6,
+        "characters": 68,
+        "episodes": 48,
+        "paragraphs": 711,
+        "speech_spans": 660
       },
       "rights": {
         "author_death": 1870,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1941,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1951,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 46,
@@ -53,17 +51,53 @@
         "bytes": 182250,
         "downloaded_at": "2026-08-14T16:21:47"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "rebirth",
+        "fairy"
+      ],
       "summary": "On Christmas Eve the miser Ebenezer Scrooge is visited by the ghost of his partner Marley, then by the Spirits of Christmas Past, Present and Yet to Come. Dickens's ghost story in five short staves, made for reading aloud.",
       "author_info": {
         "name": "Charles Dickens",
         "born": 1812,
         "died": 1870
       },
+      "editions": [
+        "az",
+        "be",
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hr",
+        "hu",
+        "hy",
+        "it",
+        "ka",
+        "kk",
+        "lt",
+        "lv",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "tr",
+        "uk",
+        "uz"
+      ],
       "cover": {
         "asset": "A_Christmas_Carol.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/A_Christmas_Carol.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Christmas_Carol.jpg",
         "bytes": 68901,
         "sha256": "874e394e98474f546d899ced529837e346912952817f2ecd86869677192063fc",
         "side": 600,
@@ -75,32 +109,87 @@
       }
     },
     {
+      "slug": "A_Honeymoon_in_Space",
+      "title": "A Honeymoon in Space",
+      "author": "George Griffith",
+      "year_first_published": 1901,
+      "language": "en",
+      "asset": "A_Honeymoon_in_Space.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Honeymoon_in_Space.sayfable",
+      "mirrors": [],
+      "bytes": 410926,
+      "sha256": "d4ef5e1817aafac6b97a9bf549b8fc5683c9ec6fbf82f1135e39ca3b325226b4",
+      "counts": {
+        "chapters": 22,
+        "characters": 58,
+        "episodes": 147,
+        "paragraphs": 1128,
+        "speech_spans": 1004
+      },
+      "rights": {
+        "author_death": 1906,
+        "eu_public_domain_from": 1977,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1987,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 387081,
+        "gutenberg_id": 19476,
+        "sha256": "f58d6e0689c2792d380c70752301c0f2fbaf4dcd7904d56b61a3da18dac07708",
+        "url": "https://www.gutenberg.org/ebooks/19476"
+      },
+      "format_version": 3,
+      "genre": "scifi",
+      "shelves": [
+        "scifi",
+        "voyage_and_return"
+      ],
+      "summary": "Lord Redgrave has built a ship that defies gravity, and takes the woman he loves on the grandest of wedding tours: the Moon, Mars, Venus, Jupiter, Saturn. A space romance written before anyone had flown.",
+      "author_info": {
+        "name": "George Griffith",
+        "born": 1857,
+        "died": 1906
+      },
+      "cover": {
+        "asset": "A_Honeymoon_in_Space.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Honeymoon_in_Space.jpg",
+        "bytes": 25504,
+        "sha256": "23dc47b105bb7921213c6f3044a54b3f19d95cc1323e14f79937eb2bfc68a97f",
+        "side": 600,
+        "credit": "Drawing by Étienne Léopold Trouvelot, 1874",
+        "artist": "Étienne Léopold Trouvelot",
+        "year": 1874,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_planet_Saturn_-_1874.jpg"
+      }
+    },
+    {
       "slug": "A_Portrait_of_the_Artist",
       "title": "A Portrait of the Artist as a Young Man",
       "author": "James Joyce",
       "year_first_published": 1916,
       "language": "en",
       "asset": "A_Portrait_of_the_Artist.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/A_Portrait_of_the_Artist.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/A_Portrait_of_the_Artist.sayfable?download=1"
-      ],
-      "bytes": 283981,
-      "sha256": "ca05e76dfa6e9940d9a245d0b95277c4febfee7eec4b0fb94d5f4a353bb005d1",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Portrait_of_the_Artist.sayfable",
+      "mirrors": [],
+      "bytes": 465960,
+      "sha256": "2af509481ae16764d97d5050a076a7cf53121cee7192e212ef6a23a84e795c2c",
       "counts": {
-        "chapters": 12,
+        "chapters": 5,
+        "characters": 131,
+        "episodes": 170,
         "paragraphs": 2085,
-        "episodes": 115,
-        "characters": 60,
-        "speech_spans": 686
+        "speech_spans": 2454
       },
       "rights": {
         "author_death": 1941,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2012,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2022,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 4217,
@@ -109,8 +198,12 @@
         "bytes": 496331,
         "downloaded_at": "2026-08-15T03:17:51"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "growing",
+        "rebellion"
+      ],
       "summary": "Stephen Dedalus grows up in Catholic Dublin — school, family quarrels over politics, guilt and faith — and slowly decides to leave it all to become an artist. Joyce's novel of a young mind finding its own language.",
       "author_info": {
         "name": "James Joyce",
@@ -119,7 +212,7 @@
       },
       "cover": {
         "asset": "A_Portrait_of_the_Artist.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/A_Portrait_of_the_Artist.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/A_Portrait_of_the_Artist.jpg",
         "bytes": 23366,
         "sha256": "c3556a531a24a8f820b15b98d8a649bbe5eadb47950d5846c75bc1824777df53",
         "side": 427,
@@ -137,26 +230,24 @@
       "year_first_published": 1884,
       "language": "en",
       "asset": "Adventures_of_Huckleberry_Finn.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Adventures_of_Huckleberry_Finn.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Adventures_of_Huckleberry_Finn.sayfable?download=1"
-      ],
-      "bytes": 369723,
-      "sha256": "6d80a2acce1b134c430023cbdb94f80946d9a369fbd7d1e997b3bf073051c6cd",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Adventures_of_Huckleberry_Finn.sayfable",
+      "mirrors": [],
+      "bytes": 698368,
+      "sha256": "6b7d5faa6183731ee1e7f945cf16de373f7f3b4f78f93eeb088ddc0f86cfc9c2",
       "counts": {
-        "chapters": 44,
-        "paragraphs": 2186,
-        "episodes": 248,
-        "characters": 66,
-        "speech_spans": 189
+        "chapters": 43,
+        "characters": 126,
+        "episodes": 262,
+        "paragraphs": 2183,
+        "speech_spans": 1618
       },
       "rights": {
         "author_death": 1910,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1981,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1991,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 76,
@@ -165,8 +256,13 @@
         "bytes": 622460,
         "downloaded_at": "2026-08-14T16:21:52"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "adventure",
+        "growing",
+        "quest"
+      ],
       "summary": "Escaping his drunken father, Huck Finn rafts down the Mississippi with Jim, a man fleeing slavery. Told in Huck's own voice, a river adventure that became the great American novel of conscience and freedom.",
       "author_info": {
         "name": "Mark Twain",
@@ -175,7 +271,7 @@
       },
       "cover": {
         "asset": "Adventures_of_Huckleberry_Finn.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Adventures_of_Huckleberry_Finn.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Adventures_of_Huckleberry_Finn.jpg",
         "bytes": 79667,
         "sha256": "53a7901f71d25ccc81efc6a8485ff652c824a3e8824f8a3f58e83fb380ef0087",
         "side": 600,
@@ -187,32 +283,148 @@
       }
     },
     {
+      "slug": "Alices_Adventures_in_Wonderland",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "year_first_published": 1865,
+      "language": "en",
+      "asset": "Alices_Adventures_in_Wonderland.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Alices_Adventures_in_Wonderland.sayfable",
+      "mirrors": [],
+      "bytes": 301002,
+      "sha256": "74e1b8c75c9c3b65f6db94569bf42b1ed92c88afd830313bef36632b021d2713",
+      "counts": {
+        "chapters": 12,
+        "characters": 57,
+        "episodes": 77,
+        "paragraphs": 789,
+        "speech_spans": 1114
+      },
+      "rights": {
+        "author_death": 1898,
+        "eu_public_domain_from": 1969,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1979,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 174311,
+        "gutenberg_id": 11,
+        "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+        "url": "https://www.gutenberg.org/ebooks/11"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "fairy",
+        "voyage_and_return"
+      ],
+      "summary": "Alice follows a White Rabbit down a hole and lands in a world where size, sense and good manners change by the minute: a mad tea party, a grinning Cat, and a Queen who wants everybody's head.",
+      "author_info": {
+        "name": "Lewis Carroll",
+        "born": 1832,
+        "died": 1898
+      },
+      "cover": {
+        "asset": "Alices_Adventures_in_Wonderland.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Alices_Adventures_in_Wonderland.jpg",
+        "bytes": 60685,
+        "sha256": "44f390aabdbdd5477148ba755bf81d5804026d3f626b5cfc38fccf587ec4dfb6",
+        "side": 600,
+        "credit": "Illustration by John Tenniel",
+        "artist": "John Tenniel",
+        "year": 1865,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alice_with_Mad_Hatter_,_March_Hare_and_Dormouse_(Illustration_by_John_Tenniel).png"
+      }
+    },
+    {
+      "slug": "Carmen",
+      "title": "Carmen",
+      "author": "Prosper Mérimée",
+      "year_first_published": 1845,
+      "language": "en",
+      "asset": "Carmen.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Carmen.sayfable",
+      "mirrors": [],
+      "bytes": 218999,
+      "sha256": "39e510ef311e95d734083f9375d2a63569c5b4db004ba7546d47a90609e726e4",
+      "counts": {
+        "chapters": 4,
+        "characters": 54,
+        "episodes": 58,
+        "paragraphs": 391,
+        "speech_spans": 785
+      },
+      "rights": {
+        "author_death": 1870,
+        "eu_public_domain_from": 2007,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2017,
+        "translator_death": 1936,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 154146,
+        "gutenberg_id": 2465,
+        "sha256": "30d6649b7c85c3c0079143faa1863ba83261fd5244eff038df79df024cd23d49",
+        "url": "https://www.gutenberg.org/ebooks/2465"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
+      "summary": "On the eve of his execution a Spanish bandit tells a traveller how he was once an honest soldier, and how he met Carmen, who belonged to no one. The story behind Bizet's opera.",
+      "author_info": {
+        "name": "Prosper Mérimée",
+        "born": 1803,
+        "died": 1870
+      },
+      "translator": {
+        "name": "Lady Mary Loyd",
+        "died": 1936
+      },
+      "cover": {
+        "asset": "Carmen.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Carmen.jpg",
+        "bytes": 52991,
+        "sha256": "318d64f905c6779fd4ab968226c08eb29bd81eec0aee8c9b793f254e398cffb5",
+        "side": 600,
+        "credit": "Painting by Friedrich August von Kaulbach, c. 1908",
+        "artist": "Friedrich August von Kaulbach",
+        "year": 1908,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Friedrich_August_von_Kaulbach_-_Rosario_Guerrero_als_Carmen.jpeg"
+      }
+    },
+    {
       "slug": "Crime_and_Punishment",
       "title": "Crime and Punishment",
       "author": "Fyodor Dostoevsky (trans. Constance Garnett)",
       "year_first_published": 1866,
       "language": "en",
       "asset": "Crime_and_Punishment.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Crime_and_Punishment.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Crime_and_Punishment.sayfable?download=1"
-      ],
-      "bytes": 691572,
-      "sha256": "6207a24e9a7d51da9aa3c000a3cd36714a9e274a15c3b1c7b40e16b39cef9e2e",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Crime_and_Punishment.sayfable",
+      "mirrors": [],
+      "bytes": 1178570,
+      "sha256": "ac006ad4c414090145166eb30a4b20e590583fd90f49b06413a027d1571e08d8",
       "counts": {
-        "chapters": 48,
-        "paragraphs": 3924,
-        "episodes": 256,
-        "characters": 66,
-        "speech_spans": 1098
+        "chapters": 42,
+        "characters": 145,
+        "episodes": 229,
+        "paragraphs": 3915,
+        "speech_spans": 4016
       },
       "rights": {
         "author_death": 1881,
-        "translator_death": 1946,
-        "us_public_domain": true,
         "eu_public_domain_from": 2017,
+        "jurisdiction": "US+EU except Spain",
         "spain_public_domain_from": 2027,
-        "jurisdiction": "US+EU except Spain"
+        "translator_death": 1946,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 2554,
@@ -221,8 +433,11 @@
         "bytes": 1201725,
         "downloaded_at": "2026-08-15T02:14:11"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "rebirth"
+      ],
       "summary": "In the summer heat of St Petersburg, Raskolnikov, a penniless former student, convinces himself that an extraordinary man has the right to kill — and then must live with what he has done, under the eye of a patient investigator.",
       "author_info": {
         "name": "Fyodor Dostoevsky",
@@ -237,7 +452,7 @@
       },
       "cover": {
         "asset": "Crime_and_Punishment.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Crime_and_Punishment.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Crime_and_Punishment.jpg",
         "bytes": 60562,
         "sha256": "3397a344fa7318cb7d5cb62ff215e355870ac33eeb4ae64629140c2fce78c273",
         "side": 600,
@@ -255,26 +470,24 @@
       "year_first_published": 1886,
       "language": "en",
       "asset": "Dr_Jekyll_and_Mr_Hyde.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Dr_Jekyll_and_Mr_Hyde.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Dr_Jekyll_and_Mr_Hyde.sayfable?download=1"
-      ],
-      "bytes": 95671,
-      "sha256": "25861299baa0486890932ad11e373d33bc3381e9c3bda62687f5b706f209712e",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Dr_Jekyll_and_Mr_Hyde.sayfable",
+      "mirrors": [],
+      "bytes": 209373,
+      "sha256": "762b1e35f4e8dffec61bd1fa9936c5beffc0e9e7cab7d6af6179504a1a57c3a8",
       "counts": {
         "chapters": 10,
+        "characters": 29,
+        "episodes": 70,
         "paragraphs": 339,
-        "episodes": 71,
-        "characters": 25,
-        "speech_spans": 186
+        "speech_spans": 442
       },
       "rights": {
         "author_death": 1894,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1965,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1975,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 43,
@@ -283,8 +496,13 @@
         "bytes": 163495,
         "downloaded_at": "2026-08-14T16:21:46"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "gothic",
+      "shelves": [
+        "scifi",
+        "gothic",
+        "tragedy"
+      ],
       "summary": "The London lawyer Utterson is troubled by his friend Dr Jekyll's will, which leaves everything to the repellent Mr Hyde. A short tale of mystery about the good and the evil in one man.",
       "author_info": {
         "name": "Robert Louis Stevenson",
@@ -293,7 +511,7 @@
       },
       "cover": {
         "asset": "Dr_Jekyll_and_Mr_Hyde.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Dr_Jekyll_and_Mr_Hyde.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Dr_Jekyll_and_Mr_Hyde.jpg",
         "bytes": 58288,
         "sha256": "5d385eea6eaef2af8f3d227ab1d3dd0abb6e3a343784ec7ece9b5cc0c934fa8e",
         "side": 600,
@@ -311,26 +529,24 @@
       "year_first_published": 1897,
       "language": "en",
       "asset": "Dracula.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Dracula.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Dracula.sayfable?download=1"
-      ],
-      "bytes": 462885,
-      "sha256": "3358833cca8f0b221dca512132c150100162429646a0d60503211e9f32b9a9a9",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Dracula.sayfable",
+      "mirrors": [],
+      "bytes": 818692,
+      "sha256": "cb45876b7d699db776f0f23426533c2b37138a69cd4d9ad5995276fce8ed6ca8",
       "counts": {
         "chapters": 27,
+        "characters": 101,
+        "episodes": 282,
         "paragraphs": 2093,
-        "episodes": 269,
-        "characters": 63,
-        "speech_spans": 254
+        "speech_spans": 1863
       },
       "rights": {
         "author_death": 1912,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1983,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1993,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 345,
@@ -339,8 +555,12 @@
         "bytes": 890348,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "overcoming_the_monster"
+      ],
       "summary": "A young solicitor travels to Transylvania to sell a London house to Count Dracula and becomes his prisoner. In diaries, letters and newspaper cuttings: the vampire's arrival in England and the small band who hunt him.",
       "author_info": {
         "name": "Bram Stoker",
@@ -349,7 +569,7 @@
       },
       "cover": {
         "asset": "Dracula.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Dracula.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Dracula.jpg",
         "bytes": 65465,
         "sha256": "62409d9f16c84ce00040db7f709418a3dc88c805c50d08bcd323303984b54803",
         "side": 600,
@@ -361,32 +581,86 @@
       }
     },
     {
+      "slug": "Emily_Bronte",
+      "title": "Emily Brontë",
+      "author": "A. Mary F. Robinson",
+      "year_first_published": 1883,
+      "language": "en",
+      "asset": "Emily_Bronte.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Emily_Bronte.sayfable",
+      "mirrors": [],
+      "bytes": 432691,
+      "sha256": "875ddf4740b2c06aa7bb473bf042c6a2dc5af7ea16503b8d82b17f90c0ca8b0d",
+      "counts": {
+        "chapters": 20,
+        "characters": 79,
+        "episodes": 186,
+        "paragraphs": 643,
+        "speech_spans": 600
+      },
+      "rights": {
+        "author_death": 1944,
+        "eu_public_domain_from": 2015,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2025,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 437419,
+        "gutenberg_id": 25789,
+        "sha256": "48d4e3fc0b90be0d02e7390eb47da183997886a06ee7a1ef5b8f36850d0ccea5",
+        "url": "https://www.gutenberg.org/ebooks/25789"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "memoir"
+      ],
+      "summary": "The first full life of the author of Wuthering Heights: the parsonage at Haworth, the moors, three sisters who wrote in secret, and a brother who could not be saved.",
+      "author_info": {
+        "name": "A. Mary F. Robinson",
+        "born": 1857,
+        "died": 1944
+      },
+      "cover": {
+        "asset": "Emily_Bronte.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Emily_Bronte.jpg",
+        "bytes": 56349,
+        "sha256": "504226a53c13fa9c36eb809041264f9dfad39bf991f979daf37fa5b937eecdfb",
+        "side": 600,
+        "credit": "Portrait by Branwell Brontë",
+        "artist": "Branwell Brontë",
+        "year": null,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Emily_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg"
+      }
+    },
+    {
       "slug": "Emma",
       "title": "Emma",
       "author": "Jane Austen",
       "year_first_published": 1815,
       "language": "en",
       "asset": "Emma.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Emma.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Emma.sayfable?download=1"
-      ],
-      "bytes": 543371,
-      "sha256": "0a17e4db4ee6d9c0d5e1e6cfb798f0c5be0a28620477aaa92da57904f455acec",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Emma.sayfable",
+      "mirrors": [],
+      "bytes": 958053,
+      "sha256": "ea7694b3b4281daea8613b14b6a2e4def5e9531506d49e28af342a1dba03921d",
       "counts": {
         "chapters": 55,
-        "paragraphs": 2320,
-        "episodes": 237,
-        "characters": 54,
-        "speech_spans": 450
+        "characters": 52,
+        "episodes": 262,
+        "paragraphs": 2318,
+        "speech_spans": 2265
       },
       "rights": {
         "author_death": 1817,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1888,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1898,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 158,
@@ -395,8 +669,12 @@
         "bytes": 933709,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "comedy"
+      ],
       "summary": "Handsome, clever and rich, Emma Woodhouse is sure she knows who should marry whom in her village — and is wrong almost every time. Austen's sunniest comedy, about a heroine learning to see past her own matchmaking.",
       "author_info": {
         "name": "Jane Austen",
@@ -405,7 +683,7 @@
       },
       "cover": {
         "asset": "Emma.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Emma.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Emma.jpg",
         "bytes": 42245,
         "sha256": "6429f862b2b5a3e017c44897a7de457dcde14aacc86096e7819b1f17b937430c",
         "side": 382,
@@ -423,26 +701,24 @@
       "year_first_published": 1911,
       "language": "en",
       "asset": "Ethan_Frome.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Ethan_Frome.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Ethan_Frome.sayfable?download=1"
-      ],
-      "bytes": 134286,
-      "sha256": "4ad86a59767b6780affc0f2c9b2ae3e8547b34d3898328512cbfaeeb998d354c",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Ethan_Frome.sayfable",
+      "mirrors": [],
+      "bytes": 243233,
+      "sha256": "fb17c960006ad89b206a69d4583105e85bb22480d273de27302fa5533b5e3aeb",
       "counts": {
         "chapters": 10,
-        "paragraphs": 739,
-        "episodes": 66,
-        "characters": 39,
-        "speech_spans": 261
+        "characters": 29,
+        "episodes": 71,
+        "paragraphs": 737,
+        "speech_spans": 555
       },
       "rights": {
         "author_death": 1937,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2008,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2018,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 4517,
@@ -451,8 +727,12 @@
         "bytes": 216373,
         "downloaded_at": "2026-08-15T04:41:51"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
       "summary": "On a bleak farm in snowbound Massachusetts, Ethan Frome is tied to an ailing, bitter wife, and her young cousin Mattie brings the first warmth into his life in years. A short, stark winter tragedy.",
       "author_info": {
         "name": "Edith Wharton",
@@ -461,7 +741,7 @@
       },
       "cover": {
         "asset": "Ethan_Frome.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Ethan_Frome.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Ethan_Frome.jpg",
         "bytes": 57676,
         "sha256": "0d23a40239e7b9c8d6c0749f3bbf17da2294277a5c4d78c0b9cc8b1df9f365b9",
         "side": 600,
@@ -473,32 +753,87 @@
       }
     },
     {
+      "slug": "Flatland",
+      "title": "Flatland: A Romance of Many Dimensions",
+      "author": "Edwin A. Abbott",
+      "year_first_published": 1884,
+      "language": "en",
+      "asset": "Flatland.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Flatland.sayfable",
+      "mirrors": [],
+      "bytes": 307704,
+      "sha256": "c063fda6e5f5b201f6af65e53a042a595665ee913edd987c4cab1c3eea8b7dc7",
+      "counts": {
+        "chapters": 23,
+        "characters": 40,
+        "episodes": 115,
+        "paragraphs": 422,
+        "speech_spans": 428
+      },
+      "rights": {
+        "author_death": 1926,
+        "eu_public_domain_from": 1997,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2007,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 227452,
+        "gutenberg_id": 201,
+        "sha256": "03dd4508636e44ab9b37efda856745545f22ea5ace95e2eb16c3ef50307cd9f7",
+        "url": "https://www.gutenberg.org/ebooks/201"
+      },
+      "format_version": 3,
+      "genre": "scifi",
+      "shelves": [
+        "scifi",
+        "voyage_and_return"
+      ],
+      "summary": "A Square lives in a world of two dimensions, where women are lines and priests are circles. Then a Sphere passes through his sitting room and shows him that there is an Up.",
+      "author_info": {
+        "name": "Edwin A. Abbott",
+        "born": 1838,
+        "died": 1926
+      },
+      "cover": {
+        "asset": "Flatland.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Flatland.jpg",
+        "bytes": 46623,
+        "sha256": "415051b112b603ab83e50a58c7b78fe12bf20c0bef196e4e1394f947505c442c",
+        "side": 600,
+        "credit": "Cover of the first edition, 1884",
+        "artist": "Edwin A. Abbott",
+        "year": 1884,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Flatland_(first_edition)_wrapper.jpg"
+      }
+    },
+    {
       "slug": "Frankenstein",
       "title": "Frankenstein",
       "author": "Mary Shelley",
       "year_first_published": 1818,
       "language": "en",
       "asset": "Frankenstein.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Frankenstein.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Frankenstein.sayfable?download=1"
-      ],
-      "bytes": 248105,
-      "sha256": "ee043181ba56bc4aeebf3df05e38c35c8a036cbafed52f36e3a85fd184795ed6",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Frankenstein.sayfable",
+      "mirrors": [],
+      "bytes": 570146,
+      "sha256": "7c65f7a5e6787f2c59eede08ce8c7f44ff98d60fa4127d60243f2b27d743a572",
       "counts": {
         "chapters": 28,
+        "characters": 84,
+        "episodes": 190,
         "paragraphs": 764,
-        "episodes": 175,
-        "characters": 61,
-        "speech_spans": 87
+        "speech_spans": 1061
       },
       "rights": {
         "author_death": 1851,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1922,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1932,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 84,
@@ -507,8 +842,13 @@
         "bytes": 448885,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "scifi",
+      "shelves": [
+        "scifi",
+        "gothic",
+        "tragedy"
+      ],
       "summary": "Victor Frankenstein, a young scientist, gives life to a creature made from the dead, and flees from it in horror. Abandoned, the creature learns to speak, to read and to hate. Told in letters and confessions.",
       "author_info": {
         "name": "Mary Shelley",
@@ -517,7 +857,7 @@
       },
       "cover": {
         "asset": "Frankenstein.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Frankenstein.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Frankenstein.jpg",
         "bytes": 134943,
         "sha256": "3617021f4fc0b666a8fa26d6d551edaecd9c38afe0c1a91a99e992032b44b69c",
         "side": 600,
@@ -535,26 +875,24 @@
       "year_first_published": 1861,
       "language": "en",
       "asset": "Great_Expectations.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Great_Expectations.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Great_Expectations.sayfable?download=1"
-      ],
-      "bytes": 678143,
-      "sha256": "ead79b431d71dc8a44f228e0db37d320d6964b550ab153927b0506f9d2caf072",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Great_Expectations.sayfable",
+      "mirrors": [],
+      "bytes": 1066044,
+      "sha256": "f056fd43bfbd868a4d265239d266695ee3592b9e2f780ab707995e134b51a94c",
       "counts": {
         "chapters": 59,
+        "characters": 127,
+        "episodes": 326,
         "paragraphs": 3834,
-        "episodes": 370,
-        "characters": 64,
-        "speech_spans": 1199
+        "speech_spans": 3964
       },
       "rights": {
         "author_death": 1870,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1941,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1951,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 1400,
@@ -563,8 +901,12 @@
         "bytes": 1058204,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "rebirth",
+        "growing"
+      ],
       "summary": "Pip, a village orphan bound for the forge, meets an escaped convict on the marshes and the strange Miss Havisham — then learns that an unknown benefactor will make him a gentleman in London. Dickens on ambition, snobbery and gratitude.",
       "author_info": {
         "name": "Charles Dickens",
@@ -573,7 +915,7 @@
       },
       "cover": {
         "asset": "Great_Expectations.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Great_Expectations.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Great_Expectations.jpg",
         "bytes": 62678,
         "sha256": "d6269b137c3749f9a8ed6604f5facd50ab62b120287220f20c0aa02b4c3dd9d6",
         "side": 600,
@@ -585,32 +927,88 @@
       }
     },
     {
+      "slug": "Gullivers_Travels",
+      "title": "Gulliver’s Travels",
+      "author": "Jonathan Swift",
+      "year_first_published": 1726,
+      "language": "en",
+      "asset": "Gullivers_Travels.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Gullivers_Travels.sayfable",
+      "mirrors": [],
+      "bytes": 689959,
+      "sha256": "9ba3cd4192d2159669a6d8337819c7f166be3f7e949372d6ae3645fc1fb146ec",
+      "counts": {
+        "chapters": 41,
+        "characters": 145,
+        "episodes": 252,
+        "paragraphs": 642,
+        "speech_spans": 439
+      },
+      "rights": {
+        "author_death": 1745,
+        "eu_public_domain_from": 1816,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1826,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 613946,
+        "gutenberg_id": 829,
+        "sha256": "fca36de3de0d8b831b7588cf1df84639ccf4c503172d6444ee61d1c1b2036edd",
+        "url": "https://www.gutenberg.org/ebooks/829"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "fairy",
+        "voyage_and_return"
+      ],
+      "summary": "Lemuel Gulliver, ship's surgeon, is cast ashore among people six inches high, then among giants, on a flying island of learned fools, and in a country ruled by wise horses.",
+      "author_info": {
+        "name": "Jonathan Swift",
+        "born": 1667,
+        "died": 1745
+      },
+      "cover": {
+        "asset": "Gullivers_Travels.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Gullivers_Travels.jpg",
+        "bytes": 86537,
+        "sha256": "8466c7426b09105d0d3234f2ca69c06f4ce7e404906f6898753250295b873004",
+        "side": 600,
+        "credit": "Trade card, late 19th century",
+        "artist": null,
+        "year": 1890,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gulliver_and_the_Liliputans,_trade_card_for_J._%26_P._Coats_spool_cotton,_late_19th_c.jpg"
+      }
+    },
+    {
       "slug": "Heart_of_Darkness",
       "title": "Heart of Darkness",
       "author": "Joseph Conrad",
       "year_first_published": 1899,
       "language": "en",
       "asset": "Heart_of_Darkness.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Heart_of_Darkness.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Heart_of_Darkness.sayfable?download=1"
-      ],
-      "bytes": 119097,
-      "sha256": "3dfa832bec408c929717b3e3d4c9210111b530c8b1104985932d55f35f279100",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Heart_of_Darkness.sayfable",
+      "mirrors": [],
+      "bytes": 293104,
+      "sha256": "2ea9c83e7da468eb95a9053a9c7ad6405a11539a791a1c94407596f53b1ccdf4",
       "counts": {
-        "chapters": 6,
-        "paragraphs": 198,
-        "episodes": 46,
-        "characters": 61,
-        "speech_spans": 161
+        "chapters": 3,
+        "characters": 50,
+        "episodes": 63,
+        "paragraphs": 201,
+        "speech_spans": 1395
       },
       "rights": {
         "author_death": 1924,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1995,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2005,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 219,
@@ -619,8 +1017,12 @@
         "bytes": 237072,
         "downloaded_at": "2026-08-15T00:43:07"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "adventure",
+        "voyage_and_return"
+      ],
       "summary": "On a yacht on the Thames, Marlow tells of his journey up the Congo for a trading company, in search of Kurtz, an ivory agent rumoured to rule like a god. Conrad's short novel of colonial greed, drawn from his own voyage.",
       "author_info": {
         "name": "Joseph Conrad",
@@ -629,7 +1031,7 @@
       },
       "cover": {
         "asset": "Heart_of_Darkness.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Heart_of_Darkness.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Heart_of_Darkness.jpg",
         "bytes": 60087,
         "sha256": "2d3d0c9406b909de58a5a4cc0db89e8c6fd8ad885882334a5379cdcd6a0c613c",
         "side": 600,
@@ -647,26 +1049,24 @@
       "year_first_published": 1847,
       "language": "en",
       "asset": "Jane_Eyre.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Jane_Eyre.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Jane_Eyre.sayfable?download=1"
-      ],
-      "bytes": 677623,
-      "sha256": "7505f88cfd26bc8ffec687eee54fc290a9a6d157afa5ced95b6f9cbd8f86d93c",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Jane_Eyre.sayfable",
+      "mirrors": [],
+      "bytes": 1163745,
+      "sha256": "a8f9dd5c214737ec997c665b70cac8709d5257d3697abc46d60365feda592785",
       "counts": {
-        "chapters": 46,
-        "paragraphs": 4076,
-        "episodes": 309,
-        "characters": 65,
-        "speech_spans": 726
+        "chapters": 39,
+        "characters": 114,
+        "episodes": 317,
+        "paragraphs": 4074,
+        "speech_spans": 3824
       },
       "rights": {
         "author_death": 1855,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1926,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1936,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 1260,
@@ -675,8 +1075,13 @@
         "bytes": 1084803,
         "downloaded_at": "2026-08-14T16:21:49"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "growing",
+        "rags_to_riches"
+      ],
       "summary": "An orphan who survives a cruel childhood becomes governess at Thornfield Hall, falls for its moody master, Mr Rochester, and hears strange laughter at night. Told by Jane herself: a novel of independence, passion and conscience.",
       "author_info": {
         "name": "Charlotte Brontë",
@@ -685,7 +1090,7 @@
       },
       "cover": {
         "asset": "Jane_Eyre.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Jane_Eyre.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Jane_Eyre.jpg",
         "bytes": 87680,
         "sha256": "6c956fb34859e75c648c1145787b6960e53356798a58180e4cc579afc33f284b",
         "side": 600,
@@ -697,32 +1102,315 @@
       }
     },
     {
+      "slug": "King_Arthur",
+      "title": "King Arthur and the Knights of the Round Table",
+      "author": "Thomas Malory, Rupert S. Holland",
+      "year_first_published": 1919,
+      "language": "en",
+      "asset": "King_Arthur.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/King_Arthur.sayfable",
+      "mirrors": [],
+      "bytes": 706633,
+      "sha256": "a02b0532774ececec803b992c5fd516fd54dd03372916b4f60d10a84ee014ba0",
+      "counts": {
+        "chapters": 15,
+        "characters": 358,
+        "episodes": 359,
+        "paragraphs": 1685,
+        "speech_spans": 2050
+      },
+      "rights": {
+        "author_death": 1952,
+        "eu_public_domain_from": 2023,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2033,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 555000,
+        "gutenberg_id": 36462,
+        "sha256": "0203dc9830466770a1779a16f2321c54f8739d8c120205b40d16980b86af9d91",
+        "url": "https://www.gutenberg.org/ebooks/36462"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "fairy",
+        "tragedy"
+      ],
+      "summary": "The sword in the stone, the Round Table, Lancelot and Guinevere, Tristram, the quest of the Holy Grail and the last battle: Malory's tales of Arthur, shortened for young readers.",
+      "author_info": {
+        "name": "Thomas Malory, edited by Rupert S. Holland"
+      },
+      "cover": {
+        "asset": "King_Arthur.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/King_Arthur.jpg",
+        "bytes": 91207,
+        "sha256": "f142a2da3824e3f57e62ff04854c3c516b3432aa81df10ba2e58ef08c94a7647",
+        "side": 600,
+        "credit": "Illustration by Howard Pyle, 1903",
+        "artist": "Howard Pyle",
+        "year": 1903,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Arthur-Pyle_King_Arthur_of_Britain.JPG"
+      }
+    },
+    {
+      "slug": "Life_on_the_Mississippi",
+      "title": "Life on the Mississippi",
+      "author": "Mark Twain",
+      "year_first_published": 1883,
+      "language": "en",
+      "asset": "Life_on_the_Mississippi.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Life_on_the_Mississippi.sayfable",
+      "mirrors": [],
+      "bytes": 922577,
+      "sha256": "56119fe0f5afb00bb7e63c5001b8211eb58ec4fbefc0737b9e34af450412d27d",
+      "counts": {
+        "chapters": 65,
+        "characters": 269,
+        "episodes": 356,
+        "paragraphs": 1907,
+        "speech_spans": 1258
+      },
+      "rights": {
+        "author_death": 1910,
+        "eu_public_domain_from": 1981,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1991,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 843430,
+        "gutenberg_id": 245,
+        "sha256": "91388a58a49f9c321fc5b1611560b0302d043a7e955c2f3f6c619d91befc8f01",
+        "url": "https://www.gutenberg.org/ebooks/245"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "memoir"
+      ],
+      "summary": "How a boy who dreamed of steamboats became a river pilot, learned every bend of the Mississippi by heart in the dark, and came back twenty years later to see what was left.",
+      "author_info": {
+        "name": "Mark Twain",
+        "born": 1835,
+        "died": 1910
+      },
+      "cover": {
+        "asset": "Life_on_the_Mississippi.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Life_on_the_Mississippi.jpg",
+        "bytes": 77749,
+        "sha256": "1e3a5b1dc6f45d726d0fb787c316a212f077fb97f6c38cf0f7afd614469ec4fe",
+        "side": 600,
+        "credit": "Print by Currier & Ives, 1868–78",
+        "artist": "Currier & Ives",
+        "year": 1870,
+        "license": "CC0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Great_Mississippi_Steamboat_Race_MET_DP853631.jpg"
+      }
+    },
+    {
+      "slug": "Little_Women",
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "year_first_published": 1868,
+      "language": "en",
+      "asset": "Little_Women.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Little_Women.sayfable",
+      "mirrors": [],
+      "bytes": 1273123,
+      "sha256": "d96984848af306eecf82055f9ea7060c751ebc3b5c23a93934d8d2482920e66a",
+      "counts": {
+        "chapters": 48,
+        "characters": 170,
+        "episodes": 353,
+        "paragraphs": 3925,
+        "speech_spans": 3704
+      },
+      "rights": {
+        "author_death": 1888,
+        "eu_public_domain_from": 1959,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1969,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1113434,
+        "gutenberg_id": 37106,
+        "sha256": "494309c7c4b1a750f19bb69258760a602032ebb0a52955f5153818b3508d5fe0",
+        "url": "https://www.gutenberg.org/ebooks/37106"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "love",
+        "growing",
+        "comedy"
+      ],
+      "summary": "Meg, Jo, Beth and Amy grow up in a house with little money while their father is away at war: plays in the attic, quarrels, first work, first love, and Jo's stubborn wish to write.",
+      "author_info": {
+        "name": "Louisa May Alcott",
+        "born": 1832,
+        "died": 1888
+      },
+      "cover": {
+        "asset": "Little_Women.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Little_Women.jpg",
+        "bytes": 111348,
+        "sha256": "62962b11a33f1541f3cadbc9b4204f3be54c7eb6ba5e30380bd4dda7310204a1",
+        "side": 600,
+        "credit": "Illustration by Frank T. Merrill, 1880",
+        "artist": "Frank T. Merrill",
+        "year": 1880,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Louisa_May_Alcott_Little_Women_1880_Frank_T_Merrill_He_put_the_sisters_p435.jpg"
+      }
+    },
+    {
+      "slug": "Lorna_Doone",
+      "title": "Lorna Doone: A Romance of Exmoor",
+      "author": "R. D. Blackmore",
+      "year_first_published": 1869,
+      "language": "en",
+      "asset": "Lorna_Doone.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Lorna_Doone.sayfable",
+      "mirrors": [],
+      "bytes": 1449679,
+      "sha256": "525c2219e67e2d1115f7ffb52821b23eed8e1bc68d694d009fd786adc543b918",
+      "counts": {
+        "chapters": 77,
+        "characters": 187,
+        "episodes": 463,
+        "paragraphs": 3317,
+        "speech_spans": 2809
+      },
+      "rights": {
+        "author_death": 1900,
+        "eu_public_domain_from": 1971,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1981,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1510937,
+        "gutenberg_id": 17460,
+        "sha256": "7e94e880512fea9ccb2d37f978a3b07e4fe2727c4c58022c444484741796a793",
+        "url": "https://www.gutenberg.org/ebooks/17460"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "love",
+        "adventure",
+        "overcoming_the_monster"
+      ],
+      "summary": "Exmoor in the seventeenth century. John Ridd's father was killed by the Doones, outlaws of a hidden valley; and the girl John meets there, and cannot forget, is called Lorna Doone.",
+      "author_info": {
+        "name": "R. D. Blackmore",
+        "born": 1825,
+        "died": 1900
+      },
+      "cover": {
+        "asset": "Lorna_Doone.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Lorna_Doone.jpg",
+        "bytes": 84917,
+        "sha256": "7aa77e8bfa31b77e71d7a5a4d761c4b8730f7be0383130fc69fc6d4e86319c33",
+        "side": 600,
+        "credit": "Cover of an edition of 1889",
+        "artist": null,
+        "year": 1889,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Lorna_Doone_yellowback_cover.jpg"
+      }
+    },
+    {
+      "slug": "Middlemarch",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "year_first_published": 1871,
+      "language": "en",
+      "asset": "Middlemarch.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Middlemarch.sayfable",
+      "mirrors": [],
+      "bytes": 1745266,
+      "sha256": "4eedaf199c5cfc8e65c955cf9c126f1670d45fa87ab213d6ff16ad154d446286",
+      "counts": {
+        "chapters": 88,
+        "characters": 167,
+        "episodes": 464,
+        "paragraphs": 4676,
+        "speech_spans": 4732
+      },
+      "rights": {
+        "author_death": 1880,
+        "eu_public_domain_from": 1951,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1961,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1865684,
+        "gutenberg_id": 145,
+        "sha256": "dc2e0107e6ae07e8e33da934b2ec4e8e600826a2e0cd48df265119cd02e5fb50",
+        "url": "https://www.gutenberg.org/ebooks/145"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "rebirth",
+        "love"
+      ],
+      "summary": "An English town around 1830. Dorothea wants to do some great good and marries a dry old scholar; the young doctor Lydgate wants to reform medicine and marries for beauty. Around them, everyone else.",
+      "author_info": {
+        "name": "George Eliot",
+        "born": 1819,
+        "died": 1880
+      },
+      "cover": {
+        "asset": "Middlemarch.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Middlemarch.jpg",
+        "bytes": 61214,
+        "sha256": "b16628b0c9d58740b6da218043696819261dca1e141443d59cbda319cc03c43c",
+        "side": 600,
+        "credit": "Illustration from the Jenson Society edition, 1910",
+        "artist": null,
+        "year": 1910,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Dorothea_and_Will_Ladislaw.jpg"
+      }
+    },
+    {
       "slug": "Moby_Dick",
       "title": "Moby Dick; Or, The Whale",
       "author": "Herman Melville",
       "year_first_published": 1851,
       "language": "en",
       "asset": "Moby_Dick.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Moby_Dick.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Moby_Dick.sayfable?download=1"
-      ],
-      "bytes": 794172,
-      "sha256": "f1486ef73684c197d8f95b2cb27d40be8754c2eb85e4581eb664d5c9f6edece3",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Moby_Dick.sayfable",
+      "mirrors": [],
+      "bytes": 1290582,
+      "sha256": "96b4346c5f9e41aab6193da526582fa3c81d733deea0d25cb567d7fa5fd02b6f",
       "counts": {
         "chapters": 137,
-        "paragraphs": 2523,
-        "episodes": 445,
-        "characters": 68,
-        "speech_spans": 342
+        "characters": 179,
+        "episodes": 474,
+        "paragraphs": 2521,
+        "speech_spans": 2211
       },
       "rights": {
         "author_death": 1891,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1962,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1972,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 2701,
@@ -731,8 +1419,12 @@
         "bytes": 1276263,
         "downloaded_at": "2026-08-15T03:17:51"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "adventure",
+        "tragedy"
+      ],
       "summary": "\"Call me Ishmael.\" A young sailor signs on to the whaler Pequod and finds that Captain Ahab, who lost a leg to a white whale, means to hunt it across the oceans at any cost. Adventure, whaling lore and obsession.",
       "author_info": {
         "name": "Herman Melville",
@@ -741,7 +1433,7 @@
       },
       "cover": {
         "asset": "Moby_Dick.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Moby_Dick.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Moby_Dick.jpg",
         "bytes": 58985,
         "sha256": "190c9cbf8ae8121a894db006c367163e718d03a624942782422093ecd2a1e961",
         "side": 600,
@@ -753,32 +1445,87 @@
       }
     },
     {
+      "slug": "Moods",
+      "title": "Moods",
+      "author": "Louisa May Alcott",
+      "year_first_published": 1864,
+      "language": "en",
+      "asset": "Moods.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Moods.sayfable",
+      "mirrors": [],
+      "bytes": 619817,
+      "sha256": "57b2db79b9b2e2e65a112462cb651225010cd1128438dc37ace7bde0b62abe22",
+      "counts": {
+        "chapters": 21,
+        "characters": 58,
+        "episodes": 145,
+        "paragraphs": 1575,
+        "speech_spans": 1123
+      },
+      "rights": {
+        "author_death": 1888,
+        "eu_public_domain_from": 1959,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1969,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 504915,
+        "gutenberg_id": 28203,
+        "sha256": "baf81657d57d43f3331c5867c1f575d11fb39d7dd0f8e18e2b6f941e1cfa5658",
+        "url": "https://www.gutenberg.org/ebooks/28203"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
+      "summary": "Sylvia Yule, ruled by her moods, goes down a river with her brother and his two friends. One of them she marries, the other she loves. Alcott's first novel, written before Little Women.",
+      "author_info": {
+        "name": "Louisa May Alcott",
+        "born": 1832,
+        "died": 1888
+      },
+      "cover": {
+        "asset": "Moods.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Moods.jpg",
+        "bytes": 91595,
+        "sha256": "5543f535495b9f9f3afb86b6c65d870f13a5e94c0215e0eb6e6c317d2d7392d7",
+        "side": 600,
+        "credit": "Illustration from the first edition, 1864",
+        "artist": "Louisa May Alcott",
+        "year": 1864,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Moods_-_Facing_page_108.png"
+      }
+    },
+    {
       "slug": "Mrs_Dalloway",
       "title": "Mrs. Dalloway",
       "author": "Virginia Woolf",
       "year_first_published": 1925,
       "language": "en",
       "asset": "Mrs_Dalloway.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Mrs_Dalloway.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Mrs_Dalloway.sayfable?download=1"
-      ],
-      "bytes": 208130,
-      "sha256": "abdca06888c09023e2ea3f169944263dde155768f648231541d8fe45ddb382cf",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Mrs_Dalloway.sayfable",
+      "mirrors": [],
+      "bytes": 265234,
+      "sha256": "b37a9a095c70bcb60132765c03a896f94334949404288af7e46bc417a678e6f3",
       "counts": {
-        "chapters": 9,
-        "paragraphs": 780,
-        "episodes": 78,
-        "characters": 61,
-        "speech_spans": 266
+        "chapters": 6,
+        "characters": 100,
+        "episodes": 110,
+        "paragraphs": 758,
+        "speech_spans": 431
       },
       "rights": {
         "author_death": 1941,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2012,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2022,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 71865,
@@ -787,8 +1534,11 @@
         "bytes": 390401,
         "downloaded_at": "2026-08-15T04:49:55"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "rebirth"
+      ],
       "summary": "One June day in London, 1923: Clarissa Dalloway buys flowers for her evening party while, across the city, a shell-shocked veteran, Septimus Smith, struggles to hold on. Woolf follows their thoughts hour by hour as Big Ben strikes.",
       "author_info": {
         "name": "Virginia Woolf",
@@ -797,7 +1547,7 @@
       },
       "cover": {
         "asset": "Mrs_Dalloway.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Mrs_Dalloway.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Mrs_Dalloway.jpg",
         "bytes": 7834,
         "sha256": "b57436b0479d4e78443df29cdd789f5a666f3d7b35587fb2ca0af5e61b08dc77",
         "side": 422,
@@ -815,26 +1565,24 @@
       "year_first_published": 1838,
       "language": "en",
       "asset": "Oliver_Twist.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Oliver_Twist.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Oliver_Twist.sayfable?download=1"
-      ],
-      "bytes": 661698,
-      "sha256": "6ccfcbf261fe4b33800211bb554cb7b28c8b4d7e469e973e0b03f0feadf07ab5",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Oliver_Twist.sayfable",
+      "mirrors": [],
+      "bytes": 1016716,
+      "sha256": "a1ef2ce85738a63b0d8a8bf72c388e0ffdda45f2e681dbb2ae4a8129d477b1bb",
       "counts": {
         "chapters": 53,
+        "characters": 157,
+        "episodes": 292,
         "paragraphs": 3834,
-        "episodes": 339,
-        "characters": 66,
-        "speech_spans": 1998
+        "speech_spans": 4247
       },
       "rights": {
         "author_death": 1870,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1941,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1951,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 730,
@@ -843,8 +1591,12 @@
         "bytes": 955855,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "growing",
+        "rags_to_riches"
+      ],
       "summary": "Born in a workhouse, Oliver asks for more and is cast into the world; in London he falls in with Fagin's gang of child pickpockets, the Artful Dodger and the brutal Bill Sikes. Dickens's attack on the Poor Laws, full of unforgettable villains.",
       "author_info": {
         "name": "Charles Dickens",
@@ -853,7 +1605,7 @@
       },
       "cover": {
         "asset": "Oliver_Twist.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Oliver_Twist.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Oliver_Twist.jpg",
         "bytes": 60008,
         "sha256": "beb1c2da8dcbac8c233e95e85af51ef25806c96c150099d5e3771859dd73a9f4",
         "side": 407,
@@ -871,26 +1623,24 @@
       "year_first_published": 1813,
       "language": "en",
       "asset": "Pride_and_Prejudice.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Pride_and_Prejudice.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Pride_and_Prejudice.sayfable?download=1"
-      ],
-      "bytes": 468895,
-      "sha256": "66f0e2edb58e63a77e82b30cb9ad17a580c837ca3974e199fd8f261d299d281a",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Pride_and_Prejudice.sayfable",
+      "mirrors": [],
+      "bytes": 856304,
+      "sha256": "869307dc41bc6fb894c2477343f6a19e38c7960612dcb692bf87eb84447e91fa",
       "counts": {
         "chapters": 61,
-        "paragraphs": 2222,
-        "episodes": 365,
-        "characters": 61,
-        "speech_spans": 384
+        "characters": 50,
+        "episodes": 300,
+        "paragraphs": 2053,
+        "speech_spans": 2045
       },
       "rights": {
         "author_death": 1817,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1888,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1898,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 1342,
@@ -899,8 +1649,12 @@
         "bytes": 772386,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "comedy"
+      ],
       "summary": "Elizabeth Bennet, the sharpest of five sisters with no fortune, meets the proud Mr Darcy at a country ball and dislikes him on sight. A comedy of first impressions, family embarrassments and the business of marriage in Regency England.",
       "author_info": {
         "name": "Jane Austen",
@@ -909,7 +1663,7 @@
       },
       "cover": {
         "asset": "Pride_and_Prejudice.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Pride_and_Prejudice.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Pride_and_Prejudice.jpg",
         "bytes": 63566,
         "sha256": "4450de6e7c6adc724887598f4eba9342c5b940b085fbccfa2946e8b136adbf01",
         "side": 600,
@@ -921,32 +1675,201 @@
       }
     },
     {
+      "slug": "Robinson_Crusoe",
+      "title": "The Life and Adventures of Robinson Crusoe",
+      "author": "Daniel Defoe",
+      "year_first_published": 1719,
+      "language": "en",
+      "asset": "Robinson_Crusoe.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Robinson_Crusoe.sayfable",
+      "mirrors": [],
+      "bytes": 583902,
+      "sha256": "c2c7dbc610c77f6535255ec93ca14df468c4142fa50eec5080b67f839fd100c3",
+      "counts": {
+        "chapters": 20,
+        "characters": 71,
+        "episodes": 203,
+        "paragraphs": 730,
+        "speech_spans": 315
+      },
+      "rights": {
+        "author_death": 1731,
+        "eu_public_domain_from": 1802,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1812,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 653990,
+        "gutenberg_id": 521,
+        "sha256": "6c5c1dc78db2ecd92905b6dd75779eba2361d7ee38e55300002e5cbedda63778",
+        "url": "https://www.gutenberg.org/ebooks/521"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "voyage_and_return"
+      ],
+      "summary": "A sailor is the only one to reach the shore alive. For twenty-eight years he builds, sows, prays and keeps count of the days, until one morning he finds the print of a bare foot in the sand.",
+      "author_info": {
+        "name": "Daniel Defoe",
+        "born": 1660,
+        "died": 1731
+      },
+      "cover": {
+        "asset": "Robinson_Crusoe.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Robinson_Crusoe.jpg",
+        "bytes": 101366,
+        "sha256": "f9dd0cdc89794b51841a45224faab2dd772b8ecabdf199cf049a7d35edfe2e1f",
+        "side": 600,
+        "credit": "Illustration by Walter Paget, 1891",
+        "artist": "Walter Paget",
+        "year": 1891,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:04_Illustration_by_Walter_Paget_for_fine-art_Cassell_edition_(1891)_of_Robinson_Crusoe_-_by_courtesy_of_British_Library.jpg"
+      }
+    },
+    {
+      "slug": "Romeo_and_Juliet",
+      "title": "Romeo and Juliet",
+      "author": "William Shakespeare",
+      "year_first_published": 1597,
+      "language": "en",
+      "asset": "Romeo_and_Juliet.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Romeo_and_Juliet.sayfable",
+      "mirrors": [],
+      "bytes": 374922,
+      "sha256": "1ebe12ea1be6233ec83d1e8c64b20e7d6b792b18fa564610d9707073db1a8365",
+      "counts": {
+        "chapters": 26,
+        "characters": 42,
+        "episodes": 98,
+        "paragraphs": 1084,
+        "speech_spans": 2021
+      },
+      "rights": {
+        "author_death": 1616,
+        "eu_public_domain_from": 1687,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1697,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 169504,
+        "gutenberg_id": 1513,
+        "sha256": "5a2037a19e60cccb67b3f5fc93a12cb65c58694ce6a1dc61d0d67d0d2502b3b4",
+        "url": "https://www.gutenberg.org/ebooks/1513"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
+      "summary": "Two houses of Verona hate each other so long that nobody remembers why. Their children meet at a feast and marry in secret the next day. The whole play, each part in its own voice.",
+      "author_info": {
+        "name": "William Shakespeare",
+        "born": 1564,
+        "died": 1616
+      },
+      "cover": {
+        "asset": "Romeo_and_Juliet.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Romeo_and_Juliet.jpg",
+        "bytes": 57209,
+        "sha256": "0fb48630625fc452010d08670c11bffe17cae3c319245ef0645b718ec9069ba8",
+        "side": 600,
+        "credit": "Painting by Frank Dicksee, 1884",
+        "artist": "Frank Dicksee",
+        "year": 1884,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg"
+      }
+    },
+    {
+      "slug": "Sense_and_Sensibility",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "year_first_published": 1811,
+      "language": "en",
+      "asset": "Sense_and_Sensibility.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Sense_and_Sensibility.sayfable",
+      "mirrors": [],
+      "bytes": 807829,
+      "sha256": "020dd09e88dd87cc4f2231c50a44d72579a8b1b10106d5d5019c8225a04e9a4d",
+      "counts": {
+        "chapters": 50,
+        "characters": 47,
+        "episodes": 250,
+        "paragraphs": 1809,
+        "speech_spans": 1571
+      },
+      "rights": {
+        "author_death": 1817,
+        "eu_public_domain_from": 1888,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1898,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 712852,
+        "gutenberg_id": 161,
+        "sha256": "7bcd77c45cb32fb8d9f89402561270cc6a911c0a4e20667176d5be779fc3974a",
+        "url": "https://www.gutenberg.org/ebooks/161"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "love",
+        "comedy"
+      ],
+      "summary": "Two sisters lose their home and nearly all their money. Elinor hides what she feels; Marianne hides nothing. Both fall in love, and both learn what the men they love have not told them.",
+      "author_info": {
+        "name": "Jane Austen",
+        "born": 1775,
+        "died": 1817
+      },
+      "cover": {
+        "asset": "Sense_and_Sensibility.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Sense_and_Sensibility.jpg",
+        "bytes": 57257,
+        "sha256": "bcb7ca2c519857dc476d3ea856f514774bfe399f2554ffb8882650c1feafbf77",
+        "side": 600,
+        "credit": "Illustration by Chris Hammond, 1899",
+        "artist": "Chris Hammond",
+        "year": 1899,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hammond-SS04.jpg"
+      }
+    },
+    {
       "slug": "Silas_Marner",
       "title": "Silas Marner",
       "author": "George Eliot",
       "year_first_published": 1861,
       "language": "en",
       "asset": "Silas_Marner.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Silas_Marner.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Silas_Marner.sayfable?download=1"
-      ],
-      "bytes": 247264,
-      "sha256": "962d5495a62c83310cbdc12a2195ee594a2457e5838b6dee77475ace0572b19c",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Silas_Marner.sayfable",
+      "mirrors": [],
+      "bytes": 457492,
+      "sha256": "d13cd6af43b29d0e7126a6c6f2f935f28ea7972a21154a7f74c37f92a0a93016",
       "counts": {
         "chapters": 22,
-        "paragraphs": 813,
-        "episodes": 91,
-        "characters": 46,
-        "speech_spans": 356
+        "characters": 57,
+        "episodes": 128,
+        "paragraphs": 819,
+        "speech_spans": 893
       },
       "rights": {
         "author_death": 1880,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1951,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1961,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 550,
@@ -955,8 +1878,12 @@
         "bytes": 429296,
         "downloaded_at": "2026-08-15T00:55:06"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "rebirth",
+        "love"
+      ],
       "summary": "A weaver driven from his town by a false accusation lives alone, hoarding gold — until the gold disappears and a golden-haired child toddles to his hearth on a winter night. A short, warm novel about loss and second chances.",
       "author_info": {
         "name": "George Eliot",
@@ -965,7 +1892,7 @@
       },
       "cover": {
         "asset": "Silas_Marner.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Silas_Marner.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Silas_Marner.jpg",
         "bytes": 87886,
         "sha256": "35173f7dedd9c215f92be255dc1f075d2e72dafdf0d02a7701bbc5c180820da7",
         "side": 600,
@@ -983,26 +1910,24 @@
       "year_first_published": 1891,
       "language": "en",
       "asset": "Tess_of_the_dUrbervilles.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Tess_of_the_dUrbervilles.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Tess_of_the_dUrbervilles.sayfable?download=1"
-      ],
-      "bytes": 583723,
-      "sha256": "8426c825da405fc2a82405627ead2e0b2dc70d958d6591375f978a6eee5a47c8",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Tess_of_the_dUrbervilles.sayfable",
+      "mirrors": [],
+      "bytes": 924642,
+      "sha256": "d9e452d584d4adb8ef5cd31e8edc7abcd54d5b19a9cf156e5ce8b57c1d729b71",
       "counts": {
         "chapters": 60,
-        "paragraphs": 3260,
-        "episodes": 366,
-        "characters": 60,
-        "speech_spans": 750
+        "characters": 123,
+        "episodes": 301,
+        "paragraphs": 3237,
+        "speech_spans": 2367
       },
       "rights": {
         "author_death": 1928,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1999,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2009,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 110,
@@ -1011,8 +1936,12 @@
         "bytes": 895508,
         "downloaded_at": "2026-08-15T03:49:07"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
       "summary": "Tess Durbeyfield, a poor carter's daughter, is sent to claim kinship with a rich family bearing her ancestors' name, and the meeting shapes the rest of her life. Hardy's tragedy of \"a pure woman\" against the morals of Victorian Wessex.",
       "author_info": {
         "name": "Thomas Hardy",
@@ -1021,7 +1950,7 @@
       },
       "cover": {
         "asset": "Tess_of_the_dUrbervilles.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Tess_of_the_dUrbervilles.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Tess_of_the_dUrbervilles.jpg",
         "bytes": 60956,
         "sha256": "100183f499f377f4051cd5924f127cedae5211365da0ba7a69b153f2f0d2e5b1",
         "side": 446,
@@ -1033,32 +1962,144 @@
       }
     },
     {
+      "slug": "The_Adventures_of_Sherlock_Holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "year_first_published": 1892,
+      "language": "en",
+      "asset": "The_Adventures_of_Sherlock_Holmes.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Adventures_of_Sherlock_Holmes.sayfable",
+      "mirrors": [],
+      "bytes": 809810,
+      "sha256": "60fe7d1fc33d40c86001b05b959a1c7bd1766bb62243c4c48124780bdbc4527a",
+      "counts": {
+        "chapters": 12,
+        "characters": 125,
+        "episodes": 213,
+        "paragraphs": 2527,
+        "speech_spans": 3736
+      },
+      "rights": {
+        "author_death": 1930,
+        "eu_public_domain_from": 2001,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2011,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 607606,
+        "gutenberg_id": 1661,
+        "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+        "url": "https://www.gutenberg.org/ebooks/1661"
+      },
+      "format_version": 3,
+      "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
+      "summary": "Twelve cases from Baker Street, among them A Scandal in Bohemia, The Red-Headed League and The Speckled Band, told by Dr Watson, who sees everything Holmes sees and observes none of it.",
+      "author_info": {
+        "name": "Arthur Conan Doyle",
+        "born": 1859,
+        "died": 1930
+      },
+      "cover": {
+        "asset": "The_Adventures_of_Sherlock_Holmes.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Adventures_of_Sherlock_Holmes.jpg",
+        "bytes": 56440,
+        "sha256": "d4921ba2b44daab7615c2d7d84a70009c030a7b451a65a944b1e550c1c0f0dad",
+        "side": 600,
+        "credit": "Illustration by Sidney Paget, 1891",
+        "artist": "Sidney Paget",
+        "year": 1891,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:A_Scandal_In_Bohemia-09.png"
+      }
+    },
+    {
+      "slug": "The_Adventures_of_Tom_Sawyer",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "year_first_published": 1876,
+      "language": "en",
+      "asset": "The_Adventures_of_Tom_Sawyer.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Adventures_of_Tom_Sawyer.sayfable",
+      "mirrors": [],
+      "bytes": 571977,
+      "sha256": "cf43c53e3ab0f91538bd490b0d975e102859268b921ddc382eda59f06639e556",
+      "counts": {
+        "chapters": 37,
+        "characters": 81,
+        "episodes": 217,
+        "paragraphs": 1865,
+        "speech_spans": 1374
+      },
+      "rights": {
+        "author_death": 1910,
+        "eu_public_domain_from": 1981,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1991,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 434357,
+        "gutenberg_id": 74,
+        "sha256": "74d77384b123a6360db9ab58463cff8b38df8525fbdc6000c81ee388e1f3cf10",
+        "url": "https://www.gutenberg.org/ebooks/74"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "growing",
+        "comedy"
+      ],
+      "summary": "Tom gets out of whitewashing a fence, falls in love, runs off to be a pirate and attends his own funeral. Then he and Huck see something in the graveyard at midnight that they must not tell.",
+      "author_info": {
+        "name": "Mark Twain",
+        "born": 1835,
+        "died": 1910
+      },
+      "cover": {
+        "asset": "The_Adventures_of_Tom_Sawyer.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Adventures_of_Tom_Sawyer.jpg",
+        "bytes": 60421,
+        "sha256": "7c2b7d8063e407b50edc4776a5acec27340406d501bed33de3c5ff783fa2e215",
+        "side": 600,
+        "credit": "Illustration by Achille Sirouy, 1884",
+        "artist": "Achille Sirouy",
+        "year": 1884,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Twain_-_Les_aventures_de_Tom_Sawyer,_trad_Hughes,_illust_Sirouy,_1884,_illust_page_055.jpg"
+      }
+    },
+    {
       "slug": "The_Age_of_Innocence",
       "title": "The Age of Innocence",
       "author": "Edith Wharton",
       "year_first_published": 1920,
       "language": "en",
       "asset": "The_Age_of_Innocence.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Age_of_Innocence.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Age_of_Innocence.sayfable?download=1"
-      ],
-      "bytes": 403330,
-      "sha256": "3112774d50f76f2c90d8bbd10f68d23080ff2ecddc91fba28b43e174a0e48602",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Age_of_Innocence.sayfable",
+      "mirrors": [],
+      "bytes": 637484,
+      "sha256": "e89eb7e8d8bd8e18a0aa2b16f82081abcea7c105c12cec963c38285124262442",
       "counts": {
         "chapters": 34,
-        "paragraphs": 2073,
-        "episodes": 163,
-        "characters": 59,
-        "speech_spans": 575
+        "characters": 100,
+        "episodes": 178,
+        "paragraphs": 2071,
+        "speech_spans": 1724
       },
       "rights": {
         "author_death": 1937,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2008,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2018,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 541,
@@ -1067,8 +2108,12 @@
         "bytes": 609882,
         "downloaded_at": "2026-08-15T04:49:56"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
       "summary": "In 1870s New York society, Newland Archer is engaged to the perfect May Welland when her unconventional cousin, Countess Ellen Olenska, returns from Europe. Duty against desire, in a world where everything is said without words. Pulitzer Prize, 1921.",
       "author_info": {
         "name": "Edith Wharton",
@@ -1077,7 +2122,7 @@
       },
       "cover": {
         "asset": "The_Age_of_Innocence.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Age_of_Innocence.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Age_of_Innocence.jpg",
         "bytes": 59985,
         "sha256": "3690747f65b796bc3b88a4aebb3ddd49ae0202a449e5004dc5af6bd352fcda6a",
         "side": 600,
@@ -1095,26 +2140,24 @@
       "year_first_published": 1899,
       "language": "en",
       "asset": "The_Awakening.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Awakening.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Awakening.sayfable?download=1"
-      ],
-      "bytes": 273890,
-      "sha256": "368e8b8d9bbe8ff4a9e4a4a99b04692b20b8b97abd92c0874e33ca4bbbf6639f",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Awakening.sayfable",
+      "mirrors": [],
+      "bytes": 467491,
+      "sha256": "85f646fa8c787588ce4c71dcc68827ac37edf2ef500b05cfe618da6ff8206bc6",
       "counts": {
-        "chapters": 46,
-        "paragraphs": 1375,
-        "episodes": 236,
-        "characters": 61,
-        "speech_spans": 330
+        "chapters": 51,
+        "characters": 119,
+        "episodes": 187,
+        "paragraphs": 1356,
+        "speech_spans": 900
       },
       "rights": {
         "author_death": 1904,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1975,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1985,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 160,
@@ -1123,8 +2166,12 @@
         "bytes": 392866,
         "downloaded_at": "2026-08-15T03:29:56"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
       "summary": "Holidaying on the Gulf coast of Louisiana, Edna Pontellier, wife and mother, begins to want a life of her own — to swim, to paint, to love on her own terms. A scandal in its day, now a classic. With selected short stories.",
       "author_info": {
         "name": "Kate Chopin",
@@ -1133,7 +2180,7 @@
       },
       "cover": {
         "asset": "The_Awakening.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Awakening.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Awakening.jpg",
         "bytes": 34520,
         "sha256": "e8f61730ddb3af85c596ecd8c024c71a2694f07456d70692595e5ef577409233",
         "side": 600,
@@ -1145,32 +2192,87 @@
       }
     },
     {
+      "slug": "The_Blue_Castle",
+      "title": "The Blue Castle",
+      "author": "L. M. Montgomery",
+      "year_first_published": 1926,
+      "language": "en",
+      "asset": "The_Blue_Castle.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Blue_Castle.sayfable",
+      "mirrors": [],
+      "bytes": 623616,
+      "sha256": "5e0144eb84d1b11b9172936ecbdef830c50252d2ea40db0564f678231401394e",
+      "counts": {
+        "chapters": 45,
+        "characters": 65,
+        "episodes": 190,
+        "paragraphs": 1523,
+        "speech_spans": 1415
+      },
+      "rights": {
+        "author_death": 1942,
+        "eu_public_domain_from": 2013,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2023,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 428204,
+        "gutenberg_id": 67979,
+        "sha256": "b418e6dae92794a0a79cb160f29d88c5e7169d342f9128f005d91905e9023636",
+        "url": "https://www.gutenberg.org/ebooks/67979"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "rebirth",
+        "love"
+      ],
+      "summary": "At twenty-nine Valancy Stirling has never done anything she wanted. A letter from a doctor gives her a year to live, and she starts saying what she thinks, and then doing what she likes.",
+      "author_info": {
+        "name": "L. M. Montgomery",
+        "born": 1874,
+        "died": 1942
+      },
+      "cover": {
+        "asset": "The_Blue_Castle.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Blue_Castle.jpg",
+        "bytes": 69199,
+        "sha256": "f5f129ee06b43b9a5feffe20631df0502eef15ce336640f100bfea0567ed9b2e",
+        "side": 600,
+        "credit": "Painting by Tom Thomson, 1915",
+        "artist": "Tom Thomson",
+        "year": 1915,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Thomson,_Artist%27s_Camp,_Canoe_Lake,_Algonquin_Park.jpg"
+      }
+    },
+    {
       "slug": "The_Great_Gatsby",
       "title": "The Great Gatsby",
       "author": "F. Scott Fitzgerald",
       "year_first_published": 1925,
       "language": "en",
       "asset": "The_Great_Gatsby.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Great_Gatsby.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Great_Gatsby.sayfable?download=1"
-      ],
-      "bytes": 195370,
-      "sha256": "b5ef015cafe5da72d71735b86875a33f89d34b7d38618da16dce169bd1629d01",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Great_Gatsby.sayfable",
+      "mirrors": [],
+      "bytes": 356859,
+      "sha256": "1843541ca8c877d733ca7d3ae2d1c328e1f1600fe5909e2cbfff500b2e404246",
       "counts": {
-        "chapters": 10,
+        "chapters": 9,
+        "characters": 84,
+        "episodes": 111,
         "paragraphs": 1635,
-        "episodes": 91,
-        "characters": 56,
-        "speech_spans": 444
+        "speech_spans": 1410
       },
       "rights": {
         "author_death": 1940,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2011,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2021,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 64317,
@@ -1179,8 +2281,12 @@
         "bytes": 306553,
         "downloaded_at": "2026-08-14T16:21:48"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "tragedy"
+      ],
       "summary": "Summer 1922 on Long Island: Nick Carraway rents a cottage beside the mansion of Jay Gatsby, whose lavish parties hide a single wish — to win back Daisy Buchanan. The Jazz Age at its brightest and emptiest.",
       "author_info": {
         "name": "F. Scott Fitzgerald",
@@ -1189,7 +2295,7 @@
       },
       "cover": {
         "asset": "The_Great_Gatsby.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Great_Gatsby.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Great_Gatsby.jpg",
         "bytes": 59398,
         "sha256": "128f6cc91d74cbc07ca4e85d4a79a3b5e4bf0e6ab17c5b3d46665eeb322f00ad",
         "side": 566,
@@ -1201,35 +2307,146 @@
       }
     },
     {
+      "slug": "The_Green_Mummy",
+      "title": "The Green Mummy",
+      "author": "Fergus Hume",
+      "year_first_published": 1908,
+      "language": "en",
+      "asset": "The_Green_Mummy.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Green_Mummy.sayfable",
+      "mirrors": [],
+      "bytes": 656335,
+      "sha256": "57337a5df09098bd08addddff4c4444cdbf9af5c00b4e305a7fcb06357d73b03",
+      "counts": {
+        "chapters": 27,
+        "characters": 39,
+        "episodes": 163,
+        "paragraphs": 2469,
+        "speech_spans": 2918
+      },
+      "rights": {
+        "author_death": 1932,
+        "eu_public_domain_from": 2003,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2013,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 533606,
+        "gutenberg_id": 2868,
+        "sha256": "dc857e3fba033291f93fe582bd102520e41a0e3774332b210de3a83b566d3ea8",
+        "url": "https://www.gutenberg.org/ebooks/2868"
+      },
+      "format_version": 3,
+      "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
+      "summary": "A professor buys a rare Peruvian mummy. When the case is opened, it holds the body of his murdered assistant, and the mummy with its two great emeralds is gone.",
+      "author_info": {
+        "name": "Fergus Hume",
+        "born": 1859,
+        "died": 1932
+      },
+      "cover": {
+        "asset": "The_Green_Mummy.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Green_Mummy.jpg",
+        "bytes": 60975,
+        "sha256": "f658b48fbed55069867730e6a527740abcce8cd0333a9fec4ffb4819cd48bf21",
+        "side": 600,
+        "credit": "Engraving from Once a Week, 1860",
+        "artist": "Henry George Hine",
+        "year": 1860,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Peruvian_Mummy,_Hunterian_Museum.png"
+      }
+    },
+    {
+      "slug": "The_King_in_Yellow",
+      "title": "The King in Yellow",
+      "author": "Robert W. Chambers",
+      "year_first_published": 1895,
+      "language": "en",
+      "asset": "The_King_in_Yellow.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_King_in_Yellow.sayfable",
+      "mirrors": [],
+      "bytes": 537554,
+      "sha256": "1d3b531bf434c2df2cc175fe243f35e44f72ec7650ee4de45c5ab86ec71b7905",
+      "counts": {
+        "chapters": 11,
+        "characters": 190,
+        "episodes": 159,
+        "paragraphs": 1916,
+        "speech_spans": 1719
+      },
+      "rights": {
+        "author_death": 1933,
+        "eu_public_domain_from": 2004,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2014,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 441224,
+        "gutenberg_id": 8492,
+        "sha256": "a1fe8503649b13bc46c6b98c49000eb8a9da59f9d3bd7aa8f94fc1b258c53096",
+        "url": "https://www.gutenberg.org/ebooks/8492"
+      },
+      "format_version": 3,
+      "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "collection"
+      ],
+      "summary": "There is a play that nobody finishes unharmed. Four uncanny stories turn around it, and others about artists in Paris follow. The book that Lovecraft and True Detective borrowed from.",
+      "author_info": {
+        "name": "Robert W. Chambers",
+        "born": 1865,
+        "died": 1933
+      },
+      "cover": {
+        "asset": "The_King_in_Yellow.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_King_in_Yellow.jpg",
+        "bytes": 62319,
+        "sha256": "67e80e369d0fda2d6e9e2b201a83106cd9022368e6b20d737fbe065ff6a659b8",
+        "side": 600,
+        "credit": "Frontispiece of the first edition, 1895",
+        "artist": null,
+        "year": 1895,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:King_in_Yellow_(US_1895)_frontispiece.jpg"
+      }
+    },
+    {
       "slug": "The_Late_Tenant",
       "title": "The Late Tenant",
       "author": "Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel",
       "year_first_published": 1906,
       "language": "en",
       "asset": "The_Late_Tenant.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Late_Tenant.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Late_Tenant.sayfable?download=1"
-      ],
-      "bytes": 263948,
-      "sha256": "f4a4abddbd6c63ad699b335ae53d5443e346889e61a8745612875a5b1d67d18e",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Late_Tenant.sayfable",
+      "mirrors": [],
+      "bytes": 483505,
+      "sha256": "4dd69073c5f378ca2d3ae0d0bd4156414284a51ba63badb0d340564735f7aec1",
       "counts": {
         "chapters": 22,
-        "paragraphs": 1674,
-        "episodes": 137,
-        "characters": 60,
-        "speech_spans": 490
+        "characters": 57,
+        "episodes": 152,
+        "paragraphs": 1672,
+        "speech_spans": 1630
       },
       "rights": {
         "author_death": [
           1928,
           1947
         ],
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2018,
+        "jurisdiction": "US+EU except Spain",
         "spain_public_domain_from": 2028,
-        "jurisdiction": "US+EU except Spain"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 35691,
@@ -1238,8 +2455,11 @@
         "bytes": 403154,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
       "summary": "Davie Harcourt, a young writer fresh from a Wyoming ranch, rents a quiet London flat and learns that its last tenant died there, a death the coroner thought was murder. A whiff of violets and a mysterious young woman draw him into the case.",
       "author_info": {
         "name": "Louis Tracy (as Gordon Holmes)",
@@ -1248,7 +2468,7 @@
       },
       "cover": {
         "asset": "The_Late_Tenant.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Late_Tenant.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Late_Tenant.jpg",
         "bytes": 57426,
         "sha256": "77c649df2aa29ad57dde3910d1f468950ea339c686736fc73d46137213d130bc",
         "side": 600,
@@ -1260,32 +2480,483 @@
       }
     },
     {
+      "slug": "The_Life_of_Olaudah_Equiano",
+      "title": "The Interesting Narrative of the Life of Olaudah Equiano",
+      "author": "Olaudah Equiano",
+      "year_first_published": 1789,
+      "language": "en",
+      "asset": "The_Life_of_Olaudah_Equiano.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Life_of_Olaudah_Equiano.sayfable",
+      "mirrors": [],
+      "bytes": 447529,
+      "sha256": "ada99d9be4cc3fdcbdaa084759bd5ba40d3ffbc75138ce7c5e4266199c46eb4a",
+      "counts": {
+        "chapters": 13,
+        "characters": 139,
+        "episodes": 146,
+        "paragraphs": 324,
+        "speech_spans": 145
+      },
+      "rights": {
+        "author_death": 1797,
+        "eu_public_domain_from": 1868,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1878,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 479263,
+        "gutenberg_id": 15399,
+        "sha256": "0bb6c55d53e1b4cd673e303bd8779bb22aad87b6e40eefa7a4d6e3aa52a1ca47",
+        "url": "https://www.gutenberg.org/ebooks/15399"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "memoir"
+      ],
+      "summary": "Taken from his home in Africa as a child, sold, shipped and sold again, Equiano went to sea, taught himself to trade and bought his own freedom. His own account, which helped to end the slave trade.",
+      "author_info": {
+        "name": "Olaudah Equiano",
+        "born": 1745,
+        "died": 1797
+      },
+      "cover": {
+        "asset": "The_Life_of_Olaudah_Equiano.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Life_of_Olaudah_Equiano.jpg",
+        "bytes": 79638,
+        "sha256": "1d7dedae90408066264e49a909ef90d03685f561a95990ab7f370f8f139a7a78",
+        "side": 600,
+        "credit": "Frontispiece of the first edition, 1789",
+        "artist": "William Denton, Daniel Orme",
+        "year": 1789,
+        "license": "CC0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Olaudah_Equiano_-_The_interesting_Narrative_of_the_Life_of_Olaudah_Equiano_(1789),_frontispiece_-_BL.jpg"
+      }
+    },
+    {
+      "slug": "The_Love_Letters_of_Mary_Wollstonecraft",
+      "title": "The Love Letters of Mary Wollstonecraft to Gilbert Imlay",
+      "author": "Mary Wollstonecraft",
+      "year_first_published": 1798,
+      "language": "en",
+      "asset": "The_Love_Letters_of_Mary_Wollstonecraft.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Love_Letters_of_Mary_Wollstonecraft.sayfable",
+      "mirrors": [],
+      "bytes": 380321,
+      "sha256": "d042f3d22fb6145a46466639c17f08f44fd9f4184a9b92502b8d35832bd75490",
+      "counts": {
+        "chapters": 77,
+        "characters": 24,
+        "episodes": 133,
+        "paragraphs": 518,
+        "speech_spans": 701
+      },
+      "rights": {
+        "author_death": 1797,
+        "eu_public_domain_from": 1868,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1878,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 212807,
+        "gutenberg_id": 34413,
+        "sha256": "a40eca21085663178f45946c5bee44f20380d1ff888c4e2cac6265c86f926274",
+        "url": "https://www.gutenberg.org/ebooks/34413"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "love",
+        "memoir"
+      ],
+      "summary": "The author of A Vindication of the Rights of Woman to the man who was leaving her: from Paris in the Revolution, from Scandinavia, from London. Proud, tender, and never written to be read by us.",
+      "author_info": {
+        "name": "Mary Wollstonecraft",
+        "born": 1759,
+        "died": 1797
+      },
+      "cover": {
+        "asset": "The_Love_Letters_of_Mary_Wollstonecraft.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Love_Letters_of_Mary_Wollstonecraft.jpg",
+        "bytes": 40417,
+        "sha256": "708116a1638719c50a3e2667bc12baa2491712d545d5cc2efefa5c8a6e29a6ea",
+        "side": 600,
+        "credit": "Portrait by John Opie, c. 1797",
+        "artist": "John Opie",
+        "year": 1797,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_(c._1797).jpg"
+      }
+    },
+    {
+      "slug": "The_Man_Who_Was_Thursday",
+      "title": "The Man Who Was Thursday",
+      "author": "G. K. Chesterton",
+      "year_first_published": 1908,
+      "language": "en",
+      "asset": "The_Man_Who_Was_Thursday.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Man_Who_Was_Thursday.sayfable",
+      "mirrors": [],
+      "bytes": 388455,
+      "sha256": "c3bbf6947d74d616e45cf87db6d033809c42808fb2a5eb0c0a0e619c5ede1dd7",
+      "counts": {
+        "chapters": 16,
+        "characters": 61,
+        "episodes": 96,
+        "paragraphs": 1254,
+        "speech_spans": 1328
+      },
+      "rights": {
+        "author_death": 1936,
+        "eu_public_domain_from": 2007,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2017,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 355410,
+        "gutenberg_id": 1695,
+        "sha256": "16fde29acf764ba5742fd5db8833f424b6b89c0f6e282d518f6c626006faf6e1",
+        "url": "https://www.gutenberg.org/ebooks/1695"
+      },
+      "format_version": 3,
+      "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
+      "summary": "A poet who is a police detective gets himself elected to the anarchists' secret council, whose seven members are named after the days of the week. He is Thursday. The man to fear is Sunday.",
+      "author_info": {
+        "name": "G. K. Chesterton",
+        "born": 1874,
+        "died": 1936
+      },
+      "cover": {
+        "asset": "The_Man_Who_Was_Thursday.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Man_Who_Was_Thursday.jpg",
+        "bytes": 35500,
+        "sha256": "2b76bfeb632caf3d2f69db9891fa8244e67d3a42903fb5b11c3d690ea32ea86e",
+        "side": 600,
+        "credit": "Title page of the first edition, 1908",
+        "artist": null,
+        "year": 1908,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Chesterton_-_The_Man_Who_Was_Thursday_-_title_illustration.png"
+      }
+    },
+    {
+      "slug": "The_Merry_Adventures_of_Robin_Hood",
+      "title": "The Merry Adventures of Robin Hood",
+      "author": "Howard Pyle",
+      "year_first_published": 1883,
+      "language": "en",
+      "asset": "The_Merry_Adventures_of_Robin_Hood.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Merry_Adventures_of_Robin_Hood.sayfable",
+      "mirrors": [],
+      "bytes": 700537,
+      "sha256": "92235e9d1d3a7ac4b594566f7fdd1a1d6677c6dba6d44ebcf540a6a96b336f4c",
+      "counts": {
+        "chapters": 23,
+        "characters": 130,
+        "episodes": 194,
+        "paragraphs": 1684,
+        "speech_spans": 2287
+      },
+      "rights": {
+        "author_death": 1911,
+        "eu_public_domain_from": 1982,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1992,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 620855,
+        "gutenberg_id": 964,
+        "sha256": "cbec6b8e95d86e85e8c954addfe35a29ae2d1755b013c36bf491d79c0dd5eda0",
+        "url": "https://www.gutenberg.org/ebooks/964"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "rebellion"
+      ],
+      "summary": "How Robin Hood became an outlaw and gathered his band: Little John on the narrow bridge, Friar Tuck in the stream, the Sheriff fooled again and again, and all of Sherwood to hide in.",
+      "author_info": {
+        "name": "Howard Pyle",
+        "born": 1853,
+        "died": 1911
+      },
+      "cover": {
+        "asset": "The_Merry_Adventures_of_Robin_Hood.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Merry_Adventures_of_Robin_Hood.jpg",
+        "bytes": 66665,
+        "sha256": "7e35401de8f48ff7106d64b31db6991cd103cf1d6a2a56a4ab57a9dfffa9fade",
+        "side": 600,
+        "credit": "Title page by Howard Pyle, 1883",
+        "artist": "Howard Pyle",
+        "year": 1883,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Merry_Adventures_of_Robin_Hood-0013.jpg"
+      }
+    },
+    {
+      "slug": "The_Monk",
+      "title": "The Monk",
+      "author": "M. G. Lewis",
+      "year_first_published": 1796,
+      "language": "en",
+      "asset": "The_Monk.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Monk.sayfable",
+      "mirrors": [],
+      "bytes": 804201,
+      "sha256": "9ee00d8d1bd942e1e54d3fd7f60bad5461fa1f53b69dd6777f985d6229776739",
+      "counts": {
+        "chapters": 13,
+        "characters": 103,
+        "episodes": 244,
+        "paragraphs": 1830,
+        "speech_spans": 1762
+      },
+      "rights": {
+        "author_death": 1818,
+        "eu_public_domain_from": 1889,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1899,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 828870,
+        "gutenberg_id": 601,
+        "sha256": "9b139e3492be456112e578f4f7c220951ea9a561a52e7b0283622e33d85d34db",
+        "url": "https://www.gutenberg.org/ebooks/601"
+      },
+      "format_version": 3,
+      "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "tragedy"
+      ],
+      "summary": "Ambrosio is the holiest preacher in Madrid and has never been tempted. Then a young novice comes to his cell with a secret. The most scandalous Gothic novel of its century.",
+      "author_info": {
+        "name": "M. G. Lewis",
+        "born": 1775,
+        "died": 1818
+      },
+      "cover": {
+        "asset": "The_Monk.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Monk.jpg",
+        "bytes": 62058,
+        "sha256": "74dc89ee463693657bf39b796cf516f40461f142783d7695fad121c6b7366955",
+        "side": 600,
+        "credit": "Frontispiece of a French edition, 1840",
+        "artist": null,
+        "year": 1840,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Le_Moine_-_Frontispice_tome_I.jpg"
+      }
+    },
+    {
+      "slug": "The_Mysteries_of_Udolpho",
+      "title": "The Mysteries of Udolpho",
+      "author": "Ann Radcliffe",
+      "year_first_published": 1794,
+      "language": "en",
+      "asset": "The_Mysteries_of_Udolpho.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Mysteries_of_Udolpho.sayfable",
+      "mirrors": [],
+      "bytes": 1478946,
+      "sha256": "79125d33bcbcec42145573d0f8eaf62e9708af64b2abd00d55ebd6cb8d2e83d1",
+      "counts": {
+        "chapters": 57,
+        "characters": 168,
+        "episodes": 461,
+        "paragraphs": 3352,
+        "speech_spans": 3366
+      },
+      "rights": {
+        "author_death": 1823,
+        "eu_public_domain_from": 1894,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1904,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1750174,
+        "gutenberg_id": 3268,
+        "sha256": "5b5d82ce7c236781eadc1c9556c2caec499c70ba5ab222a5dc22473443a70a1c",
+        "url": "https://www.gutenberg.org/ebooks/3268"
+      },
+      "format_version": 3,
+      "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "overcoming_the_monster"
+      ],
+      "summary": "Orphaned Emily St. Aubert is taken by her aunt's husband, the dark Montoni, to a castle in the Apennines, where doors lock from the outside and something hangs behind a black veil.",
+      "author_info": {
+        "name": "Ann Radcliffe",
+        "born": 1764,
+        "died": 1823
+      },
+      "cover": {
+        "asset": "The_Mysteries_of_Udolpho.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Mysteries_of_Udolpho.jpg",
+        "bytes": 89715,
+        "sha256": "4168461cec5f3e63357f6aad1b6108a9a7b82e68e69e5c6e1baa4834b08cf72a",
+        "side": 600,
+        "credit": "Newspaper illustration, 1907",
+        "artist": null,
+        "year": 1907,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Mysteries_of_Udolpho_illustration_(1907).jpg"
+      }
+    },
+    {
+      "slug": "The_Mystery_of_Edwin_Drood",
+      "title": "The Mystery of Edwin Drood",
+      "author": "Charles Dickens",
+      "year_first_published": 1870,
+      "language": "en",
+      "asset": "The_Mystery_of_Edwin_Drood.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Mystery_of_Edwin_Drood.sayfable",
+      "mirrors": [],
+      "bytes": 805758,
+      "sha256": "0794425046217cde922e55860c02d4fc837f9c15549458a265d12ec6228d362e",
+      "counts": {
+        "chapters": 23,
+        "characters": 66,
+        "episodes": 166,
+        "paragraphs": 2444,
+        "speech_spans": 2468
+      },
+      "rights": {
+        "author_death": 1870,
+        "eu_public_domain_from": 1941,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1951,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 584883,
+        "gutenberg_id": 564,
+        "sha256": "a4cf4c82590e2d803695f5ed6fc7199eb2da33d848c452945def288f64163cfa",
+        "url": "https://www.gutenberg.org/ebooks/564"
+      },
+      "format_version": 3,
+      "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
+      "summary": "Edwin Drood vanishes on a stormy Christmas Eve. His uncle, choirmaster and secret opium smoker, leads the search. Dickens died with the book half written and told nobody the answer.",
+      "author_info": {
+        "name": "Charles Dickens",
+        "born": 1812,
+        "died": 1870
+      },
+      "cover": {
+        "asset": "The_Mystery_of_Edwin_Drood.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Mystery_of_Edwin_Drood.jpg",
+        "bytes": 133461,
+        "sha256": "e7e40dfdc5af6eabd93fcf9ac68d0b9e5f4a016d4d584193fa9fa4387f9a9c29",
+        "side": 600,
+        "credit": "Illustration by Luke Fildes, 1870",
+        "artist": "Luke Fildes",
+        "year": 1870,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mystery_of_edwin_drood_0043.jpg"
+      }
+    },
+    {
+      "slug": "The_Narrative_of_Arthur_Gordon_Pym",
+      "title": "The Narrative of Arthur Gordon Pym of Nantucket",
+      "author": "Edgar Allan Poe",
+      "year_first_published": 1838,
+      "language": "en",
+      "asset": "The_Narrative_of_Arthur_Gordon_Pym.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Narrative_of_Arthur_Gordon_Pym.sayfable",
+      "mirrors": [],
+      "bytes": 439328,
+      "sha256": "eb84deb8a4c06456ad7591359c992258165f9909420af56dee8aa7c76408d774",
+      "counts": {
+        "chapters": 26,
+        "characters": 57,
+        "episodes": 155,
+        "paragraphs": 342,
+        "speech_spans": 63
+      },
+      "rights": {
+        "author_death": 1849,
+        "eu_public_domain_from": 1920,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1930,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 429545,
+        "gutenberg_id": 51060,
+        "sha256": "9a7c69515f99774465b1f3eadd3bf4439c2ea3c859cec49be26e88a164a6be3d",
+        "url": "https://www.gutenberg.org/ebooks/51060"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "voyage_and_return"
+      ],
+      "summary": "A boy hides aboard a whaler and gets more than he hoped for: mutiny, shipwreck, hunger, and a voyage ever farther south, where the sea grows warm and white. Poe's only novel.",
+      "author_info": {
+        "name": "Edgar Allan Poe",
+        "born": 1809,
+        "died": 1849
+      },
+      "cover": {
+        "asset": "The_Narrative_of_Arthur_Gordon_Pym.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Narrative_of_Arthur_Gordon_Pym.jpg",
+        "bytes": 74457,
+        "sha256": "73cc4cf622ee7ce6ea235f4f65b4d5e17026edacd543c0a18491856b4a1045e5",
+        "side": 600,
+        "credit": "Illustration by Lix and Yan’ Dargent, 1864",
+        "artist": "Frédéric Lix, Yan’ Dargent",
+        "year": 1864,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:%27Edgard_Po%C3%AB_et_ses_oeuvres%27_by_Lix_and_Dargent_6.jpg"
+      }
+    },
+    {
       "slug": "The_Picture_of_Dorian_Gray",
       "title": "The Picture of Dorian Gray",
       "author": "Oscar Wilde",
       "year_first_published": 1890,
       "language": "en",
       "asset": "The_Picture_of_Dorian_Gray.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Picture_of_Dorian_Gray.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Picture_of_Dorian_Gray.sayfable?download=1"
-      ],
-      "bytes": 276869,
-      "sha256": "fe5ffe1aae61fe6cbe22e2ce1f409dc8e7c9939364d2509382697db7741167ff",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Picture_of_Dorian_Gray.sayfable",
+      "mirrors": [],
+      "bytes": 533247,
+      "sha256": "14f609a57bf4795b6c50ca68cdb671a10a1d89c5b22d119a3c080a1f277532e7",
       "counts": {
         "chapters": 21,
-        "paragraphs": 1503,
-        "episodes": 103,
-        "characters": 91,
-        "speech_spans": 531
+        "characters": 59,
+        "episodes": 154,
+        "paragraphs": 1500,
+        "speech_spans": 1514
       },
       "rights": {
         "author_death": 1900,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1971,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1981,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 174,
@@ -1294,8 +2965,12 @@
         "bytes": 465814,
         "downloaded_at": "2026-08-15T15:18:17"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "gothic",
+        "tragedy"
+      ],
       "summary": "A beautiful young man wishes that his portrait would age instead of him, and the wish comes true. As Dorian pursues every pleasure London offers, only the hidden canvas shows what he becomes. Wilde's only novel.",
       "author_info": {
         "name": "Oscar Wilde",
@@ -1304,7 +2979,7 @@
       },
       "cover": {
         "asset": "The_Picture_of_Dorian_Gray.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Picture_of_Dorian_Gray.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Picture_of_Dorian_Gray.jpg",
         "bytes": 66735,
         "sha256": "abfcd38f4e5d7a569a1cd48c7e885390eb0bb7f64b196a6ef33026f0175dade4",
         "side": 600,
@@ -1316,32 +2991,87 @@
       }
     },
     {
+      "slug": "The_Pirate",
+      "title": "The Pirate",
+      "author": "Walter Scott",
+      "year_first_published": 1822,
+      "language": "en",
+      "asset": "The_Pirate.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Pirate.sayfable",
+      "mirrors": [],
+      "bytes": 1158529,
+      "sha256": "306d55d66ed3b7e81fddb11982f47549fd311854aeeafa74d9b4bec51f7b1153",
+      "counts": {
+        "chapters": 43,
+        "characters": 103,
+        "episodes": 277,
+        "paragraphs": 2513,
+        "speech_spans": 3106
+      },
+      "rights": {
+        "author_death": 1832,
+        "eu_public_domain_from": 1903,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1913,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1183633,
+        "gutenberg_id": 42389,
+        "sha256": "7d748731e84d6550b3ea79dcb77d8041ed6f5b982ed74bb69a807e97640e4e66",
+        "url": "https://www.gutenberg.org/ebooks/42389"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "comedy"
+      ],
+      "summary": "Shetland around 1690. Mordaunt pulls a shipwrecked captain out of the surf, against the islanders' belief that a man saved from the sea will do his rescuer harm. The captain is Cleveland, a pirate.",
+      "author_info": {
+        "name": "Walter Scott",
+        "born": 1771,
+        "died": 1832
+      },
+      "cover": {
+        "asset": "The_Pirate.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Pirate.jpg",
+        "bytes": 77677,
+        "sha256": "fa9cadc30506aa2e5fc1bc76e6208b96e3e37a23689945a9d361d476a6d5bad5",
+        "side": 600,
+        "credit": "Engraving by H. Wright Smith, 1879",
+        "artist": "H. Wright Smith",
+        "year": 1879,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Scott_Pirate_Illustration.jpg"
+      }
+    },
+    {
       "slug": "The_Red_Badge_of_Courage",
       "title": "The Red Badge of Courage",
       "author": "Stephen Crane",
       "year_first_published": 1895,
       "language": "en",
       "asset": "The_Red_Badge_of_Courage.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Red_Badge_of_Courage.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Red_Badge_of_Courage.sayfable?download=1"
-      ],
-      "bytes": 181006,
-      "sha256": "c2a3ff061ea09078b73e2a274d2edeaf8fe8b2242006d15f2fc05ae55947d86a",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Red_Badge_of_Courage.sayfable",
+      "mirrors": [],
+      "bytes": 296783,
+      "sha256": "a403857d4d5bab5e7e6837f8050744a1aeeca57012046e9b5312a32d5067747a",
       "counts": {
         "chapters": 24,
+        "characters": 70,
+        "episodes": 106,
         "paragraphs": 969,
-        "episodes": 121,
-        "characters": 36,
-        "speech_spans": 193
+        "speech_spans": 500
       },
       "rights": {
         "author_death": 1900,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1971,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1981,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 73,
@@ -1350,8 +3080,12 @@
         "bytes": 288761,
         "downloaded_at": "2026-08-15T10:57:04"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "classics",
+      "shelves": [
+        "rebirth",
+        "growing"
+      ],
       "summary": "Henry Fleming, a young Union volunteer in the American Civil War, dreams of glory — and runs from his first battle. Crane follows a soldier's fear and shame from the inside.",
       "author_info": {
         "name": "Stephen Crane",
@@ -1360,7 +3094,7 @@
       },
       "cover": {
         "asset": "The_Red_Badge_of_Courage.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Red_Badge_of_Courage.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Red_Badge_of_Courage.jpg",
         "bytes": 33122,
         "sha256": "b1e3526d93c267c09e6400d3cae5e2c33fe0677e276a2099a184894223f905b7",
         "side": 600,
@@ -1378,26 +3112,24 @@
       "year_first_published": 1850,
       "language": "en",
       "asset": "The_Scarlet_Letter.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Scarlet_Letter.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Scarlet_Letter.sayfable?download=1"
-      ],
-      "bytes": 287893,
-      "sha256": "d5713a71fcd5914937c05da2361a1d0bc6871ce6a9b3144344ca31670c6d63f8",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Scarlet_Letter.sayfable",
+      "mirrors": [],
+      "bytes": 456887,
+      "sha256": "0b7576171cf0910518e420edfccd3552cbce5554cd704cb7ed881795023ef98b",
       "counts": {
-        "chapters": 26,
-        "paragraphs": 827,
-        "episodes": 115,
-        "characters": 59,
-        "speech_spans": 301
+        "chapters": 25,
+        "characters": 57,
+        "episodes": 137,
+        "paragraphs": 754,
+        "speech_spans": 682
       },
       "rights": {
         "author_death": 1864,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1935,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1945,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 25344,
@@ -1406,8 +3138,11 @@
         "bytes": 526324,
         "downloaded_at": "2026-08-15T00:21:26"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "tragedy"
+      ],
       "summary": "In Puritan Boston, Hester Prynne must wear a scarlet A for adultery and refuses to name the father of her child. While the town judges her, two men are consumed by the secret — one by guilt, the other by revenge.",
       "author_info": {
         "name": "Nathaniel Hawthorne",
@@ -1416,7 +3151,7 @@
       },
       "cover": {
         "asset": "The_Scarlet_Letter.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Scarlet_Letter.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Scarlet_Letter.jpg",
         "bytes": 56922,
         "sha256": "7225f574201e02f5648eabc4413258ff22e95ca22b624eb4eac3c8ef7aa9bfcc",
         "side": 600,
@@ -1428,32 +3163,144 @@
       }
     },
     {
+      "slug": "The_Secret_Garden",
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "year_first_published": 1911,
+      "language": "en",
+      "asset": "The_Secret_Garden.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Secret_Garden.sayfable",
+      "mirrors": [],
+      "bytes": 610831,
+      "sha256": "47e557e09e26e949157c3d67b6d9463ec0aa170080b67ae7561106eb5002bdcd",
+      "counts": {
+        "chapters": 27,
+        "characters": 49,
+        "episodes": 174,
+        "paragraphs": 2132,
+        "speech_spans": 2220
+      },
+      "rights": {
+        "author_death": 1924,
+        "eu_public_domain_from": 1995,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2005,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 475315,
+        "gutenberg_id": 113,
+        "sha256": "6b0bb5fbd0c4e873d2d22028da9d753cf3977d5f70ac58221556b28060badbf5",
+        "url": "https://www.gutenberg.org/ebooks/113"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "rebirth",
+        "growing"
+      ],
+      "summary": "Mary Lennox, sour and unloved, is sent to a house of a hundred closed rooms on the Yorkshire moor. She finds a key, a garden locked for ten years, and a boy crying in the night.",
+      "author_info": {
+        "name": "Frances Hodgson Burnett",
+        "born": 1849,
+        "died": 1924
+      },
+      "cover": {
+        "asset": "The_Secret_Garden.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Secret_Garden.jpg",
+        "bytes": 57697,
+        "sha256": "40008c2d1e87c77ce445a0a51b37377eb42db54411ad73ec7661313e86331ca4",
+        "side": 600,
+        "credit": "Frontispiece by Maria Louise Kirk, 1911",
+        "artist": "Maria Louise Kirk",
+        "year": 1911,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Houghton_AC85_B9345_911s_-_Secret_Garden,_1911_-_frontispiece.jpg"
+      }
+    },
+    {
+      "slug": "The_Shunned_House",
+      "title": "The Shunned House",
+      "author": "H. P. Lovecraft",
+      "year_first_published": 1937,
+      "language": "en",
+      "asset": "The_Shunned_House.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Shunned_House.sayfable",
+      "mirrors": [],
+      "bytes": 163673,
+      "sha256": "b758ab2d75002e25d3b0578198cab37175444e4a1ec0e87bf3531dd81d4acce4",
+      "counts": {
+        "chapters": 5,
+        "characters": 28,
+        "episodes": 33,
+        "paragraphs": 74,
+        "speech_spans": 1
+      },
+      "rights": {
+        "author_death": 1937,
+        "eu_public_domain_from": 2008,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2018,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 85033,
+        "gutenberg_id": 31469,
+        "sha256": "dc1baba6a1150390ad2e618877f6bee8f967f7c4234581a54ff87efc632289fb",
+        "url": "https://www.gutenberg.org/ebooks/31469"
+      },
+      "format_version": 3,
+      "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "overcoming_the_monster"
+      ],
+      "summary": "In Providence stands an old house where people do not die so much as fade. The narrator and his uncle, a doctor, study its history for years, and at last spend a night in the cellar.",
+      "author_info": {
+        "name": "H. P. Lovecraft",
+        "born": 1890,
+        "died": 1937
+      },
+      "cover": {
+        "asset": "The_Shunned_House.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Shunned_House.jpg",
+        "bytes": 53774,
+        "sha256": "bb1ad2e72d214976f7cecc809b3e6b62354b15a91b97991be8ae0c9bb06acd0e",
+        "side": 600,
+        "credit": "First page of the manuscript, 1924",
+        "artist": "H. P. Lovecraft",
+        "year": 1924,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Shunned_House.jpg"
+      }
+    },
+    {
       "slug": "The_Sign_of_the_Four",
       "title": "The Sign of the Four",
       "author": "Arthur Conan Doyle",
       "year_first_published": 1890,
       "language": "en",
       "asset": "The_Sign_of_the_Four.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Sign_of_the_Four.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Sign_of_the_Four.sayfable?download=1"
-      ],
-      "bytes": 158260,
-      "sha256": "9f4990d9798efe1053922a16d1fa30110c8d277c5c5fe8c8a89a42968749094d",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Sign_of_the_Four.sayfable",
+      "mirrors": [],
+      "bytes": 356534,
+      "sha256": "cc9160c73b162bc68e93767e3e628d182423c9b20a5076e69a21a59eb69304fb",
       "counts": {
-        "chapters": 13,
-        "paragraphs": 774,
-        "episodes": 66,
-        "characters": 61,
-        "speech_spans": 326
+        "chapters": 12,
+        "characters": 48,
+        "episodes": 111,
+        "paragraphs": 773,
+        "speech_spans": 1273
       },
       "rights": {
         "author_death": 1930,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2001,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 2011,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 2097,
@@ -1462,8 +3309,11 @@
         "bytes": 261152,
         "downloaded_at": "2026-08-15T00:47:14"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "mystery",
+      "shelves": [
+        "mystery"
+      ],
       "summary": "Every year Mary Morstan receives a pearl from an unknown sender; now a letter asks her to a meeting. Sherlock Holmes and Dr Watson follow a missing officer, a secret pact and a treasure from India.",
       "author_info": {
         "name": "Arthur Conan Doyle",
@@ -1472,7 +3322,7 @@
       },
       "cover": {
         "asset": "The_Sign_of_the_Four.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Sign_of_the_Four.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Sign_of_the_Four.jpg",
         "bytes": 54845,
         "sha256": "794ceddac85b05a857285294a1001112323a533dd7b42638ed46d3fb5c909666",
         "side": 600,
@@ -1490,26 +3340,24 @@
       "year_first_published": 1895,
       "language": "en",
       "asset": "The_Time_Machine.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Time_Machine.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Time_Machine.sayfable?download=1"
-      ],
-      "bytes": 115268,
-      "sha256": "09cbb10c5afb979b87faa2ec9b27043e806f025391fea975b11fff08d17b6bed",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Time_Machine.sayfable",
+      "mirrors": [],
+      "bytes": 316428,
+      "sha256": "a4c309acecf2f967c57f2d524db90815b4d21568bbdb9e51bbdaf819bd85f52c",
       "counts": {
         "chapters": 17,
+        "characters": 33,
+        "episodes": 85,
         "paragraphs": 308,
-        "episodes": 83,
-        "characters": 59,
-        "speech_spans": 85
+        "speech_spans": 1496
       },
       "rights": {
         "author_death": 1946,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2017,
+        "jurisdiction": "US+EU except Spain",
         "spain_public_domain_from": 2027,
-        "jurisdiction": "US+EU except Spain"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 35,
@@ -1518,8 +3366,12 @@
         "bytes": 204384,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "scifi",
+      "shelves": [
+        "scifi",
+        "voyage_and_return"
+      ],
       "summary": "A Victorian inventor tells his dinner guests how he travelled to the year 802,701, where the gentle Eloi live above ground and the Morlocks below — and how his machine was taken. The novel that gave us time travel.",
       "author_info": {
         "name": "H. G. Wells",
@@ -1528,7 +3380,7 @@
       },
       "cover": {
         "asset": "The_Time_Machine.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Time_Machine.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Time_Machine.jpg",
         "bytes": 58785,
         "sha256": "1c9befe178de5b283f9672c0f2bc9188c60dd2da21d7a21f4ffea201617e377e",
         "side": 600,
@@ -1546,26 +3398,24 @@
       "year_first_published": 1898,
       "language": "en",
       "asset": "The_Turn_of_the_Screw.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_Turn_of_the_Screw.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_Turn_of_the_Screw.sayfable?download=1"
-      ],
-      "bytes": 157590,
-      "sha256": "72aaaa7ca2c5a76aa8c4f7fd678f36ab836ea73334adcf48f463df086a7e5062",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Turn_of_the_Screw.sayfable",
+      "mirrors": [],
+      "bytes": 315810,
+      "sha256": "d065b1c9615097e551e57ba511b80347e637f433f63c6de8b8c5c5fcb630301b",
       "counts": {
         "chapters": 25,
-        "paragraphs": 788,
-        "episodes": 69,
-        "characters": 20,
-        "speech_spans": 80
+        "characters": 28,
+        "episodes": 95,
+        "paragraphs": 787,
+        "speech_spans": 950
       },
       "rights": {
         "author_death": 1916,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1987,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1997,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 209,
@@ -1574,8 +3424,12 @@
         "bytes": 259197,
         "downloaded_at": "2026-08-15T04:31:38"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "gothic",
+      "shelves": [
+        "gothic",
+        "tragedy"
+      ],
       "summary": "A young governess takes charge of two children at a lonely country house and begins to see figures — a man on the tower, a woman across the lake — who seem to want the children. A ghost story that never says what is real.",
       "author_info": {
         "name": "Henry James",
@@ -1584,7 +3438,7 @@
       },
       "cover": {
         "asset": "The_Turn_of_the_Screw.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_Turn_of_the_Screw.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Turn_of_the_Screw.jpg",
         "bytes": 58816,
         "sha256": "c0f4ab06fdcf869b8cda50de0e161c5e46d17bb0feaa22235366179286a729ce",
         "side": 600,
@@ -1602,26 +3456,24 @@
       "year_first_published": 1898,
       "language": "en",
       "asset": "The_War_of_the_Worlds.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/The_War_of_the_Worlds.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/The_War_of_the_Worlds.sayfable?download=1"
-      ],
-      "bytes": 207014,
-      "sha256": "b5ef209d19ef472629a8bbd99e3f92163a4386a9f4c80fc41dd6bde2f2a3110d",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_War_of_the_Worlds.sayfable",
+      "mirrors": [],
+      "bytes": 374376,
+      "sha256": "f86c14771d6030dd951a2ea1a18e65e8cb717fe324a6613f0ff984d5dd859de7",
       "counts": {
         "chapters": 28,
-        "paragraphs": 889,
-        "episodes": 208,
-        "characters": 72,
-        "speech_spans": 41
+        "characters": 103,
+        "episodes": 164,
+        "paragraphs": 885,
+        "speech_spans": 381
       },
       "rights": {
         "author_death": 1946,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 2017,
+        "jurisdiction": "US+EU except Spain",
         "spain_public_domain_from": 2027,
-        "jurisdiction": "US+EU except Spain"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 36,
@@ -1630,8 +3482,12 @@
         "bytes": 366624,
         "downloaded_at": "2026-08-15T01:28:50"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "scifi",
+      "shelves": [
+        "scifi",
+        "overcoming_the_monster"
+      ],
       "summary": "Cylinders fall from Mars onto the commons of Surrey, and the creatures inside, with heat-rays and fighting machines, march on London. One man's account of the invasion and the flight.",
       "author_info": {
         "name": "H. G. Wells",
@@ -1640,7 +3496,7 @@
       },
       "cover": {
         "asset": "The_War_of_the_Worlds.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/The_War_of_the_Worlds.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_War_of_the_Worlds.jpg",
         "bytes": 63540,
         "sha256": "5acf53258aa909721c9fdad2c46e0c951c73ddbe4ff5d0f98de19a57a8a6138d",
         "side": 600,
@@ -1652,32 +3508,202 @@
       }
     },
     {
+      "slug": "The_Wind_in_the_Willows",
+      "title": "The Wind in the Willows",
+      "author": "Kenneth Grahame",
+      "year_first_published": 1908,
+      "language": "en",
+      "asset": "The_Wind_in_the_Willows.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Wind_in_the_Willows.sayfable",
+      "mirrors": [],
+      "bytes": 477217,
+      "sha256": "168d720e7a906b5bd4fbfd84ed2562b5c0133f4b5019eb6bc0b2ae6e6b0fad1f",
+      "counts": {
+        "chapters": 12,
+        "characters": 73,
+        "episodes": 123,
+        "paragraphs": 917,
+        "speech_spans": 1051
+      },
+      "rights": {
+        "author_death": 1932,
+        "eu_public_domain_from": 2003,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2013,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 358358,
+        "gutenberg_id": 289,
+        "sha256": "98f6b6cda20087857cefe9121b71d6166c1b92423bb7645fdba3c45ff0c141e8",
+        "url": "https://www.gutenberg.org/ebooks/289"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "fairy",
+        "comedy"
+      ],
+      "summary": "Mole leaves his spring cleaning, meets the Water Rat and discovers the river. Badger wants to be left alone, and Mr Toad has just seen his first motor car.",
+      "author_info": {
+        "name": "Kenneth Grahame",
+        "born": 1859,
+        "died": 1932
+      },
+      "cover": {
+        "asset": "The_Wind_in_the_Willows.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Wind_in_the_Willows.jpg",
+        "bytes": 74808,
+        "sha256": "3873bbb00c807c1ddd2bf4d7840be39c170b39859197d88fe1a341b1bae74704",
+        "side": 600,
+        "credit": "Cover of the first edition, 1908",
+        "artist": "W. Graham Robertson",
+        "year": 1908,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:The_Wind_in_the_Willows_cover.jpg"
+      }
+    },
+    {
+      "slug": "The_Wonderful_Wizard_of_Oz",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "year_first_published": 1900,
+      "language": "en",
+      "asset": "The_Wonderful_Wizard_of_Oz.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Wonderful_Wizard_of_Oz.sayfable",
+      "mirrors": [],
+      "bytes": 453139,
+      "sha256": "63ae42620fbb67a1de8bf4ff6854229fe3fbe84e8f7fd1c74c3f828aec734066",
+      "counts": {
+        "chapters": 25,
+        "characters": 67,
+        "episodes": 164,
+        "paragraphs": 1108,
+        "speech_spans": 1119
+      },
+      "rights": {
+        "author_death": 1919,
+        "eu_public_domain_from": 1990,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2000,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 237232,
+        "gutenberg_id": 55,
+        "sha256": "969bffab7740d4d8a0bac332d78bd0152ad4a40a2efc52f06c74a9bb6120be75",
+        "url": "https://www.gutenberg.org/ebooks/55"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "fairy",
+        "voyage_and_return"
+      ],
+      "summary": "A cyclone carries Dorothy and her dog from grey Kansas to the land of Oz. The way home leads down a road of yellow brick, with a Scarecrow, a Tin Woodman and a Lion who each lack something.",
+      "author_info": {
+        "name": "L. Frank Baum",
+        "born": 1856,
+        "died": 1919
+      },
+      "cover": {
+        "asset": "The_Wonderful_Wizard_of_Oz.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/The_Wonderful_Wizard_of_Oz.jpg",
+        "bytes": 85724,
+        "sha256": "9c738a19ff728a207dc7223346d911345e5b92ddf36492c2056a7e9487deedd4",
+        "side": 600,
+        "credit": "Illustration by W. W. Denslow, 1900",
+        "artist": "W. W. Denslow",
+        "year": 1900,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cowardly_lion2.jpg"
+      }
+    },
+    {
+      "slug": "Thuvia_Maid_of_Mars",
+      "title": "Thuvia, Maid of Mars",
+      "author": "Edgar Rice Burroughs",
+      "year_first_published": 1920,
+      "language": "en",
+      "asset": "Thuvia_Maid_of_Mars.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Thuvia_Maid_of_Mars.sayfable",
+      "mirrors": [],
+      "bytes": 322690,
+      "sha256": "7dce7e0103be033236d59c59d87dbb9ee489ad7271eab0527bf37ab4c6de9f7f",
+      "counts": {
+        "chapters": 14,
+        "characters": 51,
+        "episodes": 103,
+        "paragraphs": 1296,
+        "speech_spans": 678
+      },
+      "rights": {
+        "author_death": 1950,
+        "eu_public_domain_from": 2021,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2031,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 295385,
+        "gutenberg_id": 72,
+        "sha256": "5ad6732dba9d385518aaccabd775fce28e28e9d90b6046b9cd2d011e96684ae0",
+        "url": "https://www.gutenberg.org/ebooks/72"
+      },
+      "format_version": 3,
+      "genre": "scifi",
+      "shelves": [
+        "adventure",
+        "scifi",
+        "quest"
+      ],
+      "summary": "Thuvia, princess of Ptarth, is carried off, and Carthoris, son of John Carter, is blamed. He follows her across the dead seas of Mars, among bowmen who exist only in the mind.",
+      "author_info": {
+        "name": "Edgar Rice Burroughs",
+        "born": 1875,
+        "died": 1950
+      },
+      "cover": {
+        "asset": "Thuvia_Maid_of_Mars.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Thuvia_Maid_of_Mars.jpg",
+        "bytes": 53650,
+        "sha256": "f275a64ea0b2963f2c1c86e379be191fd3c5ccf749f62017ce719d7a3023495a",
+        "side": 600,
+        "credit": "Drawing by Étienne Léopold Trouvelot, 1877",
+        "artist": "Étienne Léopold Trouvelot",
+        "year": 1877,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_planet_Mars_-_1877.jpg"
+      }
+    },
+    {
       "slug": "Treasure_Island",
       "title": "Treasure Island",
       "author": "Robert Louis Stevenson",
       "year_first_published": 1883,
       "language": "en",
       "asset": "Treasure_Island.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Treasure_Island.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Treasure_Island.sayfable?download=1"
-      ],
-      "bytes": 277773,
-      "sha256": "7c8c837cd4eb635358863835609462a7b9748485a148478a87def9dbcbf56c5f",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Treasure_Island.sayfable",
+      "mirrors": [],
+      "bytes": 483627,
+      "sha256": "242524db89e16f843054a5f55e013fd3c1a41d8d8033cba43c65bb24f8aa675b",
       "counts": {
         "chapters": 35,
-        "paragraphs": 1388,
-        "episodes": 207,
-        "characters": 60,
-        "speech_spans": 549
+        "characters": 69,
+        "episodes": 188,
+        "paragraphs": 1380,
+        "speech_spans": 1203
       },
       "rights": {
         "author_death": 1894,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1965,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1975,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 120,
@@ -1686,8 +3712,12 @@
         "bytes": 399861,
         "downloaded_at": "2026-08-14T02:47:02"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "adventure",
+      "shelves": [
+        "adventure",
+        "quest"
+      ],
       "summary": "Young Jim Hawkins finds a pirate's map in an old sea chest and sails for buried treasure, with a crew that includes the charming one-legged cook Long John Silver. The adventure behind every pirate story since.",
       "author_info": {
         "name": "Robert Louis Stevenson",
@@ -1696,7 +3726,7 @@
       },
       "cover": {
         "asset": "Treasure_Island.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Treasure_Island.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Treasure_Island.jpg",
         "bytes": 57369,
         "sha256": "d5f91665a8a7212d4c58a97396a1c41955cb65d15f5335c5b34359b7d0491bd0",
         "side": 600,
@@ -1714,26 +3744,24 @@
       "year_first_published": 1847,
       "language": "en",
       "asset": "Wuthering_Heights.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v2/Wuthering_Heights.sayfable",
-      "mirrors": [
-        "https://zenodo.org/records/22160196/files/Wuthering_Heights.sayfable?download=1"
-      ],
-      "bytes": 452169,
-      "sha256": "a81215692ac58bb472b53f6d07dc78cce68637adfb0c268c93f26529348fde8d",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Wuthering_Heights.sayfable",
+      "mirrors": [],
+      "bytes": 784922,
+      "sha256": "e8675f676a12e4f05c7067088574d4042274e58c470e654c31e66c433f67d101",
       "counts": {
         "chapters": 34,
-        "paragraphs": 1942,
-        "episodes": 199,
         "characters": 41,
-        "speech_spans": 881
+        "episodes": 248,
+        "paragraphs": 1947,
+        "speech_spans": 2563
       },
       "rights": {
         "author_death": 1848,
-        "translator_death": null,
-        "us_public_domain": true,
         "eu_public_domain_from": 1919,
+        "jurisdiction": "US+EU+UK",
         "spain_public_domain_from": 1929,
-        "jurisdiction": "US+EU+UK"
+        "translator_death": null,
+        "us_public_domain": true
       },
       "source": {
         "gutenberg_id": 768,
@@ -1742,8 +3770,13 @@
         "bytes": 693819,
         "downloaded_at": "2026-08-14T16:21:51"
       },
-      "format_version": 1,
+      "format_version": 3,
       "genre": "love",
+      "shelves": [
+        "love",
+        "gothic",
+        "tragedy"
+      ],
       "summary": "On the Yorkshire moors the foundling Heathcliff and Catherine Earnshaw grow up inseparable, until one choice tears them apart and his love turns into revenge on two families. Told through a housekeeper's memories to a curious tenant.",
       "author_info": {
         "name": "Emily Brontë",
@@ -1752,7 +3785,7 @@
       },
       "cover": {
         "asset": "Wuthering_Heights.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v3/Wuthering_Heights.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v4/Wuthering_Heights.jpg",
         "bytes": 59336,
         "sha256": "17da3664076ef17e262f6d4d0fdc06df8dce16041cd7a42ed8e143476b180904",
         "side": 600,
@@ -1788,6 +3821,76 @@
     {
       "id": "mystery",
       "title": "Mystery"
+    }
+  ],
+  "shelves": [
+    {
+      "id": "rebirth",
+      "title": "Second Chances"
+    },
+    {
+      "id": "love",
+      "title": "Love & Family"
+    },
+    {
+      "id": "adventure",
+      "title": "Adventure"
+    },
+    {
+      "id": "scifi",
+      "title": "Science Fiction"
+    },
+    {
+      "id": "gothic",
+      "title": "Gothic & Horror"
+    },
+    {
+      "id": "mystery",
+      "title": "Mystery"
+    },
+    {
+      "id": "fairy",
+      "title": "Fairy Tales & Wonder"
+    },
+    {
+      "id": "growing",
+      "title": "Growing Up"
+    },
+    {
+      "id": "voyage_and_return",
+      "title": "There and Back"
+    },
+    {
+      "id": "comedy",
+      "title": "Comedy"
+    },
+    {
+      "id": "quest",
+      "title": "Quest"
+    },
+    {
+      "id": "overcoming_the_monster",
+      "title": "Overcoming the Monster"
+    },
+    {
+      "id": "memoir",
+      "title": "True Lives"
+    },
+    {
+      "id": "tragedy",
+      "title": "Tragedy"
+    },
+    {
+      "id": "rags_to_riches",
+      "title": "Rags to Riches"
+    },
+    {
+      "id": "rebellion",
+      "title": "Rebellion"
+    },
+    {
+      "id": "collection",
+      "title": "Tales & Stories"
     }
   ]
 }

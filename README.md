@@ -1,16 +1,28 @@
 # sayfable-books
 
-**31 public-domain novels with machine-made structural markup** — scenes, speakers, cast,
-narrators — in the open `.sayfable` format.
+**65 public-domain books, marked up for reading aloud** in the
+[SayFable](https://testflight.apple.com/join/XGvKd4Xs) app for iPhone: scenes, speakers, cast, narrators, places
+and moods. *A Christmas Carol* comes in English and in 30 translations.
+
+```
+Books  65   ·   107,324 paragraphs   ·   12,748 scenes   ·   6,011 characters
+             107,947 speech spans   ·   45.4 MB for the whole set
+```
+
+**Two lines of releases, and they are not the same thing:**
+
+| | `books-v4` (current) | `books-v1` – `books-v3` |
+|---|---|---|
+| books | 65 | 31 |
+| format | `.sayfable` v2: `manifest.json` and the cover are open, text and markup are **sealed for the app** | `.sayfable` v1: open, described below |
+| for | readers of the SayFable app | anyone: research, other readers, reuse under CC BY 4.0 |
+
+The open packages stay where they were, in the `books-v2` release and on Zenodo. Nothing was withdrawn.
 
 Speaker attribution measured against human annotation
 ([PDNC](https://github.com/Priya22/project-dialogism-novel-corpus), LREC 2022):
-**96.2% agreement on 7,013 quotations** across seven books. See [Benchmark](https://github.com/kubataba/sayfable-books#benchmark).
-
-```
-Books  31   ·   52,850 paragraphs   ·   5,698 scenes   ·   1,757 characters
-             14,513 speech spans    ·   10.6 MB for the whole corpus
-```
+**98.1% agreement on the 6,746 quotations found** in seven books (`books-v2`: 96.2% on 7,013).
+See [Benchmark](https://github.com/kubataba/sayfable-books#benchmark).
 
 Books are **release assets**, not repository files. Start from the catalogue — it lists every
 book with its size, `sha256` and two download addresses:
@@ -62,6 +74,9 @@ hit the output ceiling. That is what lets you judge the markup instead of trusti
 ---
 
 ## Format specification (`.sayfable` v1)
+
+This describes the open packages of `books-v1` – `books-v3`. A v2 package keeps `manifest.json` with the same fields
+and `format_version: 2`; its other files are sealed.
 
 A ZIP container:
 
@@ -164,44 +179,79 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 
 | Book | Author | Year | PG | Ch | Paragraphs | Scenes | Cast | Speech | Size | Jurisdiction |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Jane Eyre | Charlotte Bronte | 1847 | 1260 | 46 | 4076 | 309 | 61 | 726 | 0.68 MB | US+EU+UK |
-| Crime and Punishment | Fyodor Dostoevsky (trans. Constance Garnett) | 1866 | 2554 | 48 | 3924 | 256 | 55 | 1098 | 0.69 MB | US+EU, Spain from 2027 |
-| Great Expectations | Charles Dickens | 1861 | 1400 | 59 | 3834 | 370 | 53 | 1199 | 0.68 MB | US+EU+UK |
-| Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 339 | 58 | 1998 | 0.66 MB | US+EU+UK |
-| Tess of the d'Urbervilles | Thomas Hardy | 1891 | 110 | 60 | 3260 | 366 | 55 | 750 | 0.58 MB | US+EU+UK |
-| Moby Dick; Or, The Whale | Herman Melville | 1851 | 2701 | 137 | 2523 | 445 | 61 | 342 | 0.79 MB | US+EU+UK |
-| Emma | Jane Austen | 1815 | 158 | 55 | 2320 | 237 | 54 | 450 | 0.54 MB | US+EU+UK |
-| Pride and Prejudice | Jane Austen | 1813 | 1342 | 61 | 2222 | 365 | 61 | 384 | 0.47 MB | US+EU+UK |
-| Adventures of Huckleberry Finn | Mark Twain | 1884 | 76 | 44 | 2186 | 248 | 59 | 189 | 0.37 MB | US+EU+UK |
-| Dracula | Bram Stoker | 1897 | 345 | 27 | 2093 | 269 | 58 | 254 | 0.46 MB | US+EU+UK |
-| A Portrait of the Artist as a Young Man | James Joyce | 1916 | 4217 | 12 | 2085 | 115 | 54 | 686 | 0.28 MB | US+EU+UK |
-| The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2073 | 163 | 56 | 575 | 0.40 MB | US+EU+UK |
-| Wuthering Heights | Emily Bronte | 1847 | 768 | 34 | 1942 | 199 | 41 | 881 | 0.45 MB | US+EU+UK |
-| The Late Tenant | Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel | 1906 | 35691 | 22 | 1674 | 137 | 60 | 490 | 0.26 MB | US+EU, Spain from 2028 |
-| The Great Gatsby | F. Scott Fitzgerald | 1925 | 64317 | 10 | 1635 | 91 | 51 | 444 | 0.20 MB | US+EU+UK |
-| The Picture of Dorian Gray | Oscar Wilde | 1890 | 174 | 21 | 1503 | 103 | 91 | 531 | 0.28 MB | US+EU+UK |
-| Treasure Island | Robert Louis Stevenson | 1883 | 120 | 35 | 1388 | 207 | 60 | 549 | 0.28 MB | US+EU+UK |
-| The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 46 | 1375 | 236 | 61 | 330 | 0.27 MB | US+EU+UK |
-| The Red Badge of Courage | Stephen Crane | 1895 | 73 | 24 | 969 | 121 | 36 | 193 | 0.18 MB | US+EU+UK |
-| The War of the Worlds | H. G. Wells | 1898 | 36 | 28 | 889 | 208 | 61 | 41 | 0.21 MB | US+EU, Spain from 2027 |
-| The Scarlet Letter | Nathaniel Hawthorne | 1850 | 25344 | 26 | 827 | 115 | 59 | 301 | 0.29 MB | US+EU+UK |
-| Silas Marner | George Eliot | 1861 | 550 | 22 | 813 | 91 | 46 | 356 | 0.25 MB | US+EU+UK |
-| The Turn of the Screw | Henry James | 1898 | 209 | 25 | 788 | 69 | 20 | 80 | 0.16 MB | US+EU+UK |
-| Mrs. Dalloway | Virginia Woolf | 1925 | 71865 | 9 | 780 | 78 | 61 | 266 | 0.21 MB | US+EU+UK |
-| The Sign of the Four | Arthur Conan Doyle | 1890 | 2097 | 13 | 774 | 66 | 61 | 326 | 0.16 MB | US+EU+UK |
-| Frankenstein | Mary Shelley | 1818 | 84 | 28 | 764 | 175 | 60 | 87 | 0.25 MB | US+EU+UK |
-| Ethan Frome | Edith Wharton | 1911 | 4517 | 10 | 739 | 66 | 39 | 261 | 0.13 MB | US+EU+UK |
-| A Christmas Carol | Charles Dickens | 1843 | 46 | 9 | 715 | 54 | 30 | 294 | 0.12 MB | US+EU+UK |
-| The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson | 1886 | 43 | 10 | 339 | 71 | 25 | 186 | 0.10 MB | US+EU+UK |
-| The Time Machine | H. G. Wells | 1895 | 35 | 17 | 308 | 83 | 59 | 85 | 0.12 MB | US+EU, Spain from 2027 |
-| Heart of Darkness | Joseph Conrad | 1899 | 219 | 6 | 198 | 46 | 61 | 161 | 0.12 MB | US+EU+UK |
+| Adventures of Huckleberry Finn | Mark Twain | 1884 | 76 | 43 | 2183 | 262 | 126 | 1618 | 0.70 MB | US+EU+UK |
+| The Adventures of Sherlock Holmes | Arthur Conan Doyle | 1892 | 1661 | 12 | 2527 | 213 | 125 | 3736 | 0.81 MB | US+EU+UK |
+| The Adventures of Tom Sawyer | Mark Twain | 1876 | 74 | 37 | 1865 | 217 | 81 | 1374 | 0.57 MB | US+EU+UK |
+| The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2071 | 178 | 100 | 1724 | 0.64 MB | US+EU+UK |
+| Alice's Adventures in Wonderland | Lewis Carroll | 1865 | 11 | 12 | 789 | 77 | 57 | 1114 | 0.30 MB | US+EU+UK |
+| The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 51 | 1356 | 187 | 119 | 900 | 0.47 MB | US+EU+UK |
+| The Blue Castle | L. M. Montgomery | 1926 | 67979 | 45 | 1523 | 190 | 65 | 1415 | 0.62 MB | US+EU+UK |
+| Carmen | Prosper Mérimée | 1845 | 2465 | 4 | 391 | 58 | 54 | 785 | 0.22 MB | US+EU+UK |
+| A Christmas Carol | Charles Dickens | 1843 | 46 | 6 | 711 | 48 | 68 | 660 | 4.36 MB | US+EU+UK |
+| Crime and Punishment | Fyodor Dostoevsky (trans. Constance Garnett) | 1866 | 2554 | 42 | 3915 | 229 | 145 | 4016 | 1.18 MB | US+EU+UK, Spain from 2027 |
+| Dracula | Bram Stoker | 1897 | 345 | 27 | 2093 | 282 | 101 | 1863 | 0.82 MB | US+EU+UK |
+| Emily Brontë | A. Mary F. Robinson | 1883 | 25789 | 20 | 643 | 186 | 79 | 600 | 0.43 MB | US+EU+UK |
+| Emma | Jane Austen | 1815 | 158 | 55 | 2318 | 262 | 52 | 2265 | 0.96 MB | US+EU+UK |
+| Ethan Frome | Edith Wharton | 1911 | 4517 | 10 | 737 | 71 | 29 | 555 | 0.24 MB | US+EU+UK |
+| Flatland: A Romance of Many Dimensions | Edwin A. Abbott | 1884 | 201 | 23 | 422 | 115 | 40 | 428 | 0.31 MB | US+EU+UK |
+| Frankenstein | Mary Shelley | 1818 | 84 | 28 | 764 | 190 | 84 | 1061 | 0.57 MB | US+EU+UK |
+| Great Expectations | Charles Dickens | 1861 | 1400 | 59 | 3834 | 326 | 127 | 3964 | 1.07 MB | US+EU+UK |
+| The Great Gatsby | F. Scott Fitzgerald | 1925 | 64317 | 9 | 1635 | 111 | 84 | 1410 | 0.36 MB | US+EU+UK |
+| The Green Mummy | Fergus Hume | 1908 | 2868 | 27 | 2469 | 163 | 39 | 2918 | 0.66 MB | US+EU+UK |
+| Gulliver’s Travels | Jonathan Swift | 1726 | 829 | 41 | 642 | 252 | 145 | 439 | 0.69 MB | US+EU+UK |
+| Heart of Darkness | Joseph Conrad | 1899 | 219 | 3 | 201 | 63 | 50 | 1395 | 0.29 MB | US+EU+UK |
+| A Honeymoon in Space | George Griffith | 1901 | 19476 | 22 | 1128 | 147 | 58 | 1004 | 0.41 MB | US+EU+UK |
+| The Interesting Narrative of the Life of Olaudah Equiano | Olaudah Equiano | 1789 | 15399 | 13 | 324 | 146 | 139 | 145 | 0.45 MB | US+EU+UK |
+| Jane Eyre | Charlotte Bronte | 1847 | 1260 | 39 | 4074 | 317 | 114 | 3824 | 1.16 MB | US+EU+UK |
+| King Arthur and the Knights of the Round Table | Thomas Malory, Rupert S. Holland | 1919 | 36462 | 15 | 1685 | 359 | 358 | 2050 | 0.71 MB | US+EU+UK, Spain from 2033 |
+| The King in Yellow | Robert W. Chambers | 1895 | 8492 | 11 | 1916 | 159 | 190 | 1719 | 0.54 MB | US+EU+UK |
+| The Late Tenant | Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel | 1906 | 35691 | 22 | 1672 | 152 | 57 | 1630 | 0.48 MB | US+EU+UK, Spain from 2028 |
+| The Life and Adventures of Robinson Crusoe | Daniel Defoe | 1719 | 521 | 20 | 730 | 203 | 71 | 315 | 0.58 MB | US+EU+UK |
+| Life on the Mississippi | Mark Twain | 1883 | 245 | 65 | 1907 | 356 | 269 | 1258 | 0.92 MB | US+EU+UK |
+| Little Women | Louisa May Alcott | 1868 | 37106 | 48 | 3925 | 353 | 170 | 3704 | 1.27 MB | US+EU+UK |
+| Lorna Doone: A Romance of Exmoor | R. D. Blackmore | 1869 | 17460 | 77 | 3317 | 463 | 187 | 2809 | 1.45 MB | US+EU+UK |
+| The Love Letters of Mary Wollstonecraft to Gilbert Imlay | Mary Wollstonecraft | 1798 | 34413 | 77 | 518 | 133 | 24 | 701 | 0.38 MB | US+EU+UK |
+| The Man Who Was Thursday | G. K. Chesterton | 1908 | 1695 | 16 | 1254 | 96 | 61 | 1328 | 0.39 MB | US+EU+UK |
+| The Merry Adventures of Robin Hood | Howard Pyle | 1883 | 964 | 23 | 1684 | 194 | 130 | 2287 | 0.70 MB | US+EU+UK |
+| Middlemarch | George Eliot | 1871 | 145 | 88 | 4676 | 464 | 167 | 4732 | 1.75 MB | US+EU+UK |
+| Moby Dick; Or, The Whale | Herman Melville | 1851 | 2701 | 137 | 2521 | 474 | 179 | 2211 | 1.29 MB | US+EU+UK |
+| The Monk | M. G. Lewis | 1796 | 601 | 13 | 1830 | 244 | 103 | 1762 | 0.80 MB | US+EU+UK |
+| Moods | Louisa May Alcott | 1864 | 28203 | 21 | 1575 | 145 | 58 | 1123 | 0.62 MB | US+EU+UK |
+| Mrs. Dalloway | Virginia Woolf | 1925 | 71865 | 6 | 758 | 110 | 100 | 431 | 0.27 MB | US+EU+UK |
+| The Mysteries of Udolpho | Ann Radcliffe | 1794 | 3268 | 57 | 3352 | 461 | 168 | 3366 | 1.48 MB | US+EU+UK |
+| The Mystery of Edwin Drood | Charles Dickens | 1870 | 564 | 23 | 2444 | 166 | 66 | 2468 | 0.81 MB | US+EU+UK |
+| The Narrative of Arthur Gordon Pym of Nantucket | Edgar Allan Poe | 1838 | 51060 | 26 | 342 | 155 | 57 | 63 | 0.44 MB | US+EU+UK |
+| Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 292 | 157 | 4247 | 1.02 MB | US+EU+UK |
+| The Picture of Dorian Gray | Oscar Wilde | 1890 | 174 | 21 | 1500 | 154 | 59 | 1514 | 0.53 MB | US+EU+UK |
+| The Pirate | Walter Scott | 1822 | 42389 | 43 | 2513 | 277 | 103 | 3106 | 1.16 MB | US+EU+UK |
+| A Portrait of the Artist as a Young Man | James Joyce | 1916 | 4217 | 5 | 2085 | 170 | 131 | 2454 | 0.47 MB | US+EU+UK |
+| Pride and Prejudice | Jane Austen | 1813 | 1342 | 61 | 2053 | 300 | 50 | 2045 | 0.86 MB | US+EU+UK |
+| The Red Badge of Courage | Stephen Crane | 1895 | 73 | 24 | 969 | 106 | 70 | 500 | 0.30 MB | US+EU+UK |
+| Romeo and Juliet | William Shakespeare | 1597 | 1513 | 26 | 1084 | 98 | 42 | 2021 | 0.37 MB | US+EU+UK |
+| The Scarlet Letter | Nathaniel Hawthorne | 1850 | 25344 | 25 | 754 | 137 | 57 | 682 | 0.46 MB | US+EU+UK |
+| The Secret Garden | Frances Hodgson Burnett | 1911 | 113 | 27 | 2132 | 174 | 49 | 2220 | 0.61 MB | US+EU+UK |
+| Sense and Sensibility | Jane Austen | 1811 | 161 | 50 | 1809 | 250 | 47 | 1571 | 0.81 MB | US+EU+UK |
+| The Shunned House | H. P. Lovecraft | 1937 | 31469 | 5 | 74 | 33 | 28 | 1 | 0.16 MB | US+EU+UK |
+| The Sign of the Four | Arthur Conan Doyle | 1890 | 2097 | 12 | 773 | 111 | 48 | 1273 | 0.36 MB | US+EU+UK |
+| Silas Marner | George Eliot | 1861 | 550 | 22 | 819 | 128 | 57 | 893 | 0.46 MB | US+EU+UK |
+| The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson | 1886 | 43 | 10 | 339 | 70 | 29 | 442 | 0.21 MB | US+EU+UK |
+| Tess of the d'Urbervilles | Thomas Hardy | 1891 | 110 | 60 | 3237 | 301 | 123 | 2367 | 0.92 MB | US+EU+UK |
+| Thuvia, Maid of Mars | Edgar Rice Burroughs | 1920 | 72 | 14 | 1296 | 103 | 51 | 678 | 0.32 MB | US+EU+UK, Spain from 2031 |
+| The Time Machine | H. G. Wells | 1895 | 35 | 17 | 308 | 85 | 33 | 1496 | 0.32 MB | US+EU+UK, Spain from 2027 |
+| Treasure Island | Robert Louis Stevenson | 1883 | 120 | 35 | 1380 | 188 | 69 | 1203 | 0.48 MB | US+EU+UK |
+| The Turn of the Screw | Henry James | 1898 | 209 | 25 | 787 | 95 | 28 | 950 | 0.32 MB | US+EU+UK |
+| The War of the Worlds | H. G. Wells | 1898 | 36 | 28 | 885 | 164 | 103 | 381 | 0.37 MB | US+EU+UK, Spain from 2027 |
+| The Wind in the Willows | Kenneth Grahame | 1908 | 289 | 12 | 917 | 123 | 73 | 1051 | 0.48 MB | US+EU+UK |
+| The Wonderful Wizard of Oz | L. Frank Baum | 1900 | 55 | 25 | 1108 | 164 | 67 | 1119 | 0.45 MB | US+EU+UK |
+| Wuthering Heights | Emily Bronte | 1847 | 768 | 34 | 1947 | 248 | 41 | 2563 | 0.78 MB | US+EU+UK |
 
-**Four books are not yet free in Spain**: *Crime and Punishment* (Garnett translation),
-*The Time Machine* and *The War of the Worlds* from 2027, *The Late Tenant* from 2028. The `rights` block is in every package and in
+**6 books are not yet free in Spain**: *Crime and Punishment* (2027), *King Arthur and the Knights of the Round Table* (2033), *The Late Tenant* (2028), *Thuvia, Maid of Mars* (2031), *The Time Machine* (2027), *The War of the Worlds* (2027). The `rights` block is in every package and in
 `catalog.json`, so a distributor can decide **before** downloading. Public domain is determined
 by US law; outside the US the `rights` fields apply, and the decision is the distributor's.
 
 ### Known limits
+
+These were written for `books-v2`; the markup of `books-v4` was made anew.
 
 - **The cast list is capped per book.** Books marked before 16.08.2026 hit a ceiling of 60
   names; the ceiling is now 90. Counting the narrator, six books sit exactly at 61 and one at
@@ -219,6 +269,20 @@ by US law; outside the US the `rights` fields apply, and the decision is the dis
   dialogue lines that carry no speaker.
 - **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
   which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## What changed in `books-v4`
+
+- **34 new books**, and the 31 earlier ones marked anew. *A Christmas Carol* carries 30 translations.
+- **The new packages are sealed** (`format_version: 2`): they open in the SayFable app and not elsewhere. The open
+  `books-v2` packages remain available.
+- **Overlapping shelves** in `catalog.json`: the top-level `shelves` (genres and plot types in one list) and
+  `shelves` of every book. `genre` and `genres` stay for apps released before.
+- The markup and the translations were made by language models and checked by samples, not line by line.
+- `mirrors` is empty for this release: the new packages are not on Zenodo.
+
+`tools/build_catalog.py` builds the release from finished packages and `tools/shelf.json`.
 
 ---
 
@@ -307,6 +371,23 @@ Two of the seven were revised in `books-v2` (*Oliver Twist*, *The Age of Innocen
 five are byte-identical to `books-v1`, and their agreement is unchanged, as it should be. "Found"
 does not move at all — it depends on the edition text, not on the annotation.
 
+**`books-v4`, the same seven books and the same comparison:**
+
+| Book | Found | Agreement |
+|---|---:|---:|
+| Emma | 83.0% | 99.5% |
+| Pride and Prejudice | 83.7% | 99.2% |
+| The Picture of Dorian Gray | 74.7% | 98.8% |
+| The Awakening | 77.7% | 98.4% |
+| The Age of Innocence | 72.4% | 98.3% |
+| The Sign of the Four | 81.6% | 96.9% |
+| Oliver Twist | 75.3% | 96.3% |
+| **total** | **78.0%** | **98.1%** |
+
+Agreement is counted over the quotations found, and fewer were found than in `books-v2` (6,746 against 7,013), so the
+two totals are not over exactly the same quotations. The packages are sealed, so this run cannot be repeated from the
+release; the `books-v2` run below can.
+
 ### Four caveats, without which the number is dishonest
 
 1. **"Found" is 81%, not 100%.** Editions differ; 19% of PDNC quotations do not appear verbatim
@@ -368,8 +449,8 @@ So there are three independent numbers, and they mean different things:
 
 | | what it versions | value in this release |
 |---|---|---|
-| `format_version` | the file layout | `1` (unchanged since `books-v1`) |
-| release tag | the corpus as a set | `books-v2` (packages), `books-v3` (catalogue and covers) |
+| `format_version` | the file layout | `2`, sealed (`1` in `books-v1` – `books-v3`) |
+| release tag | the corpus as a set | `books-v4` (packages, catalogue and covers) |
 | `enrichment_version` | one book's markup | `2`–`5`, per book |
 
 `catalog.json` ships beside the assets and is generated from the packages themselves and, since
@@ -406,8 +487,9 @@ downloads it from the authors.
 | what | licence | why |
 |---|---|---|
 | book text (`text/`) | **public domain** | nobody's. The `rights` block gives the years per jurisdiction |
-| markup (`markup/`, `characters.json`, `provenance.json`, `manifest.json`) | **CC BY 4.0** | our work. Attribution is a condition, not a request |
-| covers (`covers/`) | **public domain** (one CC0) | cut from public-domain works; `cover.license` and `cover.source_page` per book |
+| markup of `books-v1` – `books-v3` (`markup/`, `characters.json`, `provenance.json`, `manifest.json`) | **CC BY 4.0** | our work. Attribution is a condition, not a request |
+| markup and translations of `books-v4` | all rights reserved | sealed in the packages, for use in the SayFable app. The book texts themselves stay public domain |
+| covers (`covers/`) | **public domain** (some CC0) | cut from public-domain works; `cover.license` and `cover.source_page` per book |
 | summaries, genres (`tools/shelf.json`, `catalog.json`) | **CC BY 4.0** | our work, like the markup |
 | code (`bench/`, `tools/`) | **Apache 2.0** | CC is not meant for software: no patent grant, no warranty disclaimer |
 
