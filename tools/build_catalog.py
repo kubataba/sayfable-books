@@ -74,7 +74,8 @@ def main() -> int:
         if side[0] != side[1] or ("ready" in cover and side[0] < S.MIN_SIDE):
             problems.append(f"{slug}: cover is {side}")
         url = lambda name: S.RELEASE_URL.format(tag=a.tag, name=name)                      # noqa: E731
-        book = {"slug": slug, "title": info["title"], "author": before.get(slug, info)["author"],
+        # A book in another language stands on the English shelf under its English title.
+        book = {"slug": slug, "title": card.get("title", info["title"]), "author": before.get(slug, info)["author"],
                 "year_first_published": info["year_first_published"], "language": info["language"],
                 "asset": package.name, "url": url(package.name), "mirrors": [], "bytes": len(raw), "sha256": digest(raw),
                 "counts": man["counts"], "rights": rights,
@@ -85,6 +86,8 @@ def main() -> int:
             langs = sorted({m.group(1) for n in zipfile.ZipFile(package).namelist()
                             if (m := re.match(r"editions?/([a-z]{2,3})[/.]", n))})
             book["editions"] = langs
+        if card.get("title", info["title"]) != info["title"]:
+            book["original_title"] = info["title"]
         if "translator" in card:
             book["translator"] = card["translator"]
         book["cover"] = {"asset": jpg.name, "url": url(jpg.name), "bytes": len(picture), "sha256": digest(picture),

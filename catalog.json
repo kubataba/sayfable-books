@@ -1,21 +1,21 @@
 {
   "format": "sayfable-catalog",
   "catalog_version": 1,
-  "release_tag": "books-v5",
+  "release_tag": "books-v6",
   "catalog_url": "https://github.com/kubataba/sayfable-books/releases/latest/download/catalog.json",
   "doi": {
     "concept": "10.5281/zenodo.21963126",
     "version": "10.5281/zenodo.22160196"
   },
-  "generated_at": "2026-12-24T13:36:28",
+  "generated_at": "2026-12-25T09:24:39",
   "totals": {
-    "books": 75,
-    "bytes": 52029421,
-    "paragraphs": 120838,
-    "episodes": 16209,
-    "characters": 9754,
-    "speech_spans": 124470,
-    "cover_bytes": 4841872
+    "books": 90,
+    "bytes": 68935048,
+    "paragraphs": 158965,
+    "episodes": 19609,
+    "characters": 11574,
+    "speech_spans": 153076,
+    "cover_bytes": 5887295
   },
   "books": [
     {
@@ -25,7 +25,7 @@
       "year_first_published": 1843,
       "language": "en",
       "asset": "A_Christmas_Carol.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Christmas_Carol.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Christmas_Carol.sayfable",
       "mirrors": [],
       "bytes": 4362904,
       "sha256": "c768720789c2e232feb3037a3f9e5d78e6d646bf2b395129bf8b36643a481e9e",
@@ -97,7 +97,7 @@
       ],
       "cover": {
         "asset": "A_Christmas_Carol.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Christmas_Carol.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Christmas_Carol.jpg",
         "bytes": 68901,
         "sha256": "874e394e98474f546d899ced529837e346912952817f2ecd86869677192063fc",
         "side": 600,
@@ -115,7 +115,7 @@
       "year_first_published": 1901,
       "language": "en",
       "asset": "A_Honeymoon_in_Space.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Honeymoon_in_Space.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Honeymoon_in_Space.sayfable",
       "mirrors": [],
       "bytes": 410926,
       "sha256": "d4ef5e1817aafac6b97a9bf549b8fc5683c9ec6fbf82f1135e39ca3b325226b4",
@@ -154,7 +154,7 @@
       },
       "cover": {
         "asset": "A_Honeymoon_in_Space.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Honeymoon_in_Space.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Honeymoon_in_Space.jpg",
         "bytes": 25504,
         "sha256": "23dc47b105bb7921213c6f3044a54b3f19d95cc1323e14f79937eb2bfc68a97f",
         "side": 600,
@@ -166,13 +166,80 @@
       }
     },
     {
+      "slug": "A_Journey_to_the_Centre_of_the_Earth",
+      "title": "A Journey to the Centre of the Earth",
+      "author": "Jules Verne",
+      "year_first_published": 1864,
+      "language": "fr",
+      "asset": "A_Journey_to_the_Centre_of_the_Earth.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Journey_to_the_Centre_of_the_Earth.sayfable",
+      "mirrors": [],
+      "bytes": 970919,
+      "sha256": "c9550c9faacf086e1b0ccb55341c2729df2b64761e28e80d472ff2bb19e5e447",
+      "counts": {
+        "chapters": 45,
+        "characters": 55,
+        "episodes": 232,
+        "paragraphs": 2267,
+        "speech_spans": 1333
+      },
+      "rights": {
+        "author_death": 1905,
+        "eu_public_domain_from": 1976,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1986,
+        "translator_death": 1897,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 448869,
+        "gutenberg_id": 3748,
+        "sha256": "30a835c7c42a5ce55a0393d252c2248555fbac8eeb8a2de16ea9d149e8cae3c5",
+        "url": "https://www.gutenberg.org/ebooks/3748"
+      },
+      "format_version": 3,
+      "genre": "scifi",
+      "shelves": [
+        "quest",
+        "scifi",
+        "adventure"
+      ],
+      "summary": "A scrap of runes falls out of an old book, and Professor Lidenbrock packs for Iceland. His nephew Axel, who would rather stay at home, tells what they found under the volcano.",
+      "author_info": {
+        "name": "Jules Verne",
+        "born": 1828,
+        "died": 1905
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Voyage au centre de la Terre",
+      "translator": {
+        "name": "F. A. Malleson",
+        "died": 1897,
+        "year": 1877
+      },
+      "cover": {
+        "asset": "A_Journey_to_the_Centre_of_the_Earth.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Journey_to_the_Centre_of_the_Earth.jpg",
+        "bytes": 70394,
+        "sha256": "1a1534023802db1661125ea8d3d2c22bb4ef254899923a1f37376796d592a6fc",
+        "side": 600,
+        "credit": "Illustration by Édouard Riou, Hetzel edition, 1867",
+        "artist": "Édouard Riou",
+        "year": 1867,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Voyage_au_centre_de_la_Terre_1867_(140965323).jpg"
+      }
+    },
+    {
       "slug": "A_Portrait_of_the_Artist",
       "title": "A Portrait of the Artist as a Young Man",
       "author": "James Joyce",
       "year_first_published": 1916,
       "language": "en",
       "asset": "A_Portrait_of_the_Artist.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Portrait_of_the_Artist.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Portrait_of_the_Artist.sayfable",
       "mirrors": [],
       "bytes": 465960,
       "sha256": "2af509481ae16764d97d5050a076a7cf53121cee7192e212ef6a23a84e795c2c",
@@ -212,7 +279,7 @@
       },
       "cover": {
         "asset": "A_Portrait_of_the_Artist.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/A_Portrait_of_the_Artist.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/A_Portrait_of_the_Artist.jpg",
         "bytes": 23366,
         "sha256": "c3556a531a24a8f820b15b98d8a649bbe5eadb47950d5846c75bc1824777df53",
         "side": 427,
@@ -230,7 +297,7 @@
       "year_first_published": 1884,
       "language": "en",
       "asset": "Adventures_of_Huckleberry_Finn.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Adventures_of_Huckleberry_Finn.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Adventures_of_Huckleberry_Finn.sayfable",
       "mirrors": [],
       "bytes": 698368,
       "sha256": "6b7d5faa6183731ee1e7f945cf16de373f7f3b4f78f93eeb088ddc0f86cfc9c2",
@@ -271,7 +338,7 @@
       },
       "cover": {
         "asset": "Adventures_of_Huckleberry_Finn.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Adventures_of_Huckleberry_Finn.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Adventures_of_Huckleberry_Finn.jpg",
         "bytes": 79667,
         "sha256": "53a7901f71d25ccc81efc6a8485ff652c824a3e8824f8a3f58e83fb380ef0087",
         "side": 600,
@@ -289,7 +356,7 @@
       "year_first_published": 1865,
       "language": "en",
       "asset": "Alices_Adventures_in_Wonderland.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Alices_Adventures_in_Wonderland.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Alices_Adventures_in_Wonderland.sayfable",
       "mirrors": [],
       "bytes": 301002,
       "sha256": "74e1b8c75c9c3b65f6db94569bf42b1ed92c88afd830313bef36632b021d2713",
@@ -328,7 +395,7 @@
       },
       "cover": {
         "asset": "Alices_Adventures_in_Wonderland.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Alices_Adventures_in_Wonderland.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Alices_Adventures_in_Wonderland.jpg",
         "bytes": 60685,
         "sha256": "44f390aabdbdd5477148ba755bf81d5804026d3f626b5cfc38fccf587ec4dfb6",
         "side": 600,
@@ -346,7 +413,7 @@
       "year_first_published": 1835,
       "language": "en",
       "asset": "Andersens_Fairy_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Andersens_Fairy_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Andersens_Fairy_Tales.sayfable",
       "mirrors": [],
       "bytes": 450723,
       "sha256": "5c224f9954b2fe6a0303d04c5c905e921d2830f0b7716681f274948df865968f",
@@ -385,7 +452,7 @@
       },
       "cover": {
         "asset": "Andersens_Fairy_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Andersens_Fairy_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Andersens_Fairy_Tales.jpg",
         "bytes": 60595,
         "sha256": "874ee63c9350399ff527bbca723e4a35252613c06f3666ebfa3b2ab707c7598c",
         "side": 600,
@@ -397,13 +464,204 @@
       }
     },
     {
+      "slug": "Around_the_World_in_Eighty_Days",
+      "title": "Around the World in Eighty Days",
+      "author": "Jules Verne",
+      "year_first_published": 1872,
+      "language": "fr",
+      "asset": "Around_the_World_in_Eighty_Days.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Around_the_World_in_Eighty_Days.sayfable",
+      "mirrors": [],
+      "bytes": 943443,
+      "sha256": "ff34431777160be2193996d47ef29496d4cbebe520a96b9b1dfc07115e37a822",
+      "counts": {
+        "chapters": 37,
+        "characters": 105,
+        "episodes": 213,
+        "paragraphs": 1977,
+        "speech_spans": 1239
+      },
+      "rights": {
+        "author_death": 1905,
+        "eu_public_domain_from": 1976,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1986,
+        "translator_death": 1893,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 403712,
+        "gutenberg_id": 103,
+        "sha256": "6f608ea2da50caf73245ad2996e4ee3c02ef1aa2152f7fcfe209df9aa39e7512",
+        "url": "https://www.gutenberg.org/ebooks/103"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "quest",
+        "adventure"
+      ],
+      "summary": "Phileas Fogg bets half his fortune at the Reform Club that he can circle the globe in eighty days, and leaves the same evening. A detective who takes him for a bank robber follows.",
+      "author_info": {
+        "name": "Jules Verne",
+        "born": 1828,
+        "died": 1905
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Le Tour du monde en quatre-vingts jours",
+      "translator": {
+        "name": "George Makepeace Towle",
+        "born": 1841,
+        "died": 1893
+      },
+      "cover": {
+        "asset": "Around_the_World_in_Eighty_Days.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Around_the_World_in_Eighty_Days.jpg",
+        "bytes": 93584,
+        "sha256": "36fa13b47be22688d9465c13eb15cca603b6bd002cadc1c0077040e7464bcb69",
+        "side": 600,
+        "credit": "Illustration by Léon Benett, 1874 edition",
+        "artist": "Léon Benett",
+        "year": 1874,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Around_the_World_in_Eighty_Days_-_book_cover_(139390140).jpg"
+      }
+    },
+    {
+      "slug": "Arsene_Lupin",
+      "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+      "author": "Maurice Leblanc",
+      "year_first_published": 1907,
+      "language": "fr",
+      "asset": "Arsene_Lupin.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Arsene_Lupin.sayfable",
+      "mirrors": [],
+      "bytes": 753031,
+      "sha256": "113f5ee26f6ba682c6b9fa9132dfb6f48f482692a7b2f23a5cd1e332c3a47665",
+      "counts": {
+        "chapters": 9,
+        "characters": 88,
+        "episodes": 135,
+        "paragraphs": 2336,
+        "speech_spans": 1578
+      },
+      "rights": {
+        "author_death": 1941,
+        "eu_public_domain_from": 2012,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2022,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 344171,
+        "gutenberg_id": 6133,
+        "sha256": "1b8fcfb078007a2fd0d33371563741aa821694149efed2f4dd368a9f67bd2ff8",
+        "url": "https://www.gutenberg.org/ebooks/6133"
+      },
+      "format_version": 3,
+      "genre": "mystery",
+      "shelves": [
+        "mystery",
+        "collection"
+      ],
+      "summary": "Nine stories about the thief who is arrested in the first of them and goes on working from his cell. He leaves his card, sends letters to the newspapers and, once, meets an English detective.",
+      "author_info": {
+        "name": "Maurice Leblanc",
+        "born": 1864,
+        "died": 1941
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Arsène Lupin, gentleman-cambrioleur",
+      "translator": {
+        "name": "George Morehead"
+      },
+      "cover": {
+        "asset": "Arsene_Lupin.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Arsene_Lupin.jpg",
+        "bytes": 67179,
+        "sha256": "a2e33621febedc253acbc60f1f7c443a2c245207ae9e772ada4e3a5601d64db6",
+        "side": 600,
+        "credit": "Cover of the French edition, drawing by Henri Goussé",
+        "artist": "Henri Goussé",
+        "year": 1907,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Arsene_Lupin_1907_French_edition.jpg"
+      }
+    },
+    {
+      "slug": "Candide",
+      "title": "Candide, or Optimism",
+      "author": "Voltaire",
+      "year_first_published": 1759,
+      "language": "fr",
+      "asset": "Candide.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Candide.sayfable",
+      "mirrors": [],
+      "bytes": 608878,
+      "sha256": "e53c951aa2fe1cd338033cc7b051d265b6d3ab1ac21579b43f097219a70be1dc",
+      "counts": {
+        "chapters": 30,
+        "characters": 113,
+        "episodes": 144,
+        "paragraphs": 246,
+        "speech_spans": 688
+      },
+      "rights": {
+        "author_death": 1778,
+        "eu_public_domain_from": 1989,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1999,
+        "translator_death": 1918,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 229720,
+        "gutenberg_id": 19942,
+        "sha256": "fb3943df826f375c4ab78d21f2d30bc95a0b2cb448e8812447a807d678eb0b5c",
+        "url": "https://www.gutenberg.org/ebooks/19942"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "quest",
+        "comedy"
+      ],
+      "summary": "Candide has been taught that all is for the best in the best of worlds. Then he is thrown out of the castle, and war, shipwreck, an earthquake and the Inquisition examine the lesson.",
+      "author_info": {
+        "name": "Voltaire",
+        "born": 1694,
+        "died": 1778
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Candide, ou l’Optimisme",
+      "cover": {
+        "asset": "Candide.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Candide.jpg",
+        "bytes": 75747,
+        "sha256": "5e81d23f4f6334388c21ea050f8996561f3a32939d7c51a2e7eedea6526f0e30",
+        "side": 600,
+        "credit": "Engraving by Jean-Louis Delignon after Jean-Michel Moreau",
+        "artist": "Jean-Louis Delignon after Jean-Michel Moreau",
+        "year": null,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Voltaire_-_Candide_-_Delignon_-_Moreau.jpg"
+      }
+    },
+    {
       "slug": "Carmen",
       "title": "Carmen",
       "author": "Prosper Mérimée",
       "year_first_published": 1845,
       "language": "en",
       "asset": "Carmen.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Carmen.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Carmen.sayfable",
       "mirrors": [],
       "bytes": 218999,
       "sha256": "39e510ef311e95d734083f9375d2a63569c5b4db004ba7546d47a90609e726e4",
@@ -446,7 +704,7 @@
       },
       "cover": {
         "asset": "Carmen.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Carmen.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Carmen.jpg",
         "bytes": 52991,
         "sha256": "318d64f905c6779fd4ab968226c08eb29bd81eec0aee8c9b793f254e398cffb5",
         "side": 600,
@@ -464,7 +722,7 @@
       "year_first_published": 1894,
       "language": "en",
       "asset": "Cossack_Fairy_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Cossack_Fairy_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Cossack_Fairy_Tales.sayfable",
       "mirrors": [],
       "bytes": 476327,
       "sha256": "62a4001c8fe2ad9b0b578797c10a810be5838f1458a65f2eb22c2b740b674509",
@@ -503,7 +761,7 @@
       },
       "cover": {
         "asset": "Cossack_Fairy_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Cossack_Fairy_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Cossack_Fairy_Tales.jpg",
         "bytes": 57078,
         "sha256": "a198273ada99a964ccd1cb88d623f332fc2425b6ed6c95001376eb08e818a2f8",
         "side": 600,
@@ -521,7 +779,7 @@
       "year_first_published": 1866,
       "language": "en",
       "asset": "Crime_and_Punishment.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Crime_and_Punishment.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Crime_and_Punishment.sayfable",
       "mirrors": [],
       "bytes": 1178570,
       "sha256": "ac006ad4c414090145166eb30a4b20e590583fd90f49b06413a027d1571e08d8",
@@ -566,7 +824,7 @@
       },
       "cover": {
         "asset": "Crime_and_Punishment.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Crime_and_Punishment.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Crime_and_Punishment.jpg",
         "bytes": 60562,
         "sha256": "3397a344fa7318cb7d5cb62ff215e355870ac33eeb4ae64629140c2fce78c273",
         "side": 600,
@@ -578,13 +836,78 @@
       }
     },
     {
+      "slug": "Cuore",
+      "title": "Cuore",
+      "author": "Edmondo De Amicis",
+      "year_first_published": 1886,
+      "language": "it",
+      "asset": "Cuore.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Cuore.sayfable",
+      "mirrors": [],
+      "bytes": 1265149,
+      "sha256": "cfefc139eb459123118e5e4ef90afa4f6ec6fba044eefc50a4233273b0835df2",
+      "counts": {
+        "chapters": 101,
+        "characters": 266,
+        "episodes": 209,
+        "paragraphs": 954,
+        "speech_spans": 1254
+      },
+      "rights": {
+        "author_death": 1908,
+        "eu_public_domain_from": 1999,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2009,
+        "translator_death": 1928,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 567993,
+        "gutenberg_id": 28961,
+        "sha256": "d9295804613e9646c05a0aa818414a9ecf5afeb2e221b16c5d75a203d6a0ac39",
+        "url": "https://www.gutenberg.org/ebooks/28961"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "growing",
+        "collection"
+      ],
+      "summary": "A school year in Turin, in a boy's own diary: his classmates and teachers, the letters his parents leave for him, and a story a month about a brave child, copied out in class.",
+      "author_info": {
+        "name": "Edmondo De Amicis",
+        "born": 1846,
+        "died": 1908
+      },
+      "editions": [
+        "en"
+      ],
+      "translator": {
+        "name": "Isabel F. Hapgood",
+        "born": 1851,
+        "died": 1928
+      },
+      "cover": {
+        "asset": "Cuore.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Cuore.jpg",
+        "bytes": 63994,
+        "sha256": "94a7b09fdcecb9a5d7090775c92c94e555247fc4a5c626ae1f39b006f4a890eb",
+        "side": 600,
+        "credit": "Cover of an Italian illustrated edition",
+        "artist": null,
+        "year": null,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Amicis_Cuore_Titel.jpg"
+      }
+    },
+    {
       "slug": "Czechoslovak_Fairy_Tales",
       "title": "Czechoslovak Fairy Tales",
       "author": "Parker Fillmore",
       "year_first_published": 1919,
       "language": "en",
       "asset": "Czechoslovak_Fairy_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Czechoslovak_Fairy_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Czechoslovak_Fairy_Tales.sayfable",
       "mirrors": [],
       "bytes": 401099,
       "sha256": "ebc7104c4647686d5f50e38a9165df06500bd2c242c8f1cc0128620c33eb0894",
@@ -623,7 +946,7 @@
       },
       "cover": {
         "asset": "Czechoslovak_Fairy_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Czechoslovak_Fairy_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Czechoslovak_Fairy_Tales.jpg",
         "bytes": 61912,
         "sha256": "64d975416c355da72389495a0c3a90d536eb6e4c3af907f780ac211c6e4c783c",
         "side": 600,
@@ -641,7 +964,7 @@
       "year_first_published": 1886,
       "language": "en",
       "asset": "Dr_Jekyll_and_Mr_Hyde.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Dr_Jekyll_and_Mr_Hyde.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Dr_Jekyll_and_Mr_Hyde.sayfable",
       "mirrors": [],
       "bytes": 209373,
       "sha256": "762b1e35f4e8dffec61bd1fa9936c5beffc0e9e7cab7d6af6179504a1a57c3a8",
@@ -682,7 +1005,7 @@
       },
       "cover": {
         "asset": "Dr_Jekyll_and_Mr_Hyde.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Dr_Jekyll_and_Mr_Hyde.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Dr_Jekyll_and_Mr_Hyde.jpg",
         "bytes": 58288,
         "sha256": "5d385eea6eaef2af8f3d227ab1d3dd0abb6e3a343784ec7ece9b5cc0c934fa8e",
         "side": 600,
@@ -700,7 +1023,7 @@
       "year_first_published": 1897,
       "language": "en",
       "asset": "Dracula.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Dracula.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Dracula.sayfable",
       "mirrors": [],
       "bytes": 818692,
       "sha256": "cb45876b7d699db776f0f23426533c2b37138a69cd4d9ad5995276fce8ed6ca8",
@@ -740,7 +1063,7 @@
       },
       "cover": {
         "asset": "Dracula.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Dracula.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Dracula.jpg",
         "bytes": 65465,
         "sha256": "62409d9f16c84ce00040db7f709418a3dc88c805c50d08bcd323303984b54803",
         "side": 600,
@@ -758,7 +1081,7 @@
       "year_first_published": 1883,
       "language": "en",
       "asset": "Emily_Bronte.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Emily_Bronte.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Emily_Bronte.sayfable",
       "mirrors": [],
       "bytes": 432691,
       "sha256": "875ddf4740b2c06aa7bb473bf042c6a2dc5af7ea16503b8d82b17f90c0ca8b0d",
@@ -796,7 +1119,7 @@
       },
       "cover": {
         "asset": "Emily_Bronte.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Emily_Bronte.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Emily_Bronte.jpg",
         "bytes": 56349,
         "sha256": "504226a53c13fa9c36eb809041264f9dfad39bf991f979daf37fa5b937eecdfb",
         "side": 600,
@@ -814,7 +1137,7 @@
       "year_first_published": 1815,
       "language": "en",
       "asset": "Emma.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Emma.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Emma.sayfable",
       "mirrors": [],
       "bytes": 958053,
       "sha256": "ea7694b3b4281daea8613b14b6a2e4def5e9531506d49e28af342a1dba03921d",
@@ -854,7 +1177,7 @@
       },
       "cover": {
         "asset": "Emma.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Emma.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Emma.jpg",
         "bytes": 42245,
         "sha256": "6429f862b2b5a3e017c44897a7de457dcde14aacc86096e7819b1f17b937430c",
         "side": 382,
@@ -872,7 +1195,7 @@
       "year_first_published": 1911,
       "language": "en",
       "asset": "Ethan_Frome.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Ethan_Frome.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Ethan_Frome.sayfable",
       "mirrors": [],
       "bytes": 243233,
       "sha256": "fb17c960006ad89b206a69d4583105e85bb22480d273de27302fa5533b5e3aeb",
@@ -912,7 +1235,7 @@
       },
       "cover": {
         "asset": "Ethan_Frome.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Ethan_Frome.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Ethan_Frome.jpg",
         "bytes": 57676,
         "sha256": "0d23a40239e7b9c8d6c0749f3bbf17da2294277a5c4d78c0b9cc8b1df9f365b9",
         "side": 600,
@@ -930,7 +1253,7 @@
       "year_first_published": 1884,
       "language": "en",
       "asset": "Flatland.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Flatland.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Flatland.sayfable",
       "mirrors": [],
       "bytes": 307704,
       "sha256": "c063fda6e5f5b201f6af65e53a042a595665ee913edd987c4cab1c3eea8b7dc7",
@@ -969,7 +1292,7 @@
       },
       "cover": {
         "asset": "Flatland.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Flatland.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Flatland.jpg",
         "bytes": 46623,
         "sha256": "415051b112b603ab83e50a58c7b78fe12bf20c0bef196e4e1394f947505c442c",
         "side": 600,
@@ -987,7 +1310,7 @@
       "year_first_published": 1818,
       "language": "en",
       "asset": "Frankenstein.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Frankenstein.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Frankenstein.sayfable",
       "mirrors": [],
       "bytes": 570146,
       "sha256": "7c65f7a5e6787f2c59eede08ce8c7f44ff98d60fa4127d60243f2b27d743a572",
@@ -1028,7 +1351,7 @@
       },
       "cover": {
         "asset": "Frankenstein.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Frankenstein.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Frankenstein.jpg",
         "bytes": 134943,
         "sha256": "3617021f4fc0b666a8fa26d6d551edaecd9c38afe0c1a91a99e992032b44b69c",
         "side": 600,
@@ -1046,7 +1369,7 @@
       "year_first_published": 1894,
       "language": "en",
       "asset": "Georgian_Folk_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Georgian_Folk_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Georgian_Folk_Tales.sayfable",
       "mirrors": [],
       "bytes": 464559,
       "sha256": "5bbe8056dadaba634e0faeab5509458f35aec1c93bfb4930d79f6faaf9744f2f",
@@ -1085,7 +1408,7 @@
       },
       "cover": {
         "asset": "Georgian_Folk_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Georgian_Folk_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Georgian_Folk_Tales.jpg",
         "bytes": 59041,
         "sha256": "5862ef59c595d1bc17f5df1bc7cf62e91a3ff24d3535f078ecf0dede645a9bd1",
         "side": 600,
@@ -1103,7 +1426,7 @@
       "year_first_published": 1861,
       "language": "en",
       "asset": "Great_Expectations.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Great_Expectations.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Great_Expectations.sayfable",
       "mirrors": [],
       "bytes": 1066044,
       "sha256": "f056fd43bfbd868a4d265239d266695ee3592b9e2f780ab707995e134b51a94c",
@@ -1143,7 +1466,7 @@
       },
       "cover": {
         "asset": "Great_Expectations.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Great_Expectations.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Great_Expectations.jpg",
         "bytes": 62678,
         "sha256": "d6269b137c3749f9a8ed6604f5facd50ab62b120287220f20c0aa02b4c3dd9d6",
         "side": 600,
@@ -1161,7 +1484,7 @@
       "year_first_published": 1812,
       "language": "en",
       "asset": "Grimms_Household_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Grimms_Household_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Grimms_Household_Tales.sayfable",
       "mirrors": [],
       "bytes": 2051206,
       "sha256": "8709a14d99dc63bafd83bf6d28853da704b6c064fb7a28a6eb73e1d31bb0e039",
@@ -1204,7 +1527,7 @@
       },
       "cover": {
         "asset": "Grimms_Household_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Grimms_Household_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Grimms_Household_Tales.jpg",
         "bytes": 90986,
         "sha256": "6e316ea855d4cd7ceaeaf0e9b4d0ba32a8f79e64c06748f0d1452c9ecbe7c1e6",
         "side": 600,
@@ -1222,7 +1545,7 @@
       "year_first_published": 1726,
       "language": "en",
       "asset": "Gullivers_Travels.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Gullivers_Travels.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Gullivers_Travels.sayfable",
       "mirrors": [],
       "bytes": 689959,
       "sha256": "9ba3cd4192d2159669a6d8337819c7f166be3f7e949372d6ae3645fc1fb146ec",
@@ -1262,7 +1585,7 @@
       },
       "cover": {
         "asset": "Gullivers_Travels.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Gullivers_Travels.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Gullivers_Travels.jpg",
         "bytes": 86537,
         "sha256": "8466c7426b09105d0d3234f2ca69c06f4ce7e404906f6898753250295b873004",
         "side": 600,
@@ -1280,7 +1603,7 @@
       "year_first_published": 1899,
       "language": "en",
       "asset": "Heart_of_Darkness.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Heart_of_Darkness.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Heart_of_Darkness.sayfable",
       "mirrors": [],
       "bytes": 293104,
       "sha256": "2ea9c83e7da468eb95a9053a9c7ad6405a11539a791a1c94407596f53b1ccdf4",
@@ -1320,7 +1643,7 @@
       },
       "cover": {
         "asset": "Heart_of_Darkness.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Heart_of_Darkness.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Heart_of_Darkness.jpg",
         "bytes": 60087,
         "sha256": "2d3d0c9406b909de58a5a4cc0db89e8c6fd8ad885882334a5379cdcd6a0c613c",
         "side": 600,
@@ -1332,13 +1655,78 @@
       }
     },
     {
+      "slug": "Hunger",
+      "title": "Hunger",
+      "author": "Knut Hamsun",
+      "year_first_published": 1890,
+      "language": "no",
+      "asset": "Hunger.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Hunger.sayfable",
+      "mirrors": [],
+      "bytes": 612418,
+      "sha256": "9cb8c31e850f4aaaf5ed8da9dccade4c96e8dba4da3cb7c3f285306e2110cf8a",
+      "counts": {
+        "chapters": 4,
+        "characters": 99,
+        "episodes": 133,
+        "paragraphs": 1287,
+        "speech_spans": 798
+      },
+      "rights": {
+        "author_death": 1952,
+        "eu_public_domain_from": 2023,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2033,
+        "translator_death": 1945,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 382648,
+        "gutenberg_id": 8387,
+        "sha256": "d39af0fa64e2f234d9b2b533f5cec4ba4db3d5f812df68c247601f4134759449",
+        "url": "https://www.gutenberg.org/ebooks/8387"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "tragedy"
+      ],
+      "summary": "A young writer walks the streets of Kristiania with nothing to eat. He pawns his waistcoat, gives the money away, and watches his own mind as hunger changes it.",
+      "author_info": {
+        "name": "Knut Hamsun",
+        "born": 1859,
+        "died": 1952
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Sult",
+      "translator": {
+        "name": "George Egerton",
+        "born": 1859,
+        "died": 1945
+      },
+      "cover": {
+        "asset": "Hunger.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Hunger.jpg",
+        "bytes": 60208,
+        "sha256": "8362ecf6f4c0116b36da2ad66a99cf9858c02877fbf7af304811d112f6d0beaf",
+        "side": 600,
+        "credit": "Struggle for Survival, painting by Christian Krohg, 1889",
+        "artist": "Christian Krohg",
+        "year": 1889,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Struggle_for_Survival_-_NG.M.00348_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+      }
+    },
+    {
       "slug": "Jane_Eyre",
       "title": "Jane Eyre",
       "author": "Charlotte Bronte",
       "year_first_published": 1847,
       "language": "en",
       "asset": "Jane_Eyre.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Jane_Eyre.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Jane_Eyre.sayfable",
       "mirrors": [],
       "bytes": 1163745,
       "sha256": "a8f9dd5c214737ec997c665b70cac8709d5257d3697abc46d60365feda592785",
@@ -1379,7 +1767,7 @@
       },
       "cover": {
         "asset": "Jane_Eyre.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Jane_Eyre.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Jane_Eyre.jpg",
         "bytes": 87680,
         "sha256": "6c956fb34859e75c648c1145787b6960e53356798a58180e4cc579afc33f284b",
         "side": 600,
@@ -1397,7 +1785,7 @@
       "year_first_published": 1919,
       "language": "en",
       "asset": "King_Arthur.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/King_Arthur.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/King_Arthur.sayfable",
       "mirrors": [],
       "bytes": 706633,
       "sha256": "a02b0532774ececec803b992c5fd516fd54dd03372916b4f60d10a84ee014ba0",
@@ -1435,7 +1823,7 @@
       },
       "cover": {
         "asset": "King_Arthur.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/King_Arthur.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/King_Arthur.jpg",
         "bytes": 91207,
         "sha256": "f142a2da3824e3f57e62ff04854c3c516b3432aa81df10ba2e58ef08c94a7647",
         "side": 600,
@@ -1453,7 +1841,7 @@
       "year_first_published": 1883,
       "language": "en",
       "asset": "Life_on_the_Mississippi.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Life_on_the_Mississippi.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Life_on_the_Mississippi.sayfable",
       "mirrors": [],
       "bytes": 922577,
       "sha256": "56119fe0f5afb00bb7e63c5001b8211eb58ec4fbefc0737b9e34af450412d27d",
@@ -1491,7 +1879,7 @@
       },
       "cover": {
         "asset": "Life_on_the_Mississippi.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Life_on_the_Mississippi.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Life_on_the_Mississippi.jpg",
         "bytes": 77749,
         "sha256": "1e3a5b1dc6f45d726d0fb787c316a212f077fb97f6c38cf0f7afd614469ec4fe",
         "side": 600,
@@ -1509,7 +1897,7 @@
       "year_first_published": 1868,
       "language": "en",
       "asset": "Little_Women.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Little_Women.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Little_Women.sayfable",
       "mirrors": [],
       "bytes": 1273123,
       "sha256": "d96984848af306eecf82055f9ea7060c751ebc3b5c23a93934d8d2482920e66a",
@@ -1549,7 +1937,7 @@
       },
       "cover": {
         "asset": "Little_Women.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Little_Women.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Little_Women.jpg",
         "bytes": 111348,
         "sha256": "62962b11a33f1541f3cadbc9b4204f3be54c7eb6ba5e30380bd4dda7310204a1",
         "side": 600,
@@ -1567,7 +1955,7 @@
       "year_first_published": 1869,
       "language": "en",
       "asset": "Lorna_Doone.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Lorna_Doone.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Lorna_Doone.sayfable",
       "mirrors": [],
       "bytes": 1449679,
       "sha256": "525c2219e67e2d1115f7ffb52821b23eed8e1bc68d694d009fd786adc543b918",
@@ -1607,7 +1995,7 @@
       },
       "cover": {
         "asset": "Lorna_Doone.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Lorna_Doone.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Lorna_Doone.jpg",
         "bytes": 84917,
         "sha256": "7aa77e8bfa31b77e71d7a5a4d761c4b8730f7be0383130fc69fc6d4e86319c33",
         "side": 600,
@@ -1619,13 +2007,143 @@
       }
     },
     {
+      "slug": "Madame_Bovary",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert",
+      "year_first_published": 1857,
+      "language": "fr",
+      "asset": "Madame_Bovary.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Madame_Bovary.sayfable",
+      "mirrors": [],
+      "bytes": 1305201,
+      "sha256": "72243d649606bbd0278686cd04a27a18a213c3e279e4d9beec7e3c58fa1c010b",
+      "counts": {
+        "chapters": 35,
+        "characters": 106,
+        "episodes": 296,
+        "paragraphs": 2995,
+        "speech_spans": 1646
+      },
+      "rights": {
+        "author_death": 1880,
+        "eu_public_domain_from": 1969,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1979,
+        "translator_death": 1898,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 694919,
+        "gutenberg_id": 2413,
+        "sha256": "9692881a32f5e37772d373770c4eeda121e9018a4a09fd228839b0179754ac47",
+        "url": "https://www.gutenberg.org/ebooks/2413"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "tragedy",
+        "love"
+      ],
+      "summary": "Emma marries a kind country doctor and waits for the life she has read about in novels. It does not come, so she goes looking for it, first in love and then in the draper's shop.",
+      "author_info": {
+        "name": "Gustave Flaubert",
+        "born": 1821,
+        "died": 1880
+      },
+      "editions": [
+        "en"
+      ],
+      "translator": {
+        "name": "Eleanor Marx-Aveling",
+        "born": 1855,
+        "died": 1898,
+        "year": 1886
+      },
+      "cover": {
+        "asset": "Madame_Bovary.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Madame_Bovary.jpg",
+        "bytes": 60737,
+        "sha256": "38438181f4c6fd4bb0a7569784d3d3ec7e904c56cfaac5c6526b0c6702080133",
+        "side": 600,
+        "credit": "Etching by Carlo Chessa after Alfred de Richemont, 1905",
+        "artist": "Carlo Chessa after Alfred de Richemont",
+        "year": 1905,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_de_Richemont_-_Madame_Bovary_-_Emma_Bovary_et_Rodolphe.jpg"
+      }
+    },
+    {
+      "slug": "Max_Havelaar",
+      "title": "Max Havelaar",
+      "author": "Multatuli",
+      "year_first_published": 1860,
+      "language": "nl",
+      "asset": "Max_Havelaar.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Max_Havelaar.sayfable",
+      "mirrors": [],
+      "bytes": 939955,
+      "sha256": "a87a3084fd35de06c5eb87d6a034cb440fb941a3a6da191eb1648c6bfb028afd",
+      "counts": {
+        "chapters": 21,
+        "characters": 93,
+        "episodes": 170,
+        "paragraphs": 1765,
+        "speech_spans": 837
+      },
+      "rights": {
+        "author_death": 1887,
+        "eu_public_domain_from": 1958,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1968,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 617380,
+        "gutenberg_id": 70128,
+        "sha256": "f7c65fbc901b82204c7bce71e60d6ef8eb57d5ce36f6ee48792fbd5f8347d0b0",
+        "url": "https://www.gutenberg.org/ebooks/70128"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "rebellion"
+      ],
+      "summary": "A Dutch official in Java sees the villagers robbed under the colony's own rule and demands justice for them. The papers reach an Amsterdam coffee broker, who would much rather have a book about coffee.",
+      "author_info": {
+        "name": "Multatuli",
+        "born": 1820,
+        "died": 1887
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Max Havelaar, of de koffiveilingen der Nederlandsche Handelmaatschappy",
+      "translator": {
+        "name": "Alphonse Nahuijs",
+        "year": 1868
+      },
+      "cover": {
+        "asset": "Max_Havelaar.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Max_Havelaar.jpg",
+        "bytes": 46413,
+        "sha256": "e539481173040f8939b9e193b41c671f7df7c9578cd1b98c3a9b4e0e073843cd",
+        "side": 600,
+        "credit": "Cover of the first edition, 1860",
+        "artist": null,
+        "year": 1860,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Omslag_eerste_druk_max_havelaar_1860.jpg"
+      }
+    },
+    {
       "slug": "Middlemarch",
       "title": "Middlemarch",
       "author": "George Eliot",
       "year_first_published": 1871,
       "language": "en",
       "asset": "Middlemarch.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Middlemarch.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Middlemarch.sayfable",
       "mirrors": [],
       "bytes": 1745266,
       "sha256": "4eedaf199c5cfc8e65c955cf9c126f1670d45fa87ab213d6ff16ad154d446286",
@@ -1664,7 +2182,7 @@
       },
       "cover": {
         "asset": "Middlemarch.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Middlemarch.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Middlemarch.jpg",
         "bytes": 61214,
         "sha256": "b16628b0c9d58740b6da218043696819261dca1e141443d59cbda319cc03c43c",
         "side": 600,
@@ -1682,7 +2200,7 @@
       "year_first_published": 1851,
       "language": "en",
       "asset": "Moby_Dick.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Moby_Dick.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Moby_Dick.sayfable",
       "mirrors": [],
       "bytes": 1290582,
       "sha256": "96b4346c5f9e41aab6193da526582fa3c81d733deea0d25cb567d7fa5fd02b6f",
@@ -1722,7 +2240,7 @@
       },
       "cover": {
         "asset": "Moby_Dick.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Moby_Dick.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Moby_Dick.jpg",
         "bytes": 58985,
         "sha256": "190c9cbf8ae8121a894db006c367163e718d03a624942782422093ecd2a1e961",
         "side": 600,
@@ -1740,7 +2258,7 @@
       "year_first_published": 1864,
       "language": "en",
       "asset": "Moods.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Moods.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Moods.sayfable",
       "mirrors": [],
       "bytes": 619817,
       "sha256": "57b2db79b9b2e2e65a112462cb651225010cd1128438dc37ace7bde0b62abe22",
@@ -1779,7 +2297,7 @@
       },
       "cover": {
         "asset": "Moods.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Moods.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Moods.jpg",
         "bytes": 91595,
         "sha256": "5543f535495b9f9f3afb86b6c65d870f13a5e94c0215e0eb6e6c317d2d7392d7",
         "side": 600,
@@ -1797,7 +2315,7 @@
       "year_first_published": 1925,
       "language": "en",
       "asset": "Mrs_Dalloway.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Mrs_Dalloway.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Mrs_Dalloway.sayfable",
       "mirrors": [],
       "bytes": 265234,
       "sha256": "b37a9a095c70bcb60132765c03a896f94334949404288af7e46bc417a678e6f3",
@@ -1836,7 +2354,7 @@
       },
       "cover": {
         "asset": "Mrs_Dalloway.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Mrs_Dalloway.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Mrs_Dalloway.jpg",
         "bytes": 7834,
         "sha256": "b57436b0479d4e78443df29cdd789f5a666f3d7b35587fb2ca0af5e61b08dc77",
         "side": 422,
@@ -1848,13 +2366,79 @@
       }
     },
     {
+      "slug": "Notre_Dame_de_Paris",
+      "title": "Notre-Dame de Paris",
+      "author": "Victor Hugo",
+      "year_first_published": 1831,
+      "language": "fr",
+      "asset": "Notre_Dame_de_Paris.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Notre_Dame_de_Paris.sayfable",
+      "mirrors": [],
+      "bytes": 1835685,
+      "sha256": "3b98339fb0f36d142fcf3d704e64fb78cb1e353b8c12936f9e16d14de261d86b",
+      "counts": {
+        "chapters": 61,
+        "characters": 189,
+        "episodes": 325,
+        "paragraphs": 3794,
+        "speech_spans": 3103
+      },
+      "rights": {
+        "author_death": 1885,
+        "eu_public_domain_from": 1999,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2009,
+        "translator_death": 1928,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1230408,
+        "gutenberg_id": 2610,
+        "sha256": "9b5d4e03bb4127f01120dce918428dd9b67488b6bf32717e21287333750f9b08",
+        "url": "https://www.gutenberg.org/ebooks/2610"
+      },
+      "format_version": 3,
+      "genre": "classics",
+      "shelves": [
+        "tragedy",
+        "gothic",
+        "love"
+      ],
+      "summary": "Paris, 1482. The bell-ringer, the archdeacon and a captain of the archers all look at the same dancer, Esmeralda, in the square before the cathedral.",
+      "author_info": {
+        "name": "Victor Hugo",
+        "born": 1802,
+        "died": 1885
+      },
+      "editions": [
+        "en"
+      ],
+      "translator": {
+        "name": "Isabel F. Hapgood",
+        "born": 1851,
+        "died": 1928
+      },
+      "cover": {
+        "asset": "Notre_Dame_de_Paris.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Notre_Dame_de_Paris.jpg",
+        "bytes": 58624,
+        "sha256": "18a7efd139efd1a1fbf3913da44016db3d2dabba9118d8386fd1473a03c2677e",
+        "side": 600,
+        "credit": "La Esmeralda, engraving by Agricol Benard; Paris Musées, Maison de Victor Hugo",
+        "artist": "Agricol Benard",
+        "year": null,
+        "license": "CC0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:La_Esmeralda_(Notre-Dame_de_Paris),_2013.0.26.jpg"
+      }
+    },
+    {
       "slug": "Oliver_Twist",
       "title": "Oliver Twist",
       "author": "Charles Dickens",
       "year_first_published": 1838,
       "language": "en",
       "asset": "Oliver_Twist.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Oliver_Twist.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Oliver_Twist.sayfable",
       "mirrors": [],
       "bytes": 1016716,
       "sha256": "a1ef2ce85738a63b0d8a8bf72c388e0ffdda45f2e681dbb2ae4a8129d477b1bb",
@@ -1894,7 +2478,7 @@
       },
       "cover": {
         "asset": "Oliver_Twist.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Oliver_Twist.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Oliver_Twist.jpg",
         "bytes": 60008,
         "sha256": "beb1c2da8dcbac8c233e95e85af51ef25806c96c150099d5e3771859dd73a9f4",
         "side": 407,
@@ -1906,13 +2490,75 @@
       }
     },
     {
+      "slug": "Pinocchio",
+      "title": "The Adventures of Pinocchio",
+      "author": "Carlo Collodi",
+      "year_first_published": 1883,
+      "language": "it",
+      "asset": "Pinocchio.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Pinocchio.sayfable",
+      "mirrors": [],
+      "bytes": 706758,
+      "sha256": "a8811c91d0580116e230bcc9f619754a3c82c18306fae9817c08b6a17fe8a621",
+      "counts": {
+        "chapters": 36,
+        "characters": 102,
+        "episodes": 160,
+        "paragraphs": 1754,
+        "speech_spans": 1321
+      },
+      "rights": {
+        "author_death": 1890,
+        "eu_public_domain_from": 1961,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1971,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 257396,
+        "gutenberg_id": 16865,
+        "sha256": "aec57a48fe758e39caba2ea65ddcf6757b762359b472f9710c1b2e63105316aa",
+        "url": "https://www.gutenberg.org/ebooks/16865"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "rebirth",
+        "fairy",
+        "growing"
+      ],
+      "summary": "Geppetto carves a puppet from a talking piece of wood, and it runs away before it is finished. School, the theatre, the Field of Miracles and the Land of Toys follow, and the wish to be a real boy.",
+      "author_info": {
+        "name": "Carlo Collodi",
+        "born": 1826,
+        "died": 1890
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Le avventure di Pinocchio",
+      "cover": {
+        "asset": "Pinocchio.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Pinocchio.jpg",
+        "bytes": 70468,
+        "sha256": "b6dbca3ee95041b4e7f839c807c382b2324f5b717ce2f7c9f9ddda3137d6637e",
+        "side": 600,
+        "credit": "Illustration by Enrico Mazzanti, 1883, coloured later",
+        "artist": "Enrico Mazzanti",
+        "year": 1883,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Pinocchio.jpg"
+      }
+    },
+    {
       "slug": "Pride_and_Prejudice",
       "title": "Pride and Prejudice",
       "author": "Jane Austen",
       "year_first_published": 1813,
       "language": "en",
       "asset": "Pride_and_Prejudice.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Pride_and_Prejudice.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Pride_and_Prejudice.sayfable",
       "mirrors": [],
       "bytes": 856304,
       "sha256": "869307dc41bc6fb894c2477343f6a19e38c7960612dcb692bf87eb84447e91fa",
@@ -1952,7 +2598,7 @@
       },
       "cover": {
         "asset": "Pride_and_Prejudice.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Pride_and_Prejudice.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Pride_and_Prejudice.jpg",
         "bytes": 63566,
         "sha256": "4450de6e7c6adc724887598f4eba9342c5b940b085fbccfa2946e8b136adbf01",
         "side": 600,
@@ -1970,7 +2616,7 @@
       "year_first_published": 1719,
       "language": "en",
       "asset": "Robinson_Crusoe.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Robinson_Crusoe.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Robinson_Crusoe.sayfable",
       "mirrors": [],
       "bytes": 583902,
       "sha256": "c2c7dbc610c77f6535255ec93ca14df468c4142fa50eec5080b67f839fd100c3",
@@ -2009,7 +2655,7 @@
       },
       "cover": {
         "asset": "Robinson_Crusoe.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Robinson_Crusoe.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Robinson_Crusoe.jpg",
         "bytes": 101366,
         "sha256": "f9dd0cdc89794b51841a45224faab2dd772b8ecabdf199cf049a7d35edfe2e1f",
         "side": 600,
@@ -2027,7 +2673,7 @@
       "year_first_published": 1597,
       "language": "en",
       "asset": "Romeo_and_Juliet.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Romeo_and_Juliet.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Romeo_and_Juliet.sayfable",
       "mirrors": [],
       "bytes": 374922,
       "sha256": "1ebe12ea1be6233ec83d1e8c64b20e7d6b792b18fa564610d9707073db1a8365",
@@ -2066,7 +2712,7 @@
       },
       "cover": {
         "asset": "Romeo_and_Juliet.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Romeo_and_Juliet.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Romeo_and_Juliet.jpg",
         "bytes": 57209,
         "sha256": "0fb48630625fc452010d08670c11bffe17cae3c319245ef0645b718ec9069ba8",
         "side": 600,
@@ -2084,7 +2730,7 @@
       "year_first_published": 1882,
       "language": "en",
       "asset": "Roumanian_Fairy_Tales.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Roumanian_Fairy_Tales.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Roumanian_Fairy_Tales.sayfable",
       "mirrors": [],
       "bytes": 513642,
       "sha256": "6e9cca85d13f3272b561cb5cbc03aee661f768bf963bfbb83b7c8b4358fba1a2",
@@ -2127,7 +2773,7 @@
       },
       "cover": {
         "asset": "Roumanian_Fairy_Tales.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Roumanian_Fairy_Tales.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Roumanian_Fairy_Tales.jpg",
         "bytes": 65388,
         "sha256": "2ae8f54bd26ed698d5df6376c2daaae9cd07dcd43283430390f3453d64b0ff05",
         "side": 600,
@@ -2145,7 +2791,7 @@
       "year_first_published": 1811,
       "language": "en",
       "asset": "Sense_and_Sensibility.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Sense_and_Sensibility.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Sense_and_Sensibility.sayfable",
       "mirrors": [],
       "bytes": 807829,
       "sha256": "020dd09e88dd87cc4f2231c50a44d72579a8b1b10106d5d5019c8225a04e9a4d",
@@ -2184,7 +2830,7 @@
       },
       "cover": {
         "asset": "Sense_and_Sensibility.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Sense_and_Sensibility.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Sense_and_Sensibility.jpg",
         "bytes": 57257,
         "sha256": "bcb7ca2c519857dc476d3ea856f514774bfe399f2554ffb8882650c1feafbf77",
         "side": 600,
@@ -2202,7 +2848,7 @@
       "year_first_published": 1861,
       "language": "en",
       "asset": "Silas_Marner.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Silas_Marner.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Silas_Marner.sayfable",
       "mirrors": [],
       "bytes": 457492,
       "sha256": "d13cd6af43b29d0e7126a6c6f2f935f28ea7972a21154a7f74c37f92a0a93016",
@@ -2242,7 +2888,7 @@
       },
       "cover": {
         "asset": "Silas_Marner.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Silas_Marner.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Silas_Marner.jpg",
         "bytes": 87886,
         "sha256": "35173f7dedd9c215f92be255dc1f075d2e72dafdf0d02a7701bbc5c180820da7",
         "side": 600,
@@ -2260,7 +2906,7 @@
       "year_first_published": 1891,
       "language": "en",
       "asset": "Tess_of_the_dUrbervilles.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Tess_of_the_dUrbervilles.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Tess_of_the_dUrbervilles.sayfable",
       "mirrors": [],
       "bytes": 924642,
       "sha256": "d9e452d584d4adb8ef5cd31e8edc7abcd54d5b19a9cf156e5ce8b57c1d729b71",
@@ -2300,7 +2946,7 @@
       },
       "cover": {
         "asset": "Tess_of_the_dUrbervilles.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Tess_of_the_dUrbervilles.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Tess_of_the_dUrbervilles.jpg",
         "bytes": 60956,
         "sha256": "100183f499f377f4051cd5924f127cedae5211365da0ba7a69b153f2f0d2e5b1",
         "side": 446,
@@ -2318,7 +2964,7 @@
       "year_first_published": 1892,
       "language": "en",
       "asset": "The_Adventures_of_Sherlock_Holmes.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Adventures_of_Sherlock_Holmes.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Adventures_of_Sherlock_Holmes.sayfable",
       "mirrors": [],
       "bytes": 809810,
       "sha256": "60fe7d1fc33d40c86001b05b959a1c7bd1766bb62243c4c48124780bdbc4527a",
@@ -2356,7 +3002,7 @@
       },
       "cover": {
         "asset": "The_Adventures_of_Sherlock_Holmes.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Adventures_of_Sherlock_Holmes.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Adventures_of_Sherlock_Holmes.jpg",
         "bytes": 56440,
         "sha256": "d4921ba2b44daab7615c2d7d84a70009c030a7b451a65a944b1e550c1c0f0dad",
         "side": 600,
@@ -2374,7 +3020,7 @@
       "year_first_published": 1876,
       "language": "en",
       "asset": "The_Adventures_of_Tom_Sawyer.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Adventures_of_Tom_Sawyer.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Adventures_of_Tom_Sawyer.sayfable",
       "mirrors": [],
       "bytes": 571977,
       "sha256": "cf43c53e3ab0f91538bd490b0d975e102859268b921ddc382eda59f06639e556",
@@ -2414,7 +3060,7 @@
       },
       "cover": {
         "asset": "The_Adventures_of_Tom_Sawyer.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Adventures_of_Tom_Sawyer.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Adventures_of_Tom_Sawyer.jpg",
         "bytes": 60421,
         "sha256": "7c2b7d8063e407b50edc4776a5acec27340406d501bed33de3c5ff783fa2e215",
         "side": 600,
@@ -2432,7 +3078,7 @@
       "year_first_published": 1920,
       "language": "en",
       "asset": "The_Age_of_Innocence.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Age_of_Innocence.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Age_of_Innocence.sayfable",
       "mirrors": [],
       "bytes": 637484,
       "sha256": "e89eb7e8d8bd8e18a0aa2b16f82081abcea7c105c12cec963c38285124262442",
@@ -2472,7 +3118,7 @@
       },
       "cover": {
         "asset": "The_Age_of_Innocence.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Age_of_Innocence.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Age_of_Innocence.jpg",
         "bytes": 59985,
         "sha256": "3690747f65b796bc3b88a4aebb3ddd49ae0202a449e5004dc5af6bd352fcda6a",
         "side": 600,
@@ -2490,7 +3136,7 @@
       "year_first_published": 1898,
       "language": "en",
       "asset": "The_Arabian_Nights.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Arabian_Nights.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Arabian_Nights.sayfable",
       "mirrors": [],
       "bytes": 704237,
       "sha256": "af9f4445468c16898fe4e145b8ccf93b58b10ac3a416b1cb5c7bb532b8a12475",
@@ -2530,7 +3176,7 @@
       },
       "cover": {
         "asset": "The_Arabian_Nights.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Arabian_Nights.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Arabian_Nights.jpg",
         "bytes": 50739,
         "sha256": "fa16d421c457857c1974da4a21fb138e045f5c4422732f4ecc20994083987c63",
         "side": 600,
@@ -2548,7 +3194,7 @@
       "year_first_published": 1899,
       "language": "en",
       "asset": "The_Awakening.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Awakening.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Awakening.sayfable",
       "mirrors": [],
       "bytes": 467491,
       "sha256": "85f646fa8c787588ce4c71dcc68827ac37edf2ef500b05cfe618da6ff8206bc6",
@@ -2588,7 +3234,7 @@
       },
       "cover": {
         "asset": "The_Awakening.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Awakening.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Awakening.jpg",
         "bytes": 34520,
         "sha256": "e8f61730ddb3af85c596ecd8c024c71a2694f07456d70692595e5ef577409233",
         "side": 600,
@@ -2606,7 +3252,7 @@
       "year_first_published": 1926,
       "language": "en",
       "asset": "The_Blue_Castle.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Blue_Castle.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Blue_Castle.sayfable",
       "mirrors": [],
       "bytes": 623616,
       "sha256": "5e0144eb84d1b11b9172936ecbdef830c50252d2ea40db0564f678231401394e",
@@ -2645,7 +3291,7 @@
       },
       "cover": {
         "asset": "The_Blue_Castle.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Blue_Castle.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Blue_Castle.jpg",
         "bytes": 69199,
         "sha256": "f5f129ee06b43b9a5feffe20631df0502eef15ce336640f100bfea0567ed9b2e",
         "side": 600,
@@ -2663,7 +3309,7 @@
       "year_first_published": 1925,
       "language": "en",
       "asset": "The_Great_Gatsby.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Great_Gatsby.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Great_Gatsby.sayfable",
       "mirrors": [],
       "bytes": 356859,
       "sha256": "1843541ca8c877d733ca7d3ae2d1c328e1f1600fe5909e2cbfff500b2e404246",
@@ -2703,7 +3349,7 @@
       },
       "cover": {
         "asset": "The_Great_Gatsby.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Great_Gatsby.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Great_Gatsby.jpg",
         "bytes": 59398,
         "sha256": "128f6cc91d74cbc07ca4e85d4a79a3b5e4bf0e6ab17c5b3d46665eeb322f00ad",
         "side": 566,
@@ -2721,7 +3367,7 @@
       "year_first_published": 1908,
       "language": "en",
       "asset": "The_Green_Mummy.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Green_Mummy.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Green_Mummy.sayfable",
       "mirrors": [],
       "bytes": 656335,
       "sha256": "57337a5df09098bd08addddff4c4444cdbf9af5c00b4e305a7fcb06357d73b03",
@@ -2759,7 +3405,7 @@
       },
       "cover": {
         "asset": "The_Green_Mummy.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Green_Mummy.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Green_Mummy.jpg",
         "bytes": 60975,
         "sha256": "f658b48fbed55069867730e6a527740abcce8cd0333a9fec4ffb4819cd48bf21",
         "side": 600,
@@ -2777,7 +3423,7 @@
       "year_first_published": 1916,
       "language": "en",
       "asset": "The_Home_and_the_World.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Home_and_the_World.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Home_and_the_World.sayfable",
       "mirrors": [],
       "bytes": 484747,
       "sha256": "6d87b9a5e7af33142cc62ffd5e0c0c9cc53889d81b0cb0e9af32e43a7a0f6730",
@@ -2822,7 +3468,7 @@
       },
       "cover": {
         "asset": "The_Home_and_the_World.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Home_and_the_World.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Home_and_the_World.jpg",
         "bytes": 57556,
         "sha256": "d29f92516d25b15cbb2ff7c7743be948105235e3625ec4f0f16c1efc27f2652d",
         "side": 600,
@@ -2840,7 +3486,7 @@
       "year_first_published": 1895,
       "language": "en",
       "asset": "The_King_in_Yellow.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_King_in_Yellow.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_King_in_Yellow.sayfable",
       "mirrors": [],
       "bytes": 537554,
       "sha256": "1d3b531bf434c2df2cc175fe243f35e44f72ec7650ee4de45c5ab86ec71b7905",
@@ -2879,7 +3525,7 @@
       },
       "cover": {
         "asset": "The_King_in_Yellow.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_King_in_Yellow.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_King_in_Yellow.jpg",
         "bytes": 62319,
         "sha256": "67e80e369d0fda2d6e9e2b201a83106cd9022368e6b20d737fbe065ff6a659b8",
         "side": 600,
@@ -2897,7 +3543,7 @@
       "year_first_published": 1906,
       "language": "en",
       "asset": "The_Late_Tenant.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Late_Tenant.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Late_Tenant.sayfable",
       "mirrors": [],
       "bytes": 483505,
       "sha256": "4dd69073c5f378ca2d3ae0d0bd4156414284a51ba63badb0d340564735f7aec1",
@@ -2939,7 +3585,7 @@
       },
       "cover": {
         "asset": "The_Late_Tenant.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Late_Tenant.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Late_Tenant.jpg",
         "bytes": 57426,
         "sha256": "77c649df2aa29ad57dde3910d1f468950ea339c686736fc73d46137213d130bc",
         "side": 600,
@@ -2957,7 +3603,7 @@
       "year_first_published": 1789,
       "language": "en",
       "asset": "The_Life_of_Olaudah_Equiano.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Life_of_Olaudah_Equiano.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Life_of_Olaudah_Equiano.sayfable",
       "mirrors": [],
       "bytes": 447529,
       "sha256": "ada99d9be4cc3fdcbdaa084759bd5ba40d3ffbc75138ce7c5e4266199c46eb4a",
@@ -2995,7 +3641,7 @@
       },
       "cover": {
         "asset": "The_Life_of_Olaudah_Equiano.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Life_of_Olaudah_Equiano.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Life_of_Olaudah_Equiano.jpg",
         "bytes": 79638,
         "sha256": "1d7dedae90408066264e49a909ef90d03685f561a95990ab7f370f8f139a7a78",
         "side": 600,
@@ -3013,7 +3659,7 @@
       "year_first_published": 1798,
       "language": "en",
       "asset": "The_Love_Letters_of_Mary_Wollstonecraft.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Love_Letters_of_Mary_Wollstonecraft.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Love_Letters_of_Mary_Wollstonecraft.sayfable",
       "mirrors": [],
       "bytes": 380321,
       "sha256": "d042f3d22fb6145a46466639c17f08f44fd9f4184a9b92502b8d35832bd75490",
@@ -3052,7 +3698,7 @@
       },
       "cover": {
         "asset": "The_Love_Letters_of_Mary_Wollstonecraft.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Love_Letters_of_Mary_Wollstonecraft.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Love_Letters_of_Mary_Wollstonecraft.jpg",
         "bytes": 40417,
         "sha256": "708116a1638719c50a3e2667bc12baa2491712d545d5cc2efefa5c8a6e29a6ea",
         "side": 600,
@@ -3070,7 +3716,7 @@
       "year_first_published": 1908,
       "language": "en",
       "asset": "The_Man_Who_Was_Thursday.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Man_Who_Was_Thursday.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Man_Who_Was_Thursday.sayfable",
       "mirrors": [],
       "bytes": 388455,
       "sha256": "c3bbf6947d74d616e45cf87db6d033809c42808fb2a5eb0c0a0e619c5ede1dd7",
@@ -3108,7 +3754,7 @@
       },
       "cover": {
         "asset": "The_Man_Who_Was_Thursday.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Man_Who_Was_Thursday.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Man_Who_Was_Thursday.jpg",
         "bytes": 35500,
         "sha256": "2b76bfeb632caf3d2f69db9891fa8244e67d3a42903fb5b11c3d690ea32ea86e",
         "side": 600,
@@ -3126,7 +3772,7 @@
       "year_first_published": 1883,
       "language": "en",
       "asset": "The_Merry_Adventures_of_Robin_Hood.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Merry_Adventures_of_Robin_Hood.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Merry_Adventures_of_Robin_Hood.sayfable",
       "mirrors": [],
       "bytes": 700537,
       "sha256": "92235e9d1d3a7ac4b594566f7fdd1a1d6677c6dba6d44ebcf540a6a96b336f4c",
@@ -3165,7 +3811,7 @@
       },
       "cover": {
         "asset": "The_Merry_Adventures_of_Robin_Hood.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Merry_Adventures_of_Robin_Hood.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Merry_Adventures_of_Robin_Hood.jpg",
         "bytes": 66665,
         "sha256": "7e35401de8f48ff7106d64b31db6991cd103cf1d6a2a56a4ab57a9dfffa9fade",
         "side": 600,
@@ -3183,7 +3829,7 @@
       "year_first_published": 1796,
       "language": "en",
       "asset": "The_Monk.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Monk.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Monk.sayfable",
       "mirrors": [],
       "bytes": 804201,
       "sha256": "9ee00d8d1bd942e1e54d3fd7f60bad5461fa1f53b69dd6777f985d6229776739",
@@ -3222,7 +3868,7 @@
       },
       "cover": {
         "asset": "The_Monk.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Monk.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Monk.jpg",
         "bytes": 62058,
         "sha256": "74dc89ee463693657bf39b796cf516f40461f142783d7695fad121c6b7366955",
         "side": 600,
@@ -3240,7 +3886,7 @@
       "year_first_published": 1794,
       "language": "en",
       "asset": "The_Mysteries_of_Udolpho.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Mysteries_of_Udolpho.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Mysteries_of_Udolpho.sayfable",
       "mirrors": [],
       "bytes": 1478946,
       "sha256": "79125d33bcbcec42145573d0f8eaf62e9708af64b2abd00d55ebd6cb8d2e83d1",
@@ -3279,7 +3925,7 @@
       },
       "cover": {
         "asset": "The_Mysteries_of_Udolpho.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Mysteries_of_Udolpho.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Mysteries_of_Udolpho.jpg",
         "bytes": 89715,
         "sha256": "4168461cec5f3e63357f6aad1b6108a9a7b82e68e69e5c6e1baa4834b08cf72a",
         "side": 600,
@@ -3297,7 +3943,7 @@
       "year_first_published": 1870,
       "language": "en",
       "asset": "The_Mystery_of_Edwin_Drood.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Mystery_of_Edwin_Drood.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Mystery_of_Edwin_Drood.sayfable",
       "mirrors": [],
       "bytes": 805758,
       "sha256": "0794425046217cde922e55860c02d4fc837f9c15549458a265d12ec6228d362e",
@@ -3335,7 +3981,7 @@
       },
       "cover": {
         "asset": "The_Mystery_of_Edwin_Drood.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Mystery_of_Edwin_Drood.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Mystery_of_Edwin_Drood.jpg",
         "bytes": 133461,
         "sha256": "e7e40dfdc5af6eabd93fcf9ac68d0b9e5f4a016d4d584193fa9fa4387f9a9c29",
         "side": 600,
@@ -3353,7 +3999,7 @@
       "year_first_published": 1838,
       "language": "en",
       "asset": "The_Narrative_of_Arthur_Gordon_Pym.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Narrative_of_Arthur_Gordon_Pym.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Narrative_of_Arthur_Gordon_Pym.sayfable",
       "mirrors": [],
       "bytes": 439328,
       "sha256": "eb84deb8a4c06456ad7591359c992258165f9909420af56dee8aa7c76408d774",
@@ -3392,7 +4038,7 @@
       },
       "cover": {
         "asset": "The_Narrative_of_Arthur_Gordon_Pym.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Narrative_of_Arthur_Gordon_Pym.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Narrative_of_Arthur_Gordon_Pym.jpg",
         "bytes": 74457,
         "sha256": "73cc4cf622ee7ce6ea235f4f65b4d5e17026edacd543c0a18491856b4a1045e5",
         "side": 600,
@@ -3404,13 +4050,81 @@
       }
     },
     {
+      "slug": "The_Phantom_of_the_Opera",
+      "title": "The Phantom of the Opera",
+      "author": "Gaston Leroux",
+      "year_first_published": 1910,
+      "language": "fr",
+      "asset": "The_Phantom_of_the_Opera.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Phantom_of_the_Opera.sayfable",
+      "mirrors": [],
+      "bytes": 1078900,
+      "sha256": "74a9430b7052049e830878f332e844003a5b788dc57fc928d2a966c2931b4d8f",
+      "counts": {
+        "chapters": 29,
+        "characters": 92,
+        "episodes": 203,
+        "paragraphs": 2746,
+        "speech_spans": 1785
+      },
+      "rights": {
+        "author_death": 1927,
+        "eu_public_domain_from": 1998,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2008,
+        "translator_death": 1921,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 504834,
+        "gutenberg_id": 175,
+        "sha256": "ee03c8f6775abdedb9d754205f9ff72201be99eac02a5d779dad665f6811f793",
+        "url": "https://www.gutenberg.org/ebooks/175"
+      },
+      "format_version": 3,
+      "genre": "gothic",
+      "shelves": [
+        "mystery",
+        "gothic",
+        "love"
+      ],
+      "summary": "Someone at the Paris Opera keeps Box Five for himself, writes letters to the managers and teaches a young soprano to sing. When Christine Daaé vanishes in the middle of a performance, Raoul goes after her into the cellars.",
+      "author_info": {
+        "name": "Gaston Leroux",
+        "born": 1868,
+        "died": 1927
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Le Fantôme de l’Opéra",
+      "translator": {
+        "name": "Alexander Teixeira de Mattos",
+        "born": 1865,
+        "died": 1921,
+        "year": 1911
+      },
+      "cover": {
+        "asset": "The_Phantom_of_the_Opera.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Phantom_of_the_Opera.jpg",
+        "bytes": 52221,
+        "sha256": "60e71c1aa7187713f17e46089572ac2bd8d5ace08b7ce3ba0dff6db6c16ed6f8",
+        "side": 600,
+        "credit": "Illustration by André Castaigne, 1911",
+        "artist": "André Castaigne",
+        "year": 1911,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:André_Castaigne_-_The_Phantom_of_the_Opera_-_She_staggered_swooning.jpg"
+      }
+    },
+    {
       "slug": "The_Picture_of_Dorian_Gray",
       "title": "The Picture of Dorian Gray",
       "author": "Oscar Wilde",
       "year_first_published": 1890,
       "language": "en",
       "asset": "The_Picture_of_Dorian_Gray.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Picture_of_Dorian_Gray.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Picture_of_Dorian_Gray.sayfable",
       "mirrors": [],
       "bytes": 533247,
       "sha256": "14f609a57bf4795b6c50ca68cdb671a10a1d89c5b22d119a3c080a1f277532e7",
@@ -3450,7 +4164,7 @@
       },
       "cover": {
         "asset": "The_Picture_of_Dorian_Gray.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Picture_of_Dorian_Gray.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Picture_of_Dorian_Gray.jpg",
         "bytes": 66735,
         "sha256": "abfcd38f4e5d7a569a1cd48c7e885390eb0bb7f64b196a6ef33026f0175dade4",
         "side": 600,
@@ -3468,7 +4182,7 @@
       "year_first_published": 1822,
       "language": "en",
       "asset": "The_Pirate.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Pirate.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Pirate.sayfable",
       "mirrors": [],
       "bytes": 1158529,
       "sha256": "306d55d66ed3b7e81fddb11982f47549fd311854aeeafa74d9b4bec51f7b1153",
@@ -3507,7 +4221,7 @@
       },
       "cover": {
         "asset": "The_Pirate.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Pirate.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Pirate.jpg",
         "bytes": 77677,
         "sha256": "fa9cadc30506aa2e5fc1bc76e6208b96e3e37a23689945a9d361d476a6d5bad5",
         "side": 600,
@@ -3525,7 +4239,7 @@
       "year_first_published": 1895,
       "language": "en",
       "asset": "The_Red_Badge_of_Courage.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Red_Badge_of_Courage.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Red_Badge_of_Courage.sayfable",
       "mirrors": [],
       "bytes": 296783,
       "sha256": "a403857d4d5bab5e7e6837f8050744a1aeeca57012046e9b5312a32d5067747a",
@@ -3565,7 +4279,7 @@
       },
       "cover": {
         "asset": "The_Red_Badge_of_Courage.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Red_Badge_of_Courage.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Red_Badge_of_Courage.jpg",
         "bytes": 33122,
         "sha256": "b1e3526d93c267c09e6400d3cae5e2c33fe0677e276a2099a184894223f905b7",
         "side": 600,
@@ -3577,13 +4291,80 @@
       }
     },
     {
+      "slug": "The_Romance_of_Tristan_and_Iseult",
+      "title": "The Romance of Tristan and Iseult",
+      "author": "Joseph Bédier",
+      "year_first_published": 1900,
+      "language": "fr",
+      "asset": "The_Romance_of_Tristan_and_Iseult.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Romance_of_Tristan_and_Iseult.sayfable",
+      "mirrors": [],
+      "bytes": 638559,
+      "sha256": "4477dc08cb80fa8aa908e03fd5838a596a756d0d4df09e95f7c466d3fb0eca1b",
+      "counts": {
+        "chapters": 19,
+        "characters": 101,
+        "episodes": 179,
+        "paragraphs": 969,
+        "speech_spans": 526
+      },
+      "rights": {
+        "author_death": 1938,
+        "eu_public_domain_from": 2024,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2034,
+        "translator_death": 1953,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 159060,
+        "gutenberg_id": 14244,
+        "sha256": "861763d46e9c7241df3c3b5a3b1d8b577d0f89e7f5bc5718bf6443085ef5214d",
+        "url": "https://www.gutenberg.org/ebooks/14244"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "tragedy",
+        "love"
+      ],
+      "summary": "Tristan crosses the sea to fetch a bride for his uncle, King Mark. On the way back the two of them drink a wine that was not meant for them.",
+      "author_info": {
+        "name": "Joseph Bédier",
+        "born": 1864,
+        "died": 1938
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Le Roman de Tristan et Iseut",
+      "translator": {
+        "name": "Hilaire Belloc",
+        "born": 1870,
+        "died": 1953,
+        "year": 1913
+      },
+      "cover": {
+        "asset": "The_Romance_of_Tristan_and_Iseult.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Romance_of_Tristan_and_Iseult.jpg",
+        "bytes": 71499,
+        "sha256": "b9089a312ac24b182510cd129e179287416a07ee389595e15637a0d4c320cf2e",
+        "side": 600,
+        "credit": "Tristram and Isolde, painting by Edmund Blair Leighton, 1907",
+        "artist": "Edmund Blair Leighton",
+        "year": 1907,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Edmund_Blair_Leighton_-_Tristram_and_Isolde_(Royal_Academy_of_Arts,_1907).jpg"
+      }
+    },
+    {
       "slug": "The_Scarlet_Letter",
       "title": "The Scarlet Letter",
       "author": "Nathaniel Hawthorne",
       "year_first_published": 1850,
       "language": "en",
       "asset": "The_Scarlet_Letter.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Scarlet_Letter.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Scarlet_Letter.sayfable",
       "mirrors": [],
       "bytes": 456887,
       "sha256": "0b7576171cf0910518e420edfccd3552cbce5554cd704cb7ed881795023ef98b",
@@ -3622,7 +4403,7 @@
       },
       "cover": {
         "asset": "The_Scarlet_Letter.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Scarlet_Letter.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Scarlet_Letter.jpg",
         "bytes": 56922,
         "sha256": "7225f574201e02f5648eabc4413258ff22e95ca22b624eb4eac3c8ef7aa9bfcc",
         "side": 600,
@@ -3640,7 +4421,7 @@
       "year_first_published": 1911,
       "language": "en",
       "asset": "The_Secret_Garden.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Secret_Garden.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Secret_Garden.sayfable",
       "mirrors": [],
       "bytes": 610831,
       "sha256": "47e557e09e26e949157c3d67b6d9463ec0aa170080b67ae7561106eb5002bdcd",
@@ -3679,7 +4460,7 @@
       },
       "cover": {
         "asset": "The_Secret_Garden.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Secret_Garden.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Secret_Garden.jpg",
         "bytes": 57697,
         "sha256": "40008c2d1e87c77ce445a0a51b37377eb42db54411ad73ec7661313e86331ca4",
         "side": 600,
@@ -3697,7 +4478,7 @@
       "year_first_published": 1937,
       "language": "en",
       "asset": "The_Shunned_House.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Shunned_House.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Shunned_House.sayfable",
       "mirrors": [],
       "bytes": 163673,
       "sha256": "b758ab2d75002e25d3b0578198cab37175444e4a1ec0e87bf3531dd81d4acce4",
@@ -3736,7 +4517,7 @@
       },
       "cover": {
         "asset": "The_Shunned_House.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Shunned_House.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Shunned_House.jpg",
         "bytes": 53774,
         "sha256": "bb1ad2e72d214976f7cecc809b3e6b62354b15a91b97991be8ae0c9bb06acd0e",
         "side": 600,
@@ -3754,7 +4535,7 @@
       "year_first_published": 1890,
       "language": "en",
       "asset": "The_Sign_of_the_Four.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Sign_of_the_Four.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Sign_of_the_Four.sayfable",
       "mirrors": [],
       "bytes": 356534,
       "sha256": "cc9160c73b162bc68e93767e3e628d182423c9b20a5076e69a21a59eb69304fb",
@@ -3793,7 +4574,7 @@
       },
       "cover": {
         "asset": "The_Sign_of_the_Four.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Sign_of_the_Four.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Sign_of_the_Four.jpg",
         "bytes": 54845,
         "sha256": "794ceddac85b05a857285294a1001112323a533dd7b42638ed46d3fb5c909666",
         "side": 600,
@@ -3811,7 +4592,7 @@
       "year_first_published": 1853,
       "language": "en",
       "asset": "The_Slaves_of_the_Padishah.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Slaves_of_the_Padishah.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Slaves_of_the_Padishah.sayfable",
       "mirrors": [],
       "bytes": 808976,
       "sha256": "4e6eac2f5daa6e638de23771448f2b1523c292c64f1a3fdffb22a72164454754",
@@ -3856,7 +4637,7 @@
       },
       "cover": {
         "asset": "The_Slaves_of_the_Padishah.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Slaves_of_the_Padishah.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Slaves_of_the_Padishah.jpg",
         "bytes": 71368,
         "sha256": "3b31c46f507fbdff451b4a94c1b7e120b964260641772af973fb3bdcbc67fc1f",
         "side": 600,
@@ -3868,13 +4649,79 @@
       }
     },
     {
+      "slug": "The_Song_of_the_Blood_Red_Flower",
+      "title": "The Song of the Blood-Red Flower",
+      "author": "Johannes Linnankoski",
+      "year_first_published": 1905,
+      "language": "fi",
+      "asset": "The_Song_of_the_Blood_Red_Flower.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Song_of_the_Blood_Red_Flower.sayfable",
+      "mirrors": [],
+      "bytes": 955695,
+      "sha256": "0456b575e6c86a92362e1e817c2f316ae009464a77dc23d471c1ec948700d018",
+      "counts": {
+        "chapters": 33,
+        "characters": 121,
+        "episodes": 158,
+        "paragraphs": 2802,
+        "speech_spans": 2179
+      },
+      "rights": {
+        "author_death": 1913,
+        "eu_public_domain_from": 2000,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 2010,
+        "translator_death": 1929,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 379603,
+        "gutenberg_id": 12935,
+        "sha256": "80789d2e4435455c961ef74bdae318c092deb907365713e94616b6b5ecc7a355",
+        "url": "https://www.gutenberg.org/ebooks/12935"
+      },
+      "format_version": 3,
+      "genre": "love",
+      "shelves": [
+        "rebirth",
+        "love"
+      ],
+      "summary": "Olof leaves his father's farm over a servant girl and goes down the rivers with the log drivers. At every village there is another girl and another name for her, until he goes back to look for one of them.",
+      "author_info": {
+        "name": "Johannes Linnankoski",
+        "born": 1869,
+        "died": 1913
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Laulu tulipunaisesta kukasta",
+      "translator": {
+        "name": "W. Worster",
+        "died": 1929,
+        "year": 1920
+      },
+      "cover": {
+        "asset": "The_Song_of_the_Blood_Red_Flower.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Song_of_the_Blood_Red_Flower.jpg",
+        "bytes": 60801,
+        "sha256": "9087a0464398f27c38d9666596ea80950d9156894cae688753c7108a5ba8d2c3",
+        "side": 600,
+        "credit": "Cover of the 1921 American edition",
+        "artist": null,
+        "year": 1921,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Thesongofthebloodredflower_1921.jpg"
+      }
+    },
+    {
       "slug": "The_Sorrows_of_Young_Werther",
       "title": "The Sorrows of Young Werther",
       "author": "Johann Wolfgang von Goethe",
       "year_first_published": 1774,
       "language": "en",
       "asset": "The_Sorrows_of_Young_Werther.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Sorrows_of_Young_Werther.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Sorrows_of_Young_Werther.sayfable",
       "mirrors": [],
       "bytes": 295315,
       "sha256": "67df1c4ead1f6cd6595aaeb1e0c36371ebfb71db3b8b52fd3ab6229f97bdd785",
@@ -3917,7 +4764,7 @@
       },
       "cover": {
         "asset": "The_Sorrows_of_Young_Werther.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Sorrows_of_Young_Werther.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Sorrows_of_Young_Werther.jpg",
         "bytes": 48471,
         "sha256": "ee55cf809657033adc72f823341ed08403e022276b8561dee07ac66209e7eca3",
         "side": 600,
@@ -3929,13 +4776,74 @@
       }
     },
     {
+      "slug": "The_Three_Musketeers",
+      "title": "The Three Musketeers",
+      "author": "Alexandre Dumas",
+      "year_first_published": 1844,
+      "language": "fr",
+      "asset": "The_Three_Musketeers.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Three_Musketeers.sayfable",
+      "mirrors": [],
+      "bytes": 2647313,
+      "sha256": "d568d037b4f03c39369dc26b60b98db7475997e40f7564667d49ce9e755bb8e5",
+      "counts": {
+        "chapters": 69,
+        "characters": 208,
+        "episodes": 500,
+        "paragraphs": 8691,
+        "speech_spans": 7895
+      },
+      "rights": {
+        "author_death": 1888,
+        "eu_public_domain_from": 1959,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1969,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 1388843,
+        "gutenberg_id": 1257,
+        "sha256": "1682d060845717283d22462d1d884f79c2741ecdba3cfe5ceed700602ccf0e75",
+        "url": "https://www.gutenberg.org/ebooks/1257"
+      },
+      "format_version": 3,
+      "genre": "adventure",
+      "shelves": [
+        "rags_to_riches",
+        "adventure"
+      ],
+      "summary": "D'Artagnan rides into Paris with a yellow horse and a letter of introduction, loses the letter, and earns three duels on his first day. His three opponents become his friends.",
+      "author_info": {
+        "name": "Alexandre Dumas",
+        "born": 1802,
+        "died": 1870
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Les trois mousquetaires",
+      "cover": {
+        "asset": "The_Three_Musketeers.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Three_Musketeers.jpg",
+        "bytes": 75092,
+        "sha256": "4dba228131060060793fbb4006da7b924a117386499d5775134ff4bf75376638",
+        "side": 600,
+        "credit": "Athos, engraving by Octave Jahyer, 1846",
+        "artist": "Octave Jahyer",
+        "year": 1846,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Athos_-_Les_Trois_Mousquetaires_(1846).jpg"
+      }
+    },
+    {
       "slug": "The_Time_Machine",
       "title": "The Time Machine",
       "author": "H. G. Wells",
       "year_first_published": 1895,
       "language": "en",
       "asset": "The_Time_Machine.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Time_Machine.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Time_Machine.sayfable",
       "mirrors": [],
       "bytes": 316428,
       "sha256": "a4c309acecf2f967c57f2d524db90815b4d21568bbdb9e51bbdaf819bd85f52c",
@@ -3975,7 +4883,7 @@
       },
       "cover": {
         "asset": "The_Time_Machine.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Time_Machine.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Time_Machine.jpg",
         "bytes": 58785,
         "sha256": "1c9befe178de5b283f9672c0f2bc9188c60dd2da21d7a21f4ffea201617e377e",
         "side": 600,
@@ -3993,7 +4901,7 @@
       "year_first_published": 1898,
       "language": "en",
       "asset": "The_Turn_of_the_Screw.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Turn_of_the_Screw.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Turn_of_the_Screw.sayfable",
       "mirrors": [],
       "bytes": 315810,
       "sha256": "d065b1c9615097e551e57ba511b80347e637f433f63c6de8b8c5c5fcb630301b",
@@ -4033,7 +4941,7 @@
       },
       "cover": {
         "asset": "The_Turn_of_the_Screw.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Turn_of_the_Screw.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Turn_of_the_Screw.jpg",
         "bytes": 58816,
         "sha256": "c0f4ab06fdcf869b8cda50de0e161c5e46d17bb0feaa22235366179286a729ce",
         "side": 600,
@@ -4051,7 +4959,7 @@
       "year_first_published": 1898,
       "language": "en",
       "asset": "The_War_of_the_Worlds.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_War_of_the_Worlds.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_War_of_the_Worlds.sayfable",
       "mirrors": [],
       "bytes": 374376,
       "sha256": "f86c14771d6030dd951a2ea1a18e65e8cb717fe324a6613f0ff984d5dd859de7",
@@ -4091,7 +4999,7 @@
       },
       "cover": {
         "asset": "The_War_of_the_Worlds.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_War_of_the_Worlds.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_War_of_the_Worlds.jpg",
         "bytes": 63540,
         "sha256": "5acf53258aa909721c9fdad2c46e0c951c73ddbe4ff5d0f98de19a57a8a6138d",
         "side": 600,
@@ -4109,7 +5017,7 @@
       "year_first_published": 1908,
       "language": "en",
       "asset": "The_Wind_in_the_Willows.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Wind_in_the_Willows.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Wind_in_the_Willows.sayfable",
       "mirrors": [],
       "bytes": 477217,
       "sha256": "168d720e7a906b5bd4fbfd84ed2562b5c0133f4b5019eb6bc0b2ae6e6b0fad1f",
@@ -4148,7 +5056,7 @@
       },
       "cover": {
         "asset": "The_Wind_in_the_Willows.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Wind_in_the_Willows.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Wind_in_the_Willows.jpg",
         "bytes": 74808,
         "sha256": "3873bbb00c807c1ddd2bf4d7840be39c170b39859197d88fe1a341b1bae74704",
         "side": 600,
@@ -4166,7 +5074,7 @@
       "year_first_published": 1900,
       "language": "en",
       "asset": "The_Wonderful_Wizard_of_Oz.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Wonderful_Wizard_of_Oz.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Wonderful_Wizard_of_Oz.sayfable",
       "mirrors": [],
       "bytes": 453139,
       "sha256": "63ae42620fbb67a1de8bf4ff6854229fe3fbe84e8f7fd1c74c3f828aec734066",
@@ -4205,7 +5113,7 @@
       },
       "cover": {
         "asset": "The_Wonderful_Wizard_of_Oz.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/The_Wonderful_Wizard_of_Oz.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/The_Wonderful_Wizard_of_Oz.jpg",
         "bytes": 85724,
         "sha256": "9c738a19ff728a207dc7223346d911345e5b92ddf36492c2056a7e9487deedd4",
         "side": 600,
@@ -4223,7 +5131,7 @@
       "year_first_published": 1920,
       "language": "en",
       "asset": "Thuvia_Maid_of_Mars.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Thuvia_Maid_of_Mars.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Thuvia_Maid_of_Mars.sayfable",
       "mirrors": [],
       "bytes": 322690,
       "sha256": "7dce7e0103be033236d59c59d87dbb9ee489ad7271eab0527bf37ab4c6de9f7f",
@@ -4263,7 +5171,7 @@
       },
       "cover": {
         "asset": "Thuvia_Maid_of_Mars.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Thuvia_Maid_of_Mars.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Thuvia_Maid_of_Mars.jpg",
         "bytes": 53650,
         "sha256": "f275a64ea0b2963f2c1c86e379be191fd3c5ccf749f62017ce719d7a3023495a",
         "side": 600,
@@ -4281,7 +5189,7 @@
       "year_first_published": 1883,
       "language": "en",
       "asset": "Treasure_Island.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Treasure_Island.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Treasure_Island.sayfable",
       "mirrors": [],
       "bytes": 483627,
       "sha256": "242524db89e16f843054a5f55e013fd3c1a41d8d8033cba43c65bb24f8aa675b",
@@ -4321,7 +5229,7 @@
       },
       "cover": {
         "asset": "Treasure_Island.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Treasure_Island.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Treasure_Island.jpg",
         "bytes": 57369,
         "sha256": "d5f91665a8a7212d4c58a97396a1c41955cb65d15f5335c5b34359b7d0491bd0",
         "side": 600,
@@ -4333,13 +5241,75 @@
       }
     },
     {
+      "slug": "Twenty_Thousand_Leagues_under_the_Sea",
+      "title": "Twenty Thousand Leagues under the Sea",
+      "author": "Jules Verne",
+      "year_first_published": 1870,
+      "language": "fr",
+      "asset": "Twenty_Thousand_Leagues_under_the_Sea.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Twenty_Thousand_Leagues_under_the_Sea.sayfable",
+      "mirrors": [],
+      "bytes": 1643723,
+      "sha256": "1e47ddf3728d2601d8284d37ce8a17389c6a66919857bcd18e030404ac01450a",
+      "counts": {
+        "chapters": 47,
+        "characters": 82,
+        "episodes": 343,
+        "paragraphs": 3544,
+        "speech_spans": 2424
+      },
+      "rights": {
+        "author_death": 1905,
+        "eu_public_domain_from": 1976,
+        "jurisdiction": "US+EU+UK",
+        "spain_public_domain_from": 1986,
+        "translator_death": null,
+        "us_public_domain": true
+      },
+      "source": {
+        "bytes": 638511,
+        "gutenberg_id": 164,
+        "sha256": "3562e063ad9027725d1feb2f945e86a0a90804a8ab19f8cb272884c436ebc34f",
+        "url": "https://www.gutenberg.org/ebooks/164"
+      },
+      "format_version": 3,
+      "genre": "scifi",
+      "shelves": [
+        "voyage_and_return",
+        "scifi",
+        "adventure"
+      ],
+      "summary": "Ships report a sea monster faster than any steamer. Professor Aronnax joins the hunt and finds himself a guest who may never leave, aboard the Nautilus of Captain Nemo.",
+      "author_info": {
+        "name": "Jules Verne",
+        "born": 1828,
+        "died": 1905
+      },
+      "editions": [
+        "en"
+      ],
+      "original_title": "Vingt mille lieues sous les mers",
+      "cover": {
+        "asset": "Twenty_Thousand_Leagues_under_the_Sea.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Twenty_Thousand_Leagues_under_the_Sea.jpg",
+        "bytes": 118462,
+        "sha256": "b8b03c1f28597820291c86abc3f1195b07244979cc2d6dc695c4a5a3ece0c929",
+        "side": 600,
+        "credit": "Illustration by Alphonse de Neuville and Édouard Riou, Hetzel edition, 1870",
+        "artist": "Alphonse de Neuville and Édouard Riou",
+        "year": 1870,
+        "license": "Public domain",
+        "source_page": "https://commons.wikimedia.org/wiki/File:20000_squid_Nautilus_viewbay.jpg"
+      }
+    },
+    {
       "slug": "Wuthering_Heights",
       "title": "Wuthering Heights",
       "author": "Emily Bronte",
       "year_first_published": 1847,
       "language": "en",
       "asset": "Wuthering_Heights.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Wuthering_Heights.sayfable",
+      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Wuthering_Heights.sayfable",
       "mirrors": [],
       "bytes": 784922,
       "sha256": "e8675f676a12e4f05c7067088574d4042274e58c470e654c31e66c433f67d101",
@@ -4380,7 +5350,7 @@
       },
       "cover": {
         "asset": "Wuthering_Heights.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v5/Wuthering_Heights.jpg",
+        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v6/Wuthering_Heights.jpg",
         "bytes": 59336,
         "sha256": "17da3664076ef17e262f6d4d0fdc06df8dce16041cd7a42ed8e143476b180904",
         "side": 600,

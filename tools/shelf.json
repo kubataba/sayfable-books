@@ -1675,6 +1675,398 @@
     "love",
     "tragedy"
    ]
+  },
+  "The_Phantom_of_the_Opera": {
+   "genre": "gothic",
+   "title": "The Phantom of the Opera",
+   "author": {
+    "name": "Gaston Leroux",
+    "born": 1868,
+    "died": 1927
+   },
+   "summary": "Someone at the Paris Opera keeps Box Five for himself, writes letters to the managers and teaches a young soprano to sing. When Christine Daaé vanishes in the middle of a performance, Raoul goes after her into the cellars.",
+   "cover": {
+    "ready": "The_Phantom_of_the_Opera.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:André_Castaigne_-_The_Phantom_of_the_Opera_-_She_staggered_swooning.jpg",
+    "artist": "André Castaigne",
+    "artist_died": 1929,
+    "year": 1911,
+    "credit": "Illustration by André Castaigne, 1911"
+   },
+   "shelves": [
+    "mystery",
+    "gothic",
+    "love"
+   ],
+   "translator": {
+    "name": "Alexander Teixeira de Mattos",
+    "born": 1865,
+    "died": 1921,
+    "year": 1911
+   }
+  },
+  "Max_Havelaar": {
+   "genre": "classics",
+   "title": "Max Havelaar",
+   "author": {
+    "name": "Multatuli",
+    "born": 1820,
+    "died": 1887
+   },
+   "summary": "A Dutch official in Java sees the villagers robbed under the colony's own rule and demands justice for them. The papers reach an Amsterdam coffee broker, who would much rather have a book about coffee.",
+   "cover": {
+    "ready": "Max_Havelaar.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Omslag_eerste_druk_max_havelaar_1860.jpg",
+    "year": 1860,
+    "credit": "Cover of the first edition, 1860"
+   },
+   "shelves": [
+    "rebellion"
+   ],
+   "translator": {
+    "name": "Alphonse Nahuijs",
+    "year": 1868
+   }
+  },
+  "Cuore": {
+   "genre": "classics",
+   "title": "Cuore",
+   "author": {
+    "name": "Edmondo De Amicis",
+    "born": 1846,
+    "died": 1908
+   },
+   "summary": "A school year in Turin, in a boy's own diary: his classmates and teachers, the letters his parents leave for him, and a story a month about a brave child, copied out in class.",
+   "cover": {
+    "ready": "Cuore.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Amicis_Cuore_Titel.jpg",
+    "credit": "Cover of an Italian illustrated edition"
+   },
+   "shelves": [
+    "growing",
+    "collection"
+   ],
+   "translator": {
+    "name": "Isabel F. Hapgood",
+    "born": 1851,
+    "died": 1928
+   }
+  },
+  "Twenty_Thousand_Leagues_under_the_Sea": {
+   "genre": "scifi",
+   "title": "Twenty Thousand Leagues under the Sea",
+   "author": {
+    "name": "Jules Verne",
+    "born": 1828,
+    "died": 1905
+   },
+   "summary": "Ships report a sea monster faster than any steamer. Professor Aronnax joins the hunt and finds himself a guest who may never leave, aboard the Nautilus of Captain Nemo.",
+   "cover": {
+    "ready": "Twenty_Thousand_Leagues_under_the_Sea.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:20000_squid_Nautilus_viewbay.jpg",
+    "artist": "Alphonse de Neuville and Édouard Riou",
+    "artist_died": 1900,
+    "year": 1870,
+    "credit": "Illustration by Alphonse de Neuville and Édouard Riou, Hetzel edition, 1870"
+   },
+   "shelves": [
+    "voyage_and_return",
+    "scifi",
+    "adventure"
+   ]
+  },
+  "Around_the_World_in_Eighty_Days": {
+   "genre": "adventure",
+   "title": "Around the World in Eighty Days",
+   "author": {
+    "name": "Jules Verne",
+    "born": 1828,
+    "died": 1905
+   },
+   "summary": "Phileas Fogg bets half his fortune at the Reform Club that he can circle the globe in eighty days, and leaves the same evening. A detective who takes him for a bank robber follows.",
+   "cover": {
+    "ready": "Around_the_World_in_Eighty_Days.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Around_the_World_in_Eighty_Days_-_book_cover_(139390140).jpg",
+    "artist": "Léon Benett",
+    "artist_died": 1916,
+    "year": 1874,
+    "credit": "Illustration by Léon Benett, 1874 edition"
+   },
+   "shelves": [
+    "quest",
+    "adventure"
+   ],
+   "translator": {
+    "name": "George Makepeace Towle",
+    "born": 1841,
+    "died": 1893
+   }
+  },
+  "Arsene_Lupin": {
+   "genre": "mystery",
+   "title": "The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar",
+   "author": {
+    "name": "Maurice Leblanc",
+    "born": 1864,
+    "died": 1941
+   },
+   "summary": "Nine stories about the thief who is arrested in the first of them and goes on working from his cell. He leaves his card, sends letters to the newspapers and, once, meets an English detective.",
+   "cover": {
+    "ready": "Arsene_Lupin.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Arsene_Lupin_1907_French_edition.jpg",
+    "artist": "Henri Goussé",
+    "year": 1907,
+    "credit": "Cover of the French edition, drawing by Henri Goussé"
+   },
+   "shelves": [
+    "mystery",
+    "collection"
+   ],
+   "translator": {
+    "name": "George Morehead"
+   }
+  },
+  "Candide": {
+   "genre": "classics",
+   "title": "Candide, or Optimism",
+   "author": {
+    "name": "Voltaire",
+    "born": 1694,
+    "died": 1778
+   },
+   "summary": "Candide has been taught that all is for the best in the best of worlds. Then he is thrown out of the castle, and war, shipwreck, an earthquake and the Inquisition examine the lesson.",
+   "cover": {
+    "ready": "Candide.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Voltaire_-_Candide_-_Delignon_-_Moreau.jpg",
+    "artist": "Jean-Louis Delignon after Jean-Michel Moreau",
+    "artist_died": 1814,
+    "credit": "Engraving by Jean-Louis Delignon after Jean-Michel Moreau"
+   },
+   "shelves": [
+    "quest",
+    "comedy"
+   ]
+  },
+  "Hunger": {
+   "genre": "classics",
+   "title": "Hunger",
+   "author": {
+    "name": "Knut Hamsun",
+    "born": 1859,
+    "died": 1952
+   },
+   "summary": "A young writer walks the streets of Kristiania with nothing to eat. He pawns his waistcoat, gives the money away, and watches his own mind as hunger changes it.",
+   "cover": {
+    "ready": "Hunger.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Struggle_for_Survival_-_NG.M.00348_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "artist": "Christian Krohg",
+    "artist_died": 1925,
+    "year": 1889,
+    "credit": "Struggle for Survival, painting by Christian Krohg, 1889"
+   },
+   "shelves": [
+    "tragedy"
+   ],
+   "translator": {
+    "name": "George Egerton",
+    "born": 1859,
+    "died": 1945
+   }
+  },
+  "A_Journey_to_the_Centre_of_the_Earth": {
+   "genre": "scifi",
+   "title": "A Journey to the Centre of the Earth",
+   "author": {
+    "name": "Jules Verne",
+    "born": 1828,
+    "died": 1905
+   },
+   "summary": "A scrap of runes falls out of an old book, and Professor Lidenbrock packs for Iceland. His nephew Axel, who would rather stay at home, tells what they found under the volcano.",
+   "cover": {
+    "ready": "A_Journey_to_the_Centre_of_the_Earth.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Voyage_au_centre_de_la_Terre_1867_(140965323).jpg",
+    "artist": "Édouard Riou",
+    "artist_died": 1900,
+    "year": 1867,
+    "credit": "Illustration by Édouard Riou, Hetzel edition, 1867"
+   },
+   "shelves": [
+    "quest",
+    "scifi",
+    "adventure"
+   ],
+   "translator": {
+    "name": "F. A. Malleson",
+    "died": 1897,
+    "year": 1877
+   }
+  },
+  "Madame_Bovary": {
+   "genre": "classics",
+   "title": "Madame Bovary",
+   "author": {
+    "name": "Gustave Flaubert",
+    "born": 1821,
+    "died": 1880
+   },
+   "summary": "Emma marries a kind country doctor and waits for the life she has read about in novels. It does not come, so she goes looking for it, first in love and then in the draper's shop.",
+   "cover": {
+    "ready": "Madame_Bovary.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Alfred_de_Richemont_-_Madame_Bovary_-_Emma_Bovary_et_Rodolphe.jpg",
+    "artist": "Carlo Chessa after Alfred de Richemont",
+    "artist_died": 1912,
+    "year": 1905,
+    "credit": "Etching by Carlo Chessa after Alfred de Richemont, 1905"
+   },
+   "shelves": [
+    "tragedy",
+    "love"
+   ],
+   "translator": {
+    "name": "Eleanor Marx-Aveling",
+    "born": 1855,
+    "died": 1898,
+    "year": 1886
+   }
+  },
+  "Notre_Dame_de_Paris": {
+   "genre": "classics",
+   "title": "Notre-Dame de Paris",
+   "author": {
+    "name": "Victor Hugo",
+    "born": 1802,
+    "died": 1885
+   },
+   "summary": "Paris, 1482. The bell-ringer, the archdeacon and a captain of the archers all look at the same dancer, Esmeralda, in the square before the cathedral.",
+   "cover": {
+    "ready": "Notre_Dame_de_Paris.jpg",
+    "license": "CC0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:La_Esmeralda_(Notre-Dame_de_Paris),_2013.0.26.jpg",
+    "artist": "Agricol Benard",
+    "artist_died": 1935,
+    "credit": "La Esmeralda, engraving by Agricol Benard; Paris Musées, Maison de Victor Hugo"
+   },
+   "shelves": [
+    "tragedy",
+    "gothic",
+    "love"
+   ],
+   "translator": {
+    "name": "Isabel F. Hapgood",
+    "born": 1851,
+    "died": 1928
+   }
+  },
+  "Pinocchio": {
+   "genre": "adventure",
+   "title": "The Adventures of Pinocchio",
+   "author": {
+    "name": "Carlo Collodi",
+    "born": 1826,
+    "died": 1890
+   },
+   "summary": "Geppetto carves a puppet from a talking piece of wood, and it runs away before it is finished. School, the theatre, the Field of Miracles and the Land of Toys follow, and the wish to be a real boy.",
+   "cover": {
+    "ready": "Pinocchio.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Pinocchio.jpg",
+    "artist": "Enrico Mazzanti",
+    "artist_died": 1910,
+    "year": 1883,
+    "credit": "Illustration by Enrico Mazzanti, 1883, coloured later"
+   },
+   "shelves": [
+    "rebirth",
+    "fairy",
+    "growing"
+   ]
+  },
+  "The_Romance_of_Tristan_and_Iseult": {
+   "genre": "love",
+   "title": "The Romance of Tristan and Iseult",
+   "author": {
+    "name": "Joseph Bédier",
+    "born": 1864,
+    "died": 1938
+   },
+   "summary": "Tristan crosses the sea to fetch a bride for his uncle, King Mark. On the way back the two of them drink a wine that was not meant for them.",
+   "cover": {
+    "ready": "The_Romance_of_Tristan_and_Iseult.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Edmund_Blair_Leighton_-_Tristram_and_Isolde_(Royal_Academy_of_Arts,_1907).jpg",
+    "artist": "Edmund Blair Leighton",
+    "artist_died": 1922,
+    "year": 1907,
+    "credit": "Tristram and Isolde, painting by Edmund Blair Leighton, 1907"
+   },
+   "shelves": [
+    "tragedy",
+    "love"
+   ],
+   "translator": {
+    "name": "Hilaire Belloc",
+    "born": 1870,
+    "died": 1953,
+    "year": 1913
+   }
+  },
+  "The_Song_of_the_Blood_Red_Flower": {
+   "genre": "love",
+   "title": "The Song of the Blood-Red Flower",
+   "author": {
+    "name": "Johannes Linnankoski",
+    "born": 1869,
+    "died": 1913
+   },
+   "summary": "Olof leaves his father's farm over a servant girl and goes down the rivers with the log drivers. At every village there is another girl and another name for her, until he goes back to look for one of them.",
+   "cover": {
+    "ready": "The_Song_of_the_Blood_Red_Flower.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Thesongofthebloodredflower_1921.jpg",
+    "year": 1921,
+    "credit": "Cover of the 1921 American edition"
+   },
+   "shelves": [
+    "rebirth",
+    "love"
+   ],
+   "translator": {
+    "name": "W. Worster",
+    "died": 1929,
+    "year": 1920
+   }
+  },
+  "The_Three_Musketeers": {
+   "genre": "adventure",
+   "title": "The Three Musketeers",
+   "author": {
+    "name": "Alexandre Dumas",
+    "born": 1802,
+    "died": 1870
+   },
+   "summary": "D'Artagnan rides into Paris with a yellow horse and a letter of introduction, loses the letter, and earns three duels on his first day. His three opponents become his friends.",
+   "cover": {
+    "ready": "The_Three_Musketeers.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Athos_-_Les_Trois_Mousquetaires_(1846).jpg",
+    "artist": "Octave Jahyer",
+    "year": 1846,
+    "credit": "Athos, engraving by Octave Jahyer, 1846"
+   },
+   "shelves": [
+    "rags_to_riches",
+    "adventure"
+   ]
   }
  },
  "shelves": [
