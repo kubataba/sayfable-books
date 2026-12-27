@@ -111,6 +111,7 @@
    ]
   },
   "Tess_of_the_dUrbervilles": {
+   "title": "Tess of the d’Urbervilles",
    "genre": "love",
    "author": {
     "name": "Thomas Hardy",
@@ -722,6 +723,7 @@
    ]
   },
   "Alices_Adventures_in_Wonderland": {
+   "title": "Alice’s Adventures in Wonderland",
    "genre": "classics",
    "author": {
     "name": "Lewis Carroll",
@@ -1440,6 +1442,7 @@
    ]
   },
   "Andersens_Fairy_Tales": {
+   "title": "Andersen’s Fairy Tales",
    "genre": "classics",
    "author": {
     "name": "Hans Christian Andersen",
@@ -2067,6 +2070,135 @@
     "rags_to_riches",
     "adventure"
    ]
+  },
+  "Quo_Vadis": {
+   "genre": "classics",
+   "title": "Quo Vadis",
+   "author": {
+    "name": "Henryk Sienkiewicz",
+    "born": 1846,
+    "died": 1916
+   },
+   "summary": "A young Roman tribune wants a Christian girl and tries to take her by force. Losing her changes him, while Nero looks for someone to blame for the burning of Rome.",
+   "cover": {
+    "ready": "Quo_Vadis.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Siemiradzki_Christian_Dirce.jpg",
+    "artist": "Henryk Siemiradzki",
+    "artist_died": 1902,
+    "year": 1897,
+    "credit": "A Christian Dirce, painting by Henryk Siemiradzki, 1897"
+   },
+   "shelves": [
+    "rebirth",
+    "love"
+   ],
+   "translator": {
+    "name": "Jeremiah Curtin",
+    "born": 1835,
+    "died": 1906
+   }
+  },
+  "The_Wonderful_Adventures_of_Nils": {
+   "genre": "adventure",
+   "title": "The Wonderful Adventures of Nils",
+   "author": {
+    "name": "Selma Lagerlöf",
+    "born": 1858,
+    "died": 1940
+   },
+   "summary": "A lazy farm boy plays a trick on an elf and is made as small as a thumb. On the back of a white gander he follows the wild geese across the whole of Sweden.",
+   "cover": {
+    "ready": "The_Wonderful_Adventures_of_Nils.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Niels_Holgersens_vidunderlige_Rejse_omslagsillustration.jpg",
+    "artist": "Gerhard Heilmann",
+    "artist_died": 1946,
+    "year": 1910,
+    "credit": "Cover illustration by Gerhard Heilmann, Danish edition, 1910"
+   },
+   "shelves": [
+    "voyage_and_return",
+    "fairy",
+    "adventure"
+   ],
+   "translator": {
+    "name": "Velma Swanston Howard",
+    "born": 1868,
+    "died": 1937
+   }
+  },
+  "Twenty_Years_After": {
+   "genre": "adventure",
+   "title": "Twenty Years After",
+   "author": {
+    "name": "Alexandre Dumas",
+    "born": 1802,
+    "died": 1870
+   },
+   "summary": "D'Artagnan is still a lieutenant when Mazarin sends him to find his three old friends. Civil war has put them on different sides, and Milady's son is looking for them too.",
+   "cover": {
+    "ready": "Twenty_Years_After.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Vingt_ans_après_par_Alexandre_Dumas_-_La_Petite_Presse.jpg",
+    "artist": "A. F.",
+    "year": 1879,
+    "credit": "Poster for La Petite Presse, 1879"
+   },
+   "shelves": [
+    "quest",
+    "adventure"
+   ]
+  },
+  "The_Count_of_Monte_Cristo": {
+   "genre": "adventure",
+   "title": "The Count of Monte Cristo",
+   "author": {
+    "name": "Alexandre Dumas",
+    "born": 1802,
+    "died": 1870
+   },
+   "summary": "On the day of his betrothal a young sailor is denounced and buried alive in an island prison. Years later a very rich count arrives in Paris, and he has forgotten nothing.",
+   "cover": {
+    "ready": "The_Count_of_Monte_Cristo.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Albert_de_Morcerf.jpg",
+    "artist": "Masson after Paul Gavarni",
+    "artist_died": 1866,
+    "credit": "Albert de Morcerf, engraving by Masson after Paul Gavarni"
+   },
+   "shelves": [
+    "rags_to_riches",
+    "adventure"
+   ]
+  },
+  "Don_Quixote": {
+   "genre": "classics",
+   "title": "Don Quixote",
+   "author": {
+    "name": "Miguel de Cervantes",
+    "born": 1547,
+    "died": 1616
+   },
+   "summary": "A country gentleman has read too many tales of knights and rides out to be one, on a worn-out horse, with a farmer beside him who sees windmills where his master sees giants.",
+   "cover": {
+    "ready": "Don_Quixote.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Don_Quijote_Illustration_by_Gustave_Dore_VII.jpg",
+    "artist": "Gustave Doré",
+    "artist_died": 1883,
+    "year": 1863,
+    "credit": "Illustration by Gustave Doré, engraved by Héliodore Pisan, 1863"
+   },
+   "shelves": [
+    "quest",
+    "adventure"
+   ],
+   "translator": {
+    "name": "John Ormsby",
+    "born": 1829,
+    "died": 1895
+   }
   }
  },
  "shelves": [
