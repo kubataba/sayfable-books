@@ -90,6 +90,8 @@ def main() -> int:
         original = info.get("original_title") or info["title"]
         if original.replace("'", "’") != book["title"].replace("'", "’"):
             book["original_title"] = original
+        if "original_author" in card:                    # the author in the letters of the original: the shelf's search and card
+            book["original_author"] = card["original_author"]
         if "translator" in card:
             book["translator"] = card["translator"]
         book["cover"] = {"asset": jpg.name, "url": url(jpg.name), "bytes": len(picture), "sha256": digest(picture),

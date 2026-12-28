@@ -391,7 +391,8 @@
    },
    "shelves": [
     "rebirth"
-   ]
+   ],
+   "original_author": "Фёдор Достоевский"
   },
   "Moby_Dick": {
    "genre": "classics",
@@ -1735,7 +1736,7 @@
   },
   "Cuore": {
    "genre": "classics",
-   "title": "Cuore",
+   "title": "Heart (Cuore)",
    "author": {
     "name": "Edmondo De Amicis",
     "born": 1846,
@@ -1944,7 +1945,7 @@
   },
   "Notre_Dame_de_Paris": {
    "genre": "classics",
-   "title": "Notre-Dame de Paris",
+   "title": "The Hunchback of Notre-Dame",
    "author": {
     "name": "Victor Hugo",
     "born": 1802,
@@ -2255,7 +2256,8 @@
     "name": "Constance Garnett",
     "born": 1861,
     "died": 1946
-   }
+   },
+   "original_author": "Лев Толстой"
   }
  },
  "shelves": [
