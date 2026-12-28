@@ -1,20 +1,20 @@
 # sayfable-books
 
-**95 public-domain books, marked up for reading aloud** in the
+**100 public-domain books, marked up for reading aloud** in the
 [SayFable](https://testflight.apple.com/join/XGvKd4Xs) app for iPhone: scenes, speakers, cast, narrators, places
-and moods. *A Christmas Carol* comes in English and in 30 translations; 20 books come in their original language
-with an English translation beside it.
+and moods. *A Christmas Carol* comes in English and in 30 translations; 25 books come in their original language
+with an English translation beside it, and two novels by Mark Twain with a Russian one.
 
 ```
-Books  95   ·   201,923 paragraphs   ·   22,598 scenes   ·   13,084 characters
-             191,967 speech spans   ·   85.6 MB for the whole set
+Books  100  ·   230,620 paragraphs   ·   25,333 scenes   ·   14,822 characters
+             208,036 speech spans   ·   100.4 MB for the whole set
 ```
 
 **Two lines of releases, and they are not the same thing:**
 
-| | `books-v7` (current) | `books-v1` – `books-v3` |
+| | `books-v8` (current) | `books-v1` – `books-v3` |
 |---|---|---|
-| books | 95 | 31 |
+| books | 100 | 31 |
 | format | `.sayfable` v2: `manifest.json` and the cover are open, text and markup are **sealed for the app** | `.sayfable` v1: open, described below |
 | for | readers of the SayFable app | anyone: research, other readers, reuse under CC BY 4.0 |
 
@@ -180,23 +180,27 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 
 | Book | Author | Year | PG | Ch | Paragraphs | Scenes | Cast | Speech | Size | Jurisdiction |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Adventures of Huckleberry Finn | Mark Twain | 1884 | 76 | 43 | 2183 | 262 | 126 | 1618 | 0.70 MB | US+EU+UK |
+| Adventures of Huckleberry Finn (English and Russian) | Mark Twain | 1884 | 76 | 43 | 2183 | 262 | 126 | 1618 | 1.34 MB | US+EU+UK |
 | The Adventures of Pinocchio (Italian and English) | Carlo Collodi | 1883 | 16865 | 36 | 1754 | 160 | 101 | 1321 | 0.71 MB | US+EU+UK |
 | The Adventures of Sherlock Holmes | Arthur Conan Doyle | 1892 | 1661 | 12 | 2527 | 213 | 125 | 3736 | 0.81 MB | US+EU+UK |
-| The Adventures of Tom Sawyer | Mark Twain | 1876 | 74 | 37 | 1865 | 217 | 81 | 1374 | 0.57 MB | US+EU+UK |
+| The Adventures of Tom Sawyer (English and Russian) | Mark Twain | 1876 | 74 | 37 | 1865 | 217 | 81 | 1374 | 0.96 MB | US+EU+UK |
 | The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2071 | 178 | 100 | 1724 | 0.64 MB | US+EU+UK |
 | Alice’s Adventures in Wonderland | Lewis Carroll | 1865 | 11 | 12 | 789 | 77 | 57 | 1114 | 0.30 MB | US+EU+UK |
 | Andersen’s Fairy Tales | Hans Christian Andersen | 1835 | 1597 | 18 | 956 | 165 | 257 | 1023 | 0.45 MB | US+EU+UK |
+| Anna Karenina (Russian and English) | Leo Tolstoy | 1877 | 1399 | 239 | 7597 | 731 | 387 | 6213 | 4.10 MB | US+EU+UK, Spain from 2027 |
 | The Arabian Nights Entertainments | Andrew Lang | 1898 | 128 | 34 | 1837 | 403 | 399 | 1634 | 0.70 MB | US+EU+UK |
 | Around the World in Eighty Days (French and English) | Jules Verne | 1872 | 103 | 37 | 1977 | 213 | 104 | 1239 | 0.94 MB | US+EU+UK |
 | The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 51 | 1356 | 187 | 119 | 900 | 0.47 MB | US+EU+UK |
+| Blizzard of Souls, Part One (Latvian and English) | Aleksandrs Grīns | 1933 | — | 27 | 2687 | 168 | 161 | 1283 | 1.14 MB | US+EU+UK |
+| Blizzard of Souls, Part Two (Latvian and English) | Aleksandrs Grīns | 1933 | — | 32 | 2703 | 170 | 311 | 1086 | 1.22 MB | US+EU+UK |
+| Blizzard of Souls, Part Three (Latvian and English) | Aleksandrs Grīns | 1934 | — | 49 | 2861 | 214 | 249 | 1233 | 1.17 MB | US+EU+UK |
 | The Blue Castle | L. M. Montgomery | 1926 | 67979 | 45 | 1523 | 190 | 65 | 1415 | 0.62 MB | US+EU+UK |
 | Candide, or Optimism (French and English) | Voltaire | 1759 | 19942 | 30 | 246 | 144 | 112 | 688 | 0.61 MB | US+EU+UK |
 | Carmen | Prosper Mérimée | 1845 | 2465 | 4 | 391 | 58 | 54 | 785 | 0.22 MB | US+EU+UK |
-| A Christmas Carol | Charles Dickens | 1843 | 46 | 6 | 711 | 48 | 68 | 660 | 4.36 MB | US+EU+UK |
-| Cossack Fairy Tales and Folk Tales | R. Nisbet Bain | 1894 | 29672 | 28 | 442 | 256 | 355 | 1541 | 0.48 MB | US+EU+UK |
+| A Christmas Carol | Charles Dickens | 1843 | 46 | 6 | 711 | 48 | 68 | 658 | 4.36 MB | US+EU+UK |
+| Cossack Fairy Tales and Folk Tales | R. Nisbet Bain | 1894 | 29672 | 28 | 442 | 256 | 355 | 1548 | 0.48 MB | US+EU+UK |
 | The Count of Monte Cristo (French and English) | Alexandre Dumas | 1846 | 1184 | 117 | 18347 | 821 | 315 | 16734 | 5.24 MB | US+EU+UK |
-| Crime and Punishment | Fyodor Dostoevsky | 1866 | 2554 | 42 | 3915 | 229 | 145 | 4016 | 1.18 MB | US+EU+UK, Spain from 2027 |
+| Crime and Punishment | Fyodor Dostoevsky | 1866 | 2554 | 42 | 3915 | 229 | 145 | 4017 | 1.18 MB | US+EU+UK, Spain from 2027 |
 | Cuore (Italian and English) | Edmondo De Amicis | 1886 | 28961 | 101 | 954 | 209 | 264 | 1254 | 1.27 MB | US+EU+UK |
 | Czechoslovak Fairy Tales | Parker Fillmore | 1919 | 32217 | 16 | 1305 | 220 | 194 | 844 | 0.40 MB | US+EU+UK |
 | Don Quixote (Spanish and English) | Miguel de Cervantes | 1605 | 996 | 130 | 5021 | 707 | 341 | 5046 | 3.90 MB | US+EU+UK |
@@ -224,24 +228,25 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The King in Yellow | Robert W. Chambers | 1895 | 8492 | 11 | 1916 | 159 | 190 | 1719 | 0.54 MB | US+EU+UK |
 | The Late Tenant | Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel | 1906 | 35691 | 22 | 1672 | 152 | 57 | 1630 | 0.48 MB | US+EU+UK, Spain from 2028 |
 | The Life and Adventures of Robinson Crusoe | Daniel Defoe | 1719 | 521 | 20 | 730 | 203 | 71 | 315 | 0.58 MB | US+EU+UK |
+| Les Misérables (French and English) | Victor Hugo | 1862 | 135 | 365 | 12849 | 1452 | 630 | 6243 | 6.10 MB | US+EU+UK |
 | Life on the Mississippi | Mark Twain | 1883 | 245 | 65 | 1907 | 356 | 269 | 1258 | 0.92 MB | US+EU+UK |
 | Little Women | Louisa May Alcott | 1868 | 37106 | 48 | 3925 | 353 | 170 | 3704 | 1.27 MB | US+EU+UK |
-| Lorna Doone: A Romance of Exmoor | R. D. Blackmore | 1869 | 17460 | 77 | 3317 | 463 | 187 | 2809 | 1.45 MB | US+EU+UK |
+| Lorna Doone: A Romance of Exmoor | R. D. Blackmore | 1869 | 17460 | 77 | 3317 | 463 | 187 | 2811 | 1.45 MB | US+EU+UK |
 | The Love Letters of Mary Wollstonecraft to Gilbert Imlay | Mary Wollstonecraft | 1798 | 34413 | 77 | 518 | 133 | 24 | 701 | 0.38 MB | US+EU+UK |
 | Madame Bovary (French and English) | Gustave Flaubert | 1857 | 2413 | 35 | 2995 | 296 | 105 | 1646 | 1.31 MB | US+EU+UK |
 | The Man Who Was Thursday | G. K. Chesterton | 1908 | 1695 | 16 | 1254 | 96 | 61 | 1328 | 0.39 MB | US+EU+UK |
 | Max Havelaar (Dutch and English) | Multatuli | 1860 | 70128 | 21 | 1765 | 170 | 91 | 837 | 0.94 MB | US+EU+UK |
-| The Merry Adventures of Robin Hood | Howard Pyle | 1883 | 964 | 23 | 1684 | 194 | 130 | 2287 | 0.70 MB | US+EU+UK |
+| The Merry Adventures of Robin Hood | Howard Pyle | 1883 | 964 | 23 | 1684 | 194 | 130 | 2286 | 0.70 MB | US+EU+UK |
 | Middlemarch | George Eliot | 1871 | 145 | 88 | 4676 | 464 | 167 | 4732 | 1.75 MB | US+EU+UK |
 | Moby Dick; Or, The Whale | Herman Melville | 1851 | 2701 | 137 | 2521 | 474 | 179 | 2211 | 1.29 MB | US+EU+UK |
 | The Monk | M. G. Lewis | 1796 | 601 | 13 | 1830 | 244 | 103 | 1762 | 0.80 MB | US+EU+UK |
 | Moods | Louisa May Alcott | 1864 | 28203 | 21 | 1575 | 145 | 58 | 1123 | 0.62 MB | US+EU+UK |
 | Mrs. Dalloway | Virginia Woolf | 1925 | 71865 | 6 | 758 | 110 | 100 | 431 | 0.27 MB | US+EU+UK |
-| The Mysteries of Udolpho | Ann Radcliffe | 1794 | 3268 | 57 | 3352 | 461 | 168 | 3366 | 1.48 MB | US+EU+UK |
+| The Mysteries of Udolpho | Ann Radcliffe | 1794 | 3268 | 57 | 3352 | 461 | 168 | 3369 | 1.48 MB | US+EU+UK |
 | The Mystery of Edwin Drood | Charles Dickens | 1870 | 564 | 23 | 2444 | 166 | 66 | 2468 | 0.81 MB | US+EU+UK |
 | The Narrative of Arthur Gordon Pym of Nantucket | Edgar Allan Poe | 1838 | 51060 | 26 | 342 | 155 | 57 | 63 | 0.44 MB | US+EU+UK |
 | Notre-Dame de Paris (French and English) | Victor Hugo | 1831 | 2610 | 61 | 3794 | 325 | 185 | 3103 | 1.84 MB | US+EU+UK |
-| Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 292 | 157 | 4247 | 1.02 MB | US+EU+UK |
+| Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 292 | 157 | 4248 | 1.02 MB | US+EU+UK |
 | The Phantom of the Opera (French and English) | Gaston Leroux | 1910 | 175 | 29 | 2746 | 203 | 90 | 1785 | 1.08 MB | US+EU+UK |
 | The Picture of Dorian Gray | Oscar Wilde | 1890 | 174 | 21 | 1500 | 154 | 59 | 1514 | 0.53 MB | US+EU+UK |
 | The Pirate | Walter Scott | 1822 | 42389 | 43 | 2513 | 277 | 103 | 3106 | 1.16 MB | US+EU+UK |
@@ -300,6 +305,23 @@ These were written for `books-v2`; the markup since `books-v4` was made anew.
   dialogue lines that carry no speaker.
 - **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
   which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## What changed in `books-v8`
+
+- **5 new books in two languages**: Victor Hugo's *Les Misérables*, the French original with the English translation by
+  Isabel F. Hapgood, and Leo Tolstoy's *Anna Karenina*, the Russian original with the English translation by Constance Garnett;
+  and Aleksandrs Grīns's trilogy *Blizzard of Souls* (*Dvēseļu putenis*, 1933–34) in Latvian and English. Its text is recognised
+  from the scans of the first edition, and the English translation is made with DeepSeek Flash.
+- **Two novels by Mark Twain have a Russian edition beside the English original**: *The Adventures of Tom Sawyer* and
+  *Adventures of Huckleberry Finn*, translated by Mikhail Engelhardt (1861–1915; public domain) and matched to the original by
+  paragraph. Passages the old translation leaves out were translated by a language model and are marked.
+- **The voices of all books were compared with the words «said X» and, in two-language books, with the original.** 26 published
+  books are corrected: a character's line was read by the narrator in the translation, or by another character.
+- *A Christmas Carol*: seven places are given to the right speaker, one of them in all 30 translations; the Russian voice
+  pronounces more words correctly.
+- The other 66 packages are the same files, byte for byte.
 
 ---
 
@@ -562,5 +584,6 @@ downloads it from the authors.
 | summaries, genres (`tools/shelf.json`, `catalog.json`) | **CC BY 4.0** | our work, like the markup |
 | code (`bench/`, `tools/`) | **Apache 2.0** | CC is not meant for software: no patent grant, no warranty disclaimer |
 
-Source texts come from [Project Gutenberg](https://www.gutenberg.org); each package records its
+Source texts come from [Project Gutenberg](https://www.gutenberg.org), except *Blizzard of Souls* (scans of the
+National Library of Latvia); each package records its
 `gutenberg_id`, URL and the sha256 of the file that was downloaded.

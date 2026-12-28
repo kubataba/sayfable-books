@@ -75,7 +75,7 @@ def main() -> int:
             problems.append(f"{slug}: cover is {side}")
         url = lambda name: S.RELEASE_URL.format(tag=a.tag, name=name)                      # noqa: E731
         # A book in another language stands on the English shelf under its English title.
-        book = {"slug": slug, "title": card.get("title", info["title"]), "author": {"Charlotte Bronte": "Charlotte Brontë", "Emily Bronte": "Emily Brontë", "Fyodor Dostoevsky (trans. Constance Garnett)": "Fyodor Dostoevsky"}
+        book = {"slug": slug, "title": card.get("title", info["title"]), "author": {"Charlotte Bronte": "Charlotte Brontë", "Emily Bronte": "Emily Brontë", "Лев Толстой": "Leo Tolstoy", "Fyodor Dostoevsky (trans. Constance Garnett)": "Fyodor Dostoevsky"}
                 .get(n := before.get(slug, info)["author"], n),
                 "year_first_published": info["year_first_published"], "language": info["language"],
                 "asset": package.name, "url": url(package.name), "mirrors": [], "bytes": len(raw), "sha256": digest(raw),
