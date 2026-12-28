@@ -1,20 +1,20 @@
 # sayfable-books
 
-**100 public-domain books, marked up for reading aloud** in the
+**97 public-domain books, marked up for reading aloud** in the
 [SayFable](https://testflight.apple.com/join/XGvKd4Xs) app for iPhone: scenes, speakers, cast, narrators, places
-and moods. *A Christmas Carol* comes in English and in 30 translations; 25 books come in their original language
+and moods. *A Christmas Carol* comes in English and in 30 translations; 22 books come in their original language
 with an English translation beside it, and two novels by Mark Twain with a Russian one.
 
 ```
-Books  100  ·   230,620 paragraphs   ·   25,333 scenes   ·   14,822 characters
-             208,036 speech spans   ·   100.4 MB for the whole set
+Books  97   ·   222,369 paragraphs   ·   24,781 scenes   ·   14,101 characters
+             204,434 speech spans   ·   96.8 MB for the whole set
 ```
 
 **Two lines of releases, and they are not the same thing:**
 
 | | `books-v8` (current) | `books-v1` – `books-v3` |
 |---|---|---|
-| books | 100 | 31 |
+| books | 97 | 31 |
 | format | `.sayfable` v2: `manifest.json` and the cover are open, text and markup are **sealed for the app** | `.sayfable` v1: open, described below |
 | for | readers of the SayFable app | anyone: research, other readers, reuse under CC BY 4.0 |
 
@@ -191,9 +191,6 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Arabian Nights Entertainments | Andrew Lang | 1898 | 128 | 34 | 1837 | 403 | 399 | 1634 | 0.70 MB | US+EU+UK |
 | Around the World in Eighty Days (French and English) | Jules Verne | 1872 | 103 | 37 | 1977 | 213 | 104 | 1239 | 0.94 MB | US+EU+UK |
 | The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 51 | 1356 | 187 | 119 | 900 | 0.47 MB | US+EU+UK |
-| Blizzard of Souls, Part One (Latvian and English) | Aleksandrs Grīns | 1933 | — | 27 | 2687 | 168 | 161 | 1283 | 1.14 MB | US+EU+UK |
-| Blizzard of Souls, Part Two (Latvian and English) | Aleksandrs Grīns | 1933 | — | 32 | 2703 | 170 | 311 | 1086 | 1.22 MB | US+EU+UK |
-| Blizzard of Souls, Part Three (Latvian and English) | Aleksandrs Grīns | 1934 | — | 49 | 2861 | 214 | 249 | 1233 | 1.17 MB | US+EU+UK |
 | The Blue Castle | L. M. Montgomery | 1926 | 67979 | 45 | 1523 | 190 | 65 | 1415 | 0.62 MB | US+EU+UK |
 | Candide, or Optimism (French and English) | Voltaire | 1759 | 19942 | 30 | 246 | 144 | 112 | 688 | 0.61 MB | US+EU+UK |
 | Carmen | Prosper Mérimée | 1845 | 2465 | 4 | 391 | 58 | 54 | 785 | 0.22 MB | US+EU+UK |
@@ -310,10 +307,8 @@ These were written for `books-v2`; the markup since `books-v4` was made anew.
 
 ## What changed in `books-v8`
 
-- **5 new books in two languages**: Victor Hugo's *Les Misérables*, the French original with the English translation by
-  Isabel F. Hapgood, and Leo Tolstoy's *Anna Karenina*, the Russian original with the English translation by Constance Garnett;
-  and Aleksandrs Grīns's trilogy *Blizzard of Souls* (*Dvēseļu putenis*, 1933–34) in Latvian and English. Its text is recognised
-  from the scans of the first edition, and the English translation is made with DeepSeek Flash.
+- **2 new books in two languages**: Victor Hugo's *Les Misérables*, the French original with the English translation by
+  Isabel F. Hapgood, and Leo Tolstoy's *Anna Karenina*, the Russian original with the English translation by Constance Garnett.
 - **Two novels by Mark Twain have a Russian edition beside the English original**: *The Adventures of Tom Sawyer* and
   *Adventures of Huckleberry Finn*, translated by Mikhail Engelhardt (1861–1915; public domain) and matched to the original by
   paragraph. Passages the old translation leaves out were translated by a language model and are marked.
@@ -584,6 +579,5 @@ downloads it from the authors.
 | summaries, genres (`tools/shelf.json`, `catalog.json`) | **CC BY 4.0** | our work, like the markup |
 | code (`bench/`, `tools/`) | **Apache 2.0** | CC is not meant for software: no patent grant, no warranty disclaimer |
 
-Source texts come from [Project Gutenberg](https://www.gutenberg.org), except *Blizzard of Souls* (scans of the
-National Library of Latvia); each package records its
+Source texts come from [Project Gutenberg](https://www.gutenberg.org); each package records its
 `gutenberg_id`, URL and the sha256 of the file that was downloaded.

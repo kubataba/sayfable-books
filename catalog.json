@@ -7,15 +7,15 @@
     "concept": "10.5281/zenodo.21963126",
     "version": "10.5281/zenodo.22160196"
   },
-  "generated_at": "2026-12-28T22:00:22",
+  "generated_at": "2026-12-28T22:02:52",
   "totals": {
-    "books": 100,
-    "bytes": 100356359,
-    "paragraphs": 230620,
-    "episodes": 25333,
-    "characters": 14822,
-    "speech_spans": 208036,
-    "cover_bytes": 6614769
+    "books": 97,
+    "bytes": 96827144,
+    "paragraphs": 222369,
+    "episodes": 24781,
+    "characters": 14101,
+    "speech_spans": 204434,
+    "cover_bytes": 6416626
   },
   "books": [
     {
@@ -1208,194 +1208,6 @@
         "year": 1897,
         "license": "Public domain",
         "source_page": "https://commons.wikimedia.org/wiki/File:Dracula1st.jpeg"
-      }
-    },
-    {
-      "slug": "Dveselu_putenis_I",
-      "title": "Blizzard of Souls, Part One",
-      "author": "Aleksandrs Grīns",
-      "year_first_published": 1933,
-      "language": "lv",
-      "asset": "Dveselu_putenis_I.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_I.sayfable",
-      "mirrors": [],
-      "bytes": 1144044,
-      "sha256": "bcb68742c931ad72fb09d1b4a10a60780cffe3e9770a9eb7fe27c329af7e8c02",
-      "counts": {
-        "chapters": 27,
-        "characters": 161,
-        "episodes": 168,
-        "paragraphs": 2687,
-        "speech_spans": 1283
-      },
-      "rights": {
-        "author_death": 1941,
-        "eu_public_domain_from": 2012,
-        "jurisdiction": "US+EU+UK",
-        "spain_public_domain_from": 2022,
-        "translator_death": null,
-        "us_public_domain": true
-      },
-      "source": {
-        "note": "scan of the 1933–34 edition, National Library of Latvia",
-        "url": "https://dom.lndb.lv/data/obj/415825.html"
-      },
-      "format_version": 3,
-      "genre": "classics",
-      "shelves": [
-        "quest",
-        "adventure",
-        "growing"
-      ],
-      "summary": "Latvia, 1915. Schoolboy Artūrs Vanags loses his mother to a German firing squad and joins the Latvian riflemen together with his father. The text is recognised from scans of the 1933–34 edition and translated into English with DeepSeek Flash.",
-      "author_info": {
-        "name": "Aleksandrs Grīns",
-        "born": 1895,
-        "died": 1941
-      },
-      "editions": [
-        "en"
-      ],
-      "original_title": "Dvēseļu putenis. I daļa",
-      "translator": {
-        "name": "DeepSeek Flash (machine translation)"
-      },
-      "cover": {
-        "asset": "Dveselu_putenis_I.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_I.jpg",
-        "bytes": 56380,
-        "sha256": "03e373c85772ce166dfbfb2ab80cad889b71ef294bec1e136327e1fd1b1340cd",
-        "side": 800,
-        "credit": "Drawing made for this edition, 2026",
-        "artist": "SayFable",
-        "year": 2026,
-        "license": "CC0",
-        "source_page": "https://github.com/kubataba/sayfable-books"
-      }
-    },
-    {
-      "slug": "Dveselu_putenis_II",
-      "title": "Blizzard of Souls, Part Two",
-      "author": "Aleksandrs Grīns",
-      "year_first_published": 1933,
-      "language": "lv",
-      "asset": "Dveselu_putenis_II.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_II.sayfable",
-      "mirrors": [],
-      "bytes": 1216502,
-      "sha256": "441176f51bbb3f132e4a0b67448a40e7ca9516bc1ac8921cebafd3a11afb77ea",
-      "counts": {
-        "chapters": 32,
-        "characters": 311,
-        "episodes": 170,
-        "paragraphs": 2703,
-        "speech_spans": 1086
-      },
-      "rights": {
-        "author_death": 1941,
-        "eu_public_domain_from": 2012,
-        "jurisdiction": "US+EU+UK",
-        "spain_public_domain_from": 2022,
-        "translator_death": null,
-        "us_public_domain": true
-      },
-      "source": {
-        "note": "scan of the 1933–34 edition, National Library of Latvia",
-        "url": "https://dom.lndb.lv/data/obj/417202.html"
-      },
-      "format_version": 3,
-      "genre": "classics",
-      "shelves": [
-        "tragedy",
-        "adventure"
-      ],
-      "summary": "Christmas 1916. Eight Latvian battalions cross the frozen Tīreļpurvs bog to break the German line and open the way home to Courland. The text is recognised from scans of the 1933–34 edition and translated into English with DeepSeek Flash.",
-      "author_info": {
-        "name": "Aleksandrs Grīns",
-        "born": 1895,
-        "died": 1941
-      },
-      "editions": [
-        "en"
-      ],
-      "original_title": "Dvēseļu putenis. II daļa",
-      "translator": {
-        "name": "DeepSeek Flash (machine translation)"
-      },
-      "cover": {
-        "asset": "Dveselu_putenis_II.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_II.jpg",
-        "bytes": 83678,
-        "sha256": "54638bcbdf36deebfe91120ebf6062bd80f2353e9273e1194cd6a23360fc9704",
-        "side": 800,
-        "credit": "Drawing made for this edition, 2026",
-        "artist": "SayFable",
-        "year": 2026,
-        "license": "CC0",
-        "source_page": "https://github.com/kubataba/sayfable-books"
-      }
-    },
-    {
-      "slug": "Dveselu_putenis_III",
-      "title": "Blizzard of Souls, Part Three",
-      "author": "Aleksandrs Grīns",
-      "year_first_published": 1934,
-      "language": "lv",
-      "asset": "Dveselu_putenis_III.sayfable",
-      "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_III.sayfable",
-      "mirrors": [],
-      "bytes": 1168669,
-      "sha256": "7ce5f14b8b1db07f235e94f76cf41472aff3393272030465ddd2ebd7d2d23e53",
-      "counts": {
-        "chapters": 49,
-        "characters": 249,
-        "episodes": 214,
-        "paragraphs": 2861,
-        "speech_spans": 1233
-      },
-      "rights": {
-        "author_death": 1941,
-        "eu_public_domain_from": 2012,
-        "jurisdiction": "US+EU+UK",
-        "spain_public_domain_from": 2022,
-        "translator_death": null,
-        "us_public_domain": true
-      },
-      "source": {
-        "note": "scan of the 1933–34 edition, National Library of Latvia",
-        "url": "https://gramatas.lndb.lv/periodika2-viewer/?lang=lv#issue:692490"
-      },
-      "format_version": 3,
-      "genre": "classics",
-      "shelves": [
-        "quest",
-        "adventure",
-        "love"
-      ],
-      "summary": "1919. The empires have fallen, and Artūrs has to find his way between Bolsheviks, Germans and Bermondt's army to a free Latvia and his ruined home. The text is recognised from scans of the 1933–34 edition and translated into English with DeepSeek Flash.",
-      "author_info": {
-        "name": "Aleksandrs Grīns",
-        "born": 1895,
-        "died": 1941
-      },
-      "editions": [
-        "en"
-      ],
-      "original_title": "Dvēseļu putenis. III daļa",
-      "translator": {
-        "name": "DeepSeek Flash (machine translation)"
-      },
-      "cover": {
-        "asset": "Dveselu_putenis_III.jpg",
-        "url": "https://github.com/kubataba/sayfable-books/releases/download/books-v8/Dveselu_putenis_III.jpg",
-        "bytes": 58085,
-        "sha256": "07ba992901b71cd1749aff8a031c4dca34f7de114a972e4cd354aade6bbf0bd2",
-        "side": 800,
-        "credit": "Drawing made for this edition, 2026",
-        "artist": "SayFable",
-        "year": 2026,
-        "license": "CC0",
-        "source_page": "https://github.com/kubataba/sayfable-books"
       }
     },
     {
