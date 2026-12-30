@@ -1553,29 +1553,6 @@
     "collection"
    ]
   },
-  "The_Arabian_Nights": {
-   "genre": "adventure",
-   "author": {
-    "name": "Andrew Lang",
-    "born": 1844,
-    "died": 1912
-   },
-   "summary": "To live one more morning, Scheherazade tells the Sultan a story and stops before its end. Sindbad's voyages, Aladdin's lamp and the enchanted horse, in Andrew Lang's version for young readers.",
-   "cover": {
-    "ready": "The_Arabian_Nights.jpg",
-    "license": "Public domain",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Stories_from_the_Arabian_nights_-_illustration_at_page_037.png",
-    "artist": "Edmund Dulac",
-    "artist_died": 1953,
-    "year": 1907,
-    "credit": "Illustration by Edmund Dulac, 1907"
-   },
-   "shelves": [
-    "fairy",
-    "adventure",
-    "collection"
-   ]
-  },
   "The_Slaves_of_the_Padishah": {
    "genre": "adventure",
    "author": {
@@ -2258,6 +2235,98 @@
     "died": 1946
    },
    "original_author": "Лев Толстой"
+  },
+  "Peter_Pan": {
+   "genre": "classics",
+   "author": {
+    "name": "J. M. Barrie",
+    "born": 1860,
+    "died": 1937
+   },
+   "summary": "A boy who will not grow up flies in at the nursery window and takes Wendy and her brothers to an island of mermaids, lost boys and pirates. Captain Hook is waiting there, and so is a crocodile that ticks.",
+   "cover": {
+    "ready": "Peter_Pan.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Peter_and_Wendy_(1911),_facing_p._226.jpg",
+    "artist": "Francis Donkin Bedford",
+    "artist_died": 1954,
+    "year": 1911,
+    "credit": "Illustration by F. D. Bedford, 1911"
+   },
+   "shelves": [
+    "voyage_and_return",
+    "fairy",
+    "growing"
+   ]
+  },
+  "The_Jungle_Book": {
+   "genre": "classics",
+   "author": {
+    "name": "Rudyard Kipling",
+    "born": 1865,
+    "died": 1936
+   },
+   "summary": "A boy is raised by wolves and taught the Law of the Jungle by a bear and a black panther, while a tiger waits. Four more tales follow, of a white seal, a mongoose, an elephant driver’s son and the animals of an army camp, with a song after each.",
+   "cover": {
+    "ready": "The_Jungle_Book.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Jessie_Willcox_Smith,_Rudyard_Kipling%27s_Mowgli,.jpg",
+    "artist": "Jessie Willcox Smith",
+    "artist_died": 1935,
+    "year": 1923,
+    "credit": "Illustration by Jessie Willcox Smith, 1923"
+   },
+   "shelves": [
+    "collection",
+    "fairy",
+    "adventure",
+    "growing"
+   ]
+  },
+  "Aesops_Fables": {
+   "genre": "classics",
+   "author": {
+    "name": "Aesop",
+    "born": null,
+    "died": null
+   },
+   "summary": "Three hundred and thirteen short fables in the plain English of George Fyler Townsend, gathered into chapters by the lesson they teach. The Fox, the Lion and the Ass keep their own voices from one fable to the next.",
+   "cover": {
+    "ready": "Aesops_Fables.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Walter_Crane,_Baby%27s_own_Aesop,_p_19.jpg",
+    "artist": "Walter Crane",
+    "artist_died": 1915,
+    "year": 1887,
+    "credit": "Illustration by Walter Crane, 1887"
+   },
+   "shelves": [
+    "collection",
+    "fairy"
+   ]
+  },
+  "The_Arabian_Nights_Collection": {
+   "genre": "adventure",
+   "author": {
+    "name": "Andrew Lang",
+    "born": 1844,
+    "died": 1912
+   },
+   "summary": "To live one more morning, Scheherazade tells the Sultan a story and stops before its end. Sindbad, Aladdin, Ali Baba, the City of Brass and thirty more tales: a SayFable edition gathered from three classic versions, in English and Russian.",
+   "cover": {
+    "ready": "The_Arabian_Nights_Collection.jpg",
+    "license": "Public domain",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Stories_from_the_Arabian_nights_-_illustration_at_page_037.png",
+    "artist": "Edmund Dulac",
+    "artist_died": 1953,
+    "year": 1907,
+    "credit": "Illustration by Edmund Dulac, 1907"
+   },
+   "shelves": [
+    "fairy",
+    "adventure",
+    "collection"
+   ]
   }
  },
  "shelves": [

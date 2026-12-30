@@ -34,6 +34,7 @@ def main() -> int:
     for name in ("--packages", "--base", "--out", "--ready"):
         ap.add_argument(name, required=True, type=Path)
     ap.add_argument("--tag", required=True)
+    ap.add_argument("--gone", default="", help="books taken off the shelf on purpose, by slug, comma-separated")
     a = ap.parse_args()
     shelf = json.loads((S.REPO / "tools" / "shelf.json").read_text("utf-8"))
     base = json.loads(a.base.read_text("utf-8"))
@@ -41,7 +42,7 @@ def main() -> int:
     packages = {p.stem: p for p in sorted(a.packages.glob("*.sayfable"))}
     problems = [f"no card: {s}" for s in packages.keys() - shelf["books"].keys()]
     problems += [f"no package: {s}" for s in shelf["books"].keys() - packages.keys()]
-    problems += [f"was published, now gone: {s}" for s in before.keys() - packages.keys()]
+    problems += [f"was published, now gone: {s}" for s in before.keys() - packages.keys() - set(a.gone.split(","))]
     known = {s["id"] for s in shelf["shelves"]}
     genres = {g["id"] for g in shelf["genres"]}
     if problems:

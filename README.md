@@ -1,20 +1,21 @@
 # sayfable-books
 
-**97 public-domain books, marked up for reading aloud** in the
+**100 public-domain books, marked up for reading aloud** in the
 [SayFable](https://testflight.apple.com/join/XGvKd4Xs) app for iPhone: scenes, speakers, cast, narrators, places
 and moods. *A Christmas Carol* comes in English and in 30 translations; 22 books come in their original language
-with an English translation beside it, and two novels by Mark Twain with a Russian one.
+with an English translation beside it, two novels by Mark Twain and *The Arabian Nights* with a Russian one, and *The Jungle Book*
+with four old translations: French, Polish, Swedish and Russian.
 
 ```
-Books  97   ·   222,369 paragraphs   ·   24,781 scenes   ·   13,950 characters
-             204,443 speech spans   ·   96.8 MB for the whole set
+Books  100   ·   226,219 paragraphs   ·   25,472 scenes   ·   14,659 characters
+             208,364 speech spans   ·   100.3 MB for the whole set
 ```
 
 **Two lines of releases, and they are not the same thing:**
 
-| | `books-v9` (current) | `books-v1` – `books-v3` |
+| | `books-v10` (current) | `books-v1` – `books-v3` |
 |---|---|---|
-| books | 97 | 31 |
+| books | 100 | 31 |
 | format | `.sayfable` v2: `manifest.json` and the cover are open, text and markup are **sealed for the app** | `.sayfable` v1: open, described below |
 | for | readers of the SayFable app | anyone: research, other readers, reuse under CC BY 4.0 |
 
@@ -185,18 +186,19 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Adventures of Sherlock Holmes | Arthur Conan Doyle | 1892 | 1661 | 12 | 2527 | 213 | 125 | 3736 | 0.81 MB | US+EU+UK |
 | The Adventures of Tom Sawyer (English and Russian) | Mark Twain | 1876 | 74 | 37 | 1865 | 217 | 78 | 1374 | 0.96 MB | US+EU+UK |
 | The Age of Innocence | Edith Wharton | 1920 | 541 | 34 | 2071 | 178 | 99 | 1724 | 0.64 MB | US+EU+UK |
+| Aesop’s Fables | Aesop, translated by George Fyler Townsend | 1867 | 21 | 21 | 815 | 313 | 456 | 456 | 0.58 MB | US+EU+UK |
 | Alice’s Adventures in Wonderland | Lewis Carroll | 1865 | 11 | 12 | 789 | 77 | 56 | 1114 | 0.30 MB | US+EU+UK |
 | Andersen’s Fairy Tales | Hans Christian Andersen | 1835 | 1597 | 18 | 956 | 165 | 253 | 1023 | 0.45 MB | US+EU+UK |
-| Anna Karenina (Russian and English) | Leo Tolstoy | 1877 | 1399 | 239 | 7597 | 731 | 381 | 6213 | 4.10 MB | US+EU+UK, Spain from 2027 |
-| The Arabian Nights Entertainments | Andrew Lang | 1898 | 128 | 34 | 1837 | 403 | 390 | 1634 | 0.70 MB | US+EU+UK |
-| Around the World in Eighty Days (French and English) | Jules Verne | 1872 | 103 | 37 | 1977 | 213 | 104 | 1239 | 0.94 MB | US+EU+UK |
+| Anna Karenina (Russian and English) | Leo Tolstoy | 1877 | 1399 | 239 | 7597 | 731 | 381 | 6213 | 4.11 MB | US+EU+UK, Spain from 2027 |
+| The Arabian Nights (English and Russian) | Andrew Lang, Kate Douglas Wiggin, Nora A. Smith | 1909 | 128, 20916, 5668 | 39 | 2279 | 532 | 485 | 2419 | 1.73 MB | US+EU+UK |
+| Around the World in Eighty Days (French and English) | Jules Verne | 1872 | 103 | 37 | 1977 | 213 | 104 | 1240 | 0.94 MB | US+EU+UK |
 | The Awakening, and Selected Short Stories | Kate Chopin | 1899 | 160 | 51 | 1356 | 187 | 119 | 900 | 0.47 MB | US+EU+UK |
 | The Blue Castle | L. M. Montgomery | 1926 | 67979 | 45 | 1523 | 190 | 65 | 1415 | 0.62 MB | US+EU+UK |
 | Candide, or Optimism (French and English) | Voltaire | 1759 | 19942 | 30 | 246 | 144 | 112 | 688 | 0.61 MB | US+EU+UK |
 | Carmen | Prosper Mérimée | 1845 | 2465 | 4 | 391 | 58 | 54 | 785 | 0.22 MB | US+EU+UK |
 | A Christmas Carol | Charles Dickens | 1843 | 46 | 6 | 711 | 48 | 68 | 658 | 4.36 MB | US+EU+UK |
 | Cossack Fairy Tales and Folk Tales | R. Nisbet Bain | 1894 | 29672 | 28 | 442 | 256 | 348 | 1548 | 0.48 MB | US+EU+UK |
-| The Count of Monte Cristo (French and English) | Alexandre Dumas | 1846 | 1184 | 117 | 18347 | 821 | 309 | 16735 | 5.24 MB | US+EU+UK |
+| The Count of Monte Cristo (French and English) | Alexandre Dumas | 1846 | 1184 | 117 | 18347 | 821 | 309 | 16741 | 5.24 MB | US+EU+UK |
 | Crime and Punishment | Fyodor Dostoevsky | 1866 | 2554 | 42 | 3915 | 229 | 144 | 4017 | 1.18 MB | US+EU+UK, Spain from 2027 |
 | Heart (Cuore) (Italian and English) | Edmondo De Amicis | 1886 | 28961 | 101 | 954 | 209 | 262 | 1254 | 1.27 MB | US+EU+UK |
 | Czechoslovak Fairy Tales | Parker Fillmore | 1919 | 32217 | 16 | 1305 | 220 | 194 | 844 | 0.40 MB | US+EU+UK |
@@ -205,7 +207,7 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | Emily Brontë | A. Mary F. Robinson | 1883 | 25789 | 20 | 643 | 186 | 79 | 600 | 0.43 MB | US+EU+UK |
 | Emma | Jane Austen | 1815 | 158 | 55 | 2318 | 262 | 52 | 2265 | 0.96 MB | US+EU+UK |
 | Ethan Frome | Edith Wharton | 1911 | 4517 | 10 | 737 | 71 | 29 | 555 | 0.24 MB | US+EU+UK |
-| The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar (French and English) | Maurice Leblanc | 1907 | 6133 | 9 | 2336 | 135 | 87 | 1579 | 0.75 MB | US+EU+UK |
+| The Extraordinary Adventures of Arsène Lupin, Gentleman-Burglar (French and English) | Maurice Leblanc | 1907 | 6133 | 9 | 2336 | 135 | 87 | 1582 | 0.75 MB | US+EU+UK |
 | Flatland: A Romance of Many Dimensions | Edwin A. Abbott | 1884 | 201 | 23 | 422 | 115 | 40 | 428 | 0.31 MB | US+EU+UK |
 | Frankenstein | Mary Shelley | 1818 | 84 | 28 | 764 | 190 | 84 | 1061 | 0.57 MB | US+EU+UK |
 | Georgian Folk Tales | Marjory Wardrop | 1894 | 44536 | 40 | 681 | 316 | 443 | 801 | 0.46 MB | US+EU+UK |
@@ -221,6 +223,7 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Interesting Narrative of the Life of Olaudah Equiano | Olaudah Equiano | 1789 | 15399 | 13 | 324 | 146 | 139 | 145 | 0.45 MB | US+EU+UK |
 | Jane Eyre | Charlotte Brontë | 1847 | 1260 | 39 | 4074 | 317 | 110 | 3824 | 1.16 MB | US+EU+UK |
 | A Journey to the Centre of the Earth (French and English) | Jules Verne | 1864 | 3748 | 45 | 2267 | 232 | 54 | 1334 | 0.97 MB | US+EU+UK |
+| The Jungle Book (English, French, Polish, Russian, Swedish) | Rudyard Kipling | 1894 | 236 | 14 | 939 | 111 | 111 | 1178 | 1.38 MB | US+EU+UK |
 | King Arthur and the Knights of the Round Table | Thomas Malory, Rupert S. Holland | 1919 | 36462 | 15 | 1685 | 359 | 351 | 2050 | 0.71 MB | US+EU+UK, Spain from 2033 |
 | The King in Yellow | Robert W. Chambers | 1895 | 8492 | 11 | 1916 | 159 | 188 | 1719 | 0.54 MB | US+EU+UK |
 | The Late Tenant | Louis Tracy (as Gordon Holmes); possible co-author M. P. Shiel | 1906 | 35691 | 22 | 1672 | 152 | 57 | 1630 | 0.48 MB | US+EU+UK, Spain from 2028 |
@@ -230,7 +233,7 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | Little Women | Louisa May Alcott | 1868 | 37106 | 48 | 3925 | 353 | 163 | 3704 | 1.27 MB | US+EU+UK |
 | Lorna Doone: A Romance of Exmoor | R. D. Blackmore | 1869 | 17460 | 77 | 3317 | 463 | 185 | 2811 | 1.45 MB | US+EU+UK |
 | The Love Letters of Mary Wollstonecraft to Gilbert Imlay | Mary Wollstonecraft | 1798 | 34413 | 77 | 518 | 133 | 24 | 701 | 0.38 MB | US+EU+UK |
-| Madame Bovary (French and English) | Gustave Flaubert | 1857 | 2413 | 35 | 2995 | 296 | 105 | 1646 | 1.31 MB | US+EU+UK |
+| Madame Bovary (French and English) | Gustave Flaubert | 1857 | 2413 | 35 | 2995 | 296 | 105 | 1647 | 1.31 MB | US+EU+UK |
 | The Man Who Was Thursday | G. K. Chesterton | 1908 | 1695 | 16 | 1254 | 96 | 61 | 1328 | 0.39 MB | US+EU+UK |
 | Max Havelaar (Dutch and English) | Multatuli | 1860 | 70128 | 21 | 1765 | 170 | 90 | 838 | 0.94 MB | US+EU+UK |
 | The Merry Adventures of Robin Hood | Howard Pyle | 1883 | 964 | 23 | 1684 | 194 | 129 | 2286 | 0.70 MB | US+EU+UK |
@@ -242,8 +245,9 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Mysteries of Udolpho | Ann Radcliffe | 1794 | 3268 | 57 | 3352 | 461 | 166 | 3369 | 1.48 MB | US+EU+UK |
 | The Mystery of Edwin Drood | Charles Dickens | 1870 | 564 | 23 | 2444 | 166 | 66 | 2468 | 0.81 MB | US+EU+UK |
 | The Narrative of Arthur Gordon Pym of Nantucket | Edgar Allan Poe | 1838 | 51060 | 26 | 342 | 155 | 57 | 63 | 0.44 MB | US+EU+UK |
-| The Hunchback of Notre-Dame (French and English) | Victor Hugo | 1831 | 2610 | 61 | 3794 | 325 | 185 | 3103 | 1.84 MB | US+EU+UK |
+| The Hunchback of Notre-Dame (French and English) | Victor Hugo | 1831 | 2610 | 61 | 3794 | 325 | 185 | 3119 | 1.84 MB | US+EU+UK |
 | Oliver Twist | Charles Dickens | 1838 | 730 | 53 | 3834 | 292 | 156 | 4248 | 1.02 MB | US+EU+UK |
+| Peter Pan | J. M. Barrie | 1911 | 16 | 17 | 1654 | 138 | 47 | 1441 | 0.52 MB | US+EU |
 | The Phantom of the Opera (French and English) | Gaston Leroux | 1910 | 175 | 29 | 2746 | 203 | 88 | 1785 | 1.08 MB | US+EU+UK |
 | The Picture of Dorian Gray | Oscar Wilde | 1890 | 174 | 21 | 1500 | 154 | 59 | 1514 | 0.53 MB | US+EU+UK |
 | The Pirate | Walter Scott | 1822 | 42389 | 43 | 2513 | 277 | 101 | 3106 | 1.16 MB | US+EU+UK |
@@ -265,18 +269,20 @@ the content. Raw model answers are **not** shipped: they contain whole chapters 
 | The Sorrows of Young Werther | Johann Wolfgang von Goethe | 1774 | 2527 | 4 | 437 | 111 | 55 | 639 | 0.30 MB | US+EU+UK |
 | The Strange Case of Dr. Jekyll and Mr. Hyde | Robert Louis Stevenson | 1886 | 43 | 10 | 339 | 70 | 29 | 442 | 0.21 MB | US+EU+UK |
 | Tess of the d’Urbervilles | Thomas Hardy | 1891 | 110 | 60 | 3237 | 301 | 120 | 2367 | 0.92 MB | US+EU+UK |
-| The Three Musketeers (French and English) | Alexandre Dumas | 1844 | 1257 | 69 | 8691 | 500 | 193 | 7895 | 2.65 MB | US+EU+UK |
+| The Three Musketeers (French and English) | Alexandre Dumas | 1844 | 1257 | 69 | 8691 | 500 | 193 | 7926 | 2.65 MB | US+EU+UK |
 | Thuvia, Maid of Mars | Edgar Rice Burroughs | 1920 | 72 | 14 | 1296 | 103 | 51 | 678 | 0.32 MB | US+EU+UK, Spain from 2031 |
 | The Time Machine | H. G. Wells | 1895 | 35 | 17 | 308 | 85 | 33 | 1496 | 0.32 MB | US+EU+UK, Spain from 2027 |
 | Treasure Island | Robert Louis Stevenson | 1883 | 120 | 35 | 1380 | 188 | 69 | 1203 | 0.48 MB | US+EU+UK |
 | The Turn of the Screw | Henry James | 1898 | 209 | 25 | 787 | 95 | 28 | 950 | 0.32 MB | US+EU+UK |
 | Twenty Thousand Leagues under the Sea (French and English) | Jules Verne | 1870 | 164 | 47 | 3544 | 343 | 81 | 2424 | 1.65 MB | US+EU+UK |
-| Twenty Years After (French and English) | Alexandre Dumas | 1845 | 1259 | 99 | 12323 | 653 | 273 | 11812 | 3.47 MB | US+EU+UK |
+| Twenty Years After (French and English) | Alexandre Dumas | 1845 | 1259 | 99 | 12323 | 653 | 273 | 11815 | 3.47 MB | US+EU+UK |
 | The War of the Worlds | H. G. Wells | 1898 | 36 | 28 | 885 | 164 | 103 | 381 | 0.37 MB | US+EU+UK, Spain from 2027 |
 | The Wind in the Willows | Kenneth Grahame | 1908 | 289 | 12 | 917 | 123 | 71 | 1051 | 0.48 MB | US+EU+UK |
 | The Wonderful Adventures of Nils (Swedish and English) | Selma Lagerlöf | 1906 | 10935 | 55 | 3008 | 368 | 392 | 2480 | 1.84 MB | US+EU+UK |
 | The Wonderful Wizard of Oz | L. Frank Baum | 1900 | 55 | 25 | 1108 | 164 | 65 | 1119 | 0.45 MB | US+EU+UK |
 | Wuthering Heights | Emily Brontë | 1847 | 768 | 34 | 1947 | 248 | 41 | 2563 | 0.78 MB | US+EU+UK |
+
+***Peter Pan* is not for the United Kingdom**: there Great Ormond Street Hospital holds a right to royalties from it that has no end. Its `rights` say US+EU.
 
 **8 books are not yet free in Spain**: *Crime and Punishment* (2027), *Hunger* (2033), *King Arthur and the Knights of the Round Table* (2033), *The Late Tenant* (2028), *The Romance of Tristan and Iseult* (2034), *Thuvia, Maid of Mars* (2031), *The Time Machine* (2027), *The War of the Worlds* (2027). The `rights` block is in every package and in
 `catalog.json`, so a distributor can decide **before** downloading. Public domain is determined
@@ -302,6 +308,24 @@ These were written for `books-v2`; the markup since `books-v4` was made anew.
   dialogue lines that carry no speaker.
 - **Scene cohesion (`sceneScore`) is not shipped.** It is computed from embedding distances,
   which the package deliberately does not carry; a consumer computes its own.
+
+---
+
+## What changed in `books-v10`
+
+- **Four new books, a hundred in all**: *Peter Pan*, *The Jungle Book*, *Aesop's Fables* and a new *The Arabian Nights*.
+- ***The Arabian Nights* is a SayFable edition from three classic versions** and takes the place of Andrew Lang's volume. The base is Lang
+  (1898); Gulnare of the Sea, the full Aladdin, the City of Brass, Codadad and Ali Baba come from the collection of Kate Douglas Wiggin and Nora A. Smith (1909),
+  the last page from Jonathan Scott (1811). Gulnare and the City of Brass, written in a much older English, are retold in the manner
+  of Lang with the help of a language model; each person has one name throughout, and a few words that would hurt a reader today are changed.
+  The Russian text beside it is a new translation made by a language model for this edition.
+- *The Jungle Book* carries four old translations: French, Polish, Swedish and Russian. Verses the Russian translator left out are ours, in italics.
+- **Whose name is whose**: 2,881 by-names in 86 books belonged to somebody else or to nobody (“the captain” of a book with four captains, “his wife”, “the boy”).
+  They are gone from the characters, and a name is now carried by the one it means.
+- The Russian of *A Christmas Carol*, *Tom Sawyer*, *Huckleberry Finn* and *Anna Karenina*: words with two readings are marked with their stress, the missing “ё” is in its place, misprints are mended.
+- Ten French originals: the author's words inside a speech went to the character's voice in 93 places; the narrator reads them.
+- *Wuthering Heights*: Nelly Dean tells two chapters that had no teller of their own.
+- 87 packages are rebuilt, the other 9 are the same files, byte for byte.
 
 ---
 
